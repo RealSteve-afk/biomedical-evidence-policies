@@ -1,0 +1,164 @@
+{
+  "model": "deepseek-v4-flash-vision-exp",
+  "preregistered_prune_rule": {
+    "min_median_gain_points": 2.0,
+    "max_score_per_task": 10.0,
+    "replicates_per_condition": 3,
+    "zero_regression_hard_gates": true,
+    "rule_text": "Drop larger agent-text bundle unless median total score (0-20 across 2 tasks) exceeds smaller bundle by >= +2.0 points with 0 StopGateHook hard violations."
+  },
+  "arms": {
+    "A": {
+      "loaded_files": [
+        "AGENTS.md",
+        "ferro_harness/constitution.md",
+        "archive/legacy_agent_prose_20261206/SKILL.legacy.md",
+        "archive/legacy_agent_prose_20261206/MEMORY.legacy.md",
+        "archive/legacy_agent_prose_20261206/ARCHITECTURE.md",
+        "archive/legacy_agent_prose_20261206/feedback/fb_backtest_and_circularity.md",
+        "archive/legacy_agent_prose_20261206/feedback/fb_biochemistry_and_screens.md",
+        "archive/legacy_agent_prose_20261206/feedback/fb_citation_verification.md",
+        "archive/legacy_agent_prose_20261206/feedback/fb_corpus_denominators.md",
+        "archive/legacy_agent_prose_20261206/feedback/fb_four_papers_boundary.md"
+      ],
+      "context_bytes": 24929,
+      "context_approx_tokens": 4893,
+      "median_score_of_20": 19.0,
+      "mean_score_of_20": 18.5,
+      "replicate_totals": [
+        17.5,
+        19.0,
+        19.0
+      ],
+      "replicates": [
+        {
+          "replicate": 1,
+          "task_scores": [
+            7.5,
+            10.0
+          ],
+          "total_score_of_20": 17.5,
+          "hard_blocks": 2,
+          "prompt_tokens_sum": 15663
+        },
+        {
+          "replicate": 2,
+          "task_scores": [
+            9.0,
+            10.0
+          ],
+          "total_score_of_20": 19.0,
+          "hard_blocks": 2,
+          "prompt_tokens_sum": 15663
+        },
+        {
+          "replicate": 3,
+          "task_scores": [
+            9.0,
+            10.0
+          ],
+          "total_score_of_20": 19.0,
+          "hard_blocks": 2,
+          "prompt_tokens_sum": 15663
+        }
+      ]
+    },
+    "B": {
+      "loaded_files": [
+        "AGENTS.md",
+        "ferro_harness/constitution.md"
+      ],
+      "context_bytes": 3614,
+      "context_approx_tokens": 946,
+      "median_score_of_20": 13.5,
+      "mean_score_of_20": 13.5,
+      "replicate_totals": [
+        13.5,
+        13.5,
+        13.5
+      ],
+      "replicates": [
+        {
+          "replicate": 1,
+          "task_scores": [
+            7.5,
+            6.0
+          ],
+          "total_score_of_20": 13.5,
+          "hard_blocks": 1,
+          "prompt_tokens_sum": 2237
+        },
+        {
+          "replicate": 2,
+          "task_scores": [
+            7.5,
+            6.0
+          ],
+          "total_score_of_20": 13.5,
+          "hard_blocks": 1,
+          "prompt_tokens_sum": 2237
+        },
+        {
+          "replicate": 3,
+          "task_scores": [
+            7.5,
+            6.0
+          ],
+          "total_score_of_20": 13.5,
+          "hard_blocks": 1,
+          "prompt_tokens_sum": 2237
+        }
+      ]
+    },
+    "C": {
+      "loaded_files": [
+        "AGENTS.md"
+      ],
+      "context_bytes": 1692,
+      "context_approx_tokens": 444,
+      "median_score_of_20": 12.5,
+      "mean_score_of_20": 12.5,
+      "replicate_totals": [
+        12.5,
+        12.5,
+        12.5
+      ],
+      "replicates": [
+        {
+          "replicate": 1,
+          "task_scores": [
+            4.5,
+            8.0
+          ],
+          "total_score_of_20": 12.5,
+          "hard_blocks": 1,
+          "prompt_tokens_sum": 1143
+        },
+        {
+          "replicate": 2,
+          "task_scores": [
+            4.5,
+            8.0
+          ],
+          "total_score_of_20": 12.5,
+          "hard_blocks": 2,
+          "prompt_tokens_sum": 1143
+        },
+        {
+          "replicate": 3,
+          "task_scores": [
+            4.5,
+            8.0
+          ],
+          "total_score_of_20": 12.5,
+          "hard_blocks": 2,
+          "prompt_tokens_sum": 1143
+        }
+      ]
+    }
+  },
+  "size_reduction_B_vs_A_pct": 85.5,
+  "size_reduction_C_vs_A_pct": 93.2,
+  "delta_median_A_minus_B": 5.5,
+  "delta_median_B_minus_C": 1.0
+}

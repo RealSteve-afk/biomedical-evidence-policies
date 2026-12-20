@@ -1,0 +1,753 @@
+{
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "n_declarations": 77,
+  "n_sorry": 0,
+  "n_custom_axioms": 0,
+  "declarations": [
+    {
+      "module": "FerroKernel.lean",
+      "name": "minGrade_rank_le_left",
+      "full_name": "FerroKernel.minGrade_rank_le_left",
+      "line": 75,
+      "axioms": []
+    },
+    {
+      "module": "FerroKernel.lean",
+      "name": "minGrade_rank_le_right",
+      "full_name": "FerroKernel.minGrade_rank_le_right",
+      "line": 83,
+      "axioms": []
+    },
+    {
+      "module": "FerroKernel.lean",
+      "name": "weakest_link_bound",
+      "full_name": "FerroKernel.weakest_link_bound",
+      "line": 92,
+      "axioms": []
+    },
+    {
+      "module": "FerroKernel.lean",
+      "name": "rank_eq_zero_iff_gradeQ",
+      "full_name": "FerroKernel.rank_eq_zero_iff_gradeQ",
+      "line": 106,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "FerroKernel.lean",
+      "name": "gradeQ_absorbs_chain",
+      "full_name": "FerroKernel.gradeQ_absorbs_chain",
+      "line": 112,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "FerroKernel.lean",
+      "name": "gradeC_blocks_gradeI",
+      "full_name": "FerroKernel.gradeC_blocks_gradeI",
+      "line": 121,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "FerroKernel.lean",
+      "name": "refutation_invalidates_downstream",
+      "full_name": "FerroKernel.refutation_invalidates_downstream",
+      "line": 148,
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "FerroKernel.lean",
+      "name": "weak_causal_edge_has_rank_lt_gradeI",
+      "full_name": "FerroKernel.weak_causal_edge_has_rank_lt_gradeI",
+      "line": 177,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "FerroKernel.lean",
+      "name": "joint_le_node_bound",
+      "full_name": "FerroKernel.joint_le_node_bound",
+      "line": 202,
+      "axioms": []
+    },
+    {
+      "module": "FerroKernel.lean",
+      "name": "weak_edge_blocks_gradeI",
+      "full_name": "FerroKernel.weak_edge_blocks_gradeI",
+      "line": 211,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "FerroKernel.lean",
+      "name": "full_implies_protective",
+      "full_name": "FerroKernel.full_implies_protective",
+      "line": 314,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "FerroKernel.lean",
+      "name": "ungrounded_never_supports_dual",
+      "full_name": "FerroKernel.ungrounded_never_supports_dual",
+      "line": 388,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "FerroKernel.lean",
+      "name": "intro_only_never_supports_dual",
+      "full_name": "FerroKernel.intro_only_never_supports_dual",
+      "line": 401,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "FerroKernel.lean",
+      "name": "mixed_death_blocks_exclusivity",
+      "full_name": "FerroKernel.mixed_death_blocks_exclusivity",
+      "line": 416,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "FerroKernel.lean",
+      "name": "full_competing_protection_blocks_both_tiers",
+      "full_name": "FerroKernel.full_competing_protection_blocks_both_tiers",
+      "line": 436,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "FerroKernel.lean",
+      "name": "strict_exclusivity_implies_full_only",
+      "full_name": "FerroKernel.strict_exclusivity_implies_full_only",
+      "line": 459,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "FerroKernel.lean",
+      "name": "invalid_primary_blocks_dual",
+      "full_name": "FerroKernel.invalid_primary_blocks_dual",
+      "line": 482,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "FerroKernel.lean",
+      "name": "gradeQ_claim_always_intercepted",
+      "full_name": "FerroKernel.gradeQ_claim_always_intercepted",
+      "line": 562,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "FerroKernel.lean",
+      "name": "gradeC_claim_requires_stratification",
+      "full_name": "FerroKernel.gradeC_claim_requires_stratification",
+      "line": 569,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "FerroKernel.lean",
+      "name": "gradeI_claim_never_overblocked",
+      "full_name": "FerroKernel.gradeI_claim_never_overblocked",
+      "line": 576,
+      "axioms": []
+    },
+    {
+      "module": "FerroKernel.lean",
+      "name": "missing_setting_never_reversed",
+      "full_name": "FerroKernel.missing_setting_never_reversed",
+      "line": 582,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "FerroKernel.lean",
+      "name": "opposite_signs_implies_reversed",
+      "full_name": "FerroKernel.opposite_signs_implies_reversed",
+      "line": 592,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "FerroKernel.lean",
+      "name": "zero_setting_never_reversed",
+      "full_name": "FerroKernel.zero_setting_never_reversed",
+      "line": 608,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "BioEpistemicKernel.lean",
+      "name": "admissible_factors_through_stripRole",
+      "full_name": "BioEpistemicKernel.admissible_factors_through_stripRole",
+      "line": 189,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "BioEpistemicKernel.lean",
+      "name": "evalSupport_iff_spec",
+      "full_name": "BioEpistemicKernel.evalSupport_iff_spec",
+      "line": 256,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "BioEpistemicKernel.lean",
+      "name": "noninterference_inadmissible",
+      "full_name": "BioEpistemicKernel.noninterference_inadmissible",
+      "line": 296,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "BioEpistemicKernel.lean",
+      "name": "role_blind_invariance",
+      "full_name": "BioEpistemicKernel.role_blind_invariance",
+      "line": 329,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "BioEpistemicKernel.lean",
+      "name": "route_scoped_invalidator_preserves_independent_route",
+      "full_name": "BioEpistemicKernel.route_scoped_invalidator_preserves_independent_route",
+      "line": 373,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "BioEpistemicKernel.lean",
+      "name": "route_scoped_invalidator_insertion_preserves_independent_route",
+      "full_name": "BioEpistemicKernel.route_scoped_invalidator_insertion_preserves_independent_route",
+      "line": 400,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "BioEpistemicKernel.lean",
+      "name": "strict_implies_relaxed",
+      "full_name": "BioEpistemicKernel.strict_implies_relaxed",
+      "line": 447,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "BioEpistemicKernel.lean",
+      "name": "claim_defeater_blocks_all_routes",
+      "full_name": "BioEpistemicKernel.claim_defeater_blocks_all_routes",
+      "line": 478,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "BioEpistemicKernel.lean",
+      "name": "autoPolicy_refines",
+      "full_name": "BioEpistemicKernel.autoPolicy_refines",
+      "line": 692,
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "BioEpistemicKernel.lean",
+      "name": "icbPolicy_refines",
+      "full_name": "BioEpistemicKernel.icbPolicy_refines",
+      "line": 700,
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "BioEpistemicKernel.lean",
+      "name": "senPolicy_refines",
+      "full_name": "BioEpistemicKernel.senPolicy_refines",
+      "line": 714,
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "BioEpistemicKernel.lean",
+      "name": "llpsPolicy_refines",
+      "full_name": "BioEpistemicKernel.llpsPolicy_refines",
+      "line": 733,
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "BioEpistemicKernel.lean",
+      "name": "microPolicy_refines",
+      "full_name": "BioEpistemicKernel.microPolicy_refines",
+      "line": 748,
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "BioEpistemicKernel.lean",
+      "name": "rcd_legacy_bridge_strict",
+      "full_name": "BioEpistemicKernel.rcd_legacy_bridge_strict",
+      "line": 918,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "BioEpistemicKernel.lean",
+      "name": "rcd_legacy_bridge_full_only",
+      "full_name": "BioEpistemicKernel.rcd_legacy_bridge_full_only",
+      "line": 930,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "BioEpistemicKernel.lean",
+      "name": "witness_llps_route_isolation",
+      "full_name": "BioEpistemicKernel.witness_llps_route_isolation",
+      "line": 950,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "BioEpistemicKernel.lean",
+      "name": "witness_auto_relaxed_only",
+      "full_name": "BioEpistemicKernel.witness_auto_relaxed_only",
+      "line": 960,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "BioEpistemicKernel.lean",
+      "name": "witness_icb_contradicted",
+      "full_name": "BioEpistemicKernel.witness_icb_contradicted",
+      "line": 968,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "BioEpistemicKernel.lean",
+      "name": "witness_micro_single_cage_blocked",
+      "full_name": "BioEpistemicKernel.witness_micro_single_cage_blocked",
+      "line": 978,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "BioEpistemicKernel.lean",
+      "name": "witness_sen_nonselective_defeated",
+      "full_name": "BioEpistemicKernel.witness_sen_nonselective_defeated",
+      "line": 986,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "BioMechanisticLogic.lean",
+      "name": "mulSign_assoc",
+      "full_name": "BioMechanisticLogic.mulSign_assoc",
+      "line": 70,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "BioMechanisticLogic.lean",
+      "name": "mulSign_comm",
+      "full_name": "BioMechanisticLogic.mulSign_comm",
+      "line": 74,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "BioMechanisticLogic.lean",
+      "name": "mulSign_pos_left",
+      "full_name": "BioMechanisticLogic.mulSign_pos_left",
+      "line": 78,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "BioMechanisticLogic.lean",
+      "name": "mulSign_neg_involution",
+      "full_name": "BioMechanisticLogic.mulSign_neg_involution",
+      "line": 82,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "BioMechanisticLogic.lean",
+      "name": "mulSign_unsigned_absorbs",
+      "full_name": "BioMechanisticLogic.mulSign_unsigned_absorbs",
+      "line": 86,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "BioMechanisticLogic.lean",
+      "name": "evalChainSign_append",
+      "full_name": "BioMechanisticLogic.evalChainSign_append",
+      "line": 90,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "BioMechanisticLogic.lean",
+      "name": "paradox_iff_opposite_signs",
+      "full_name": "BioMechanisticLogic.paradox_iff_opposite_signs",
+      "line": 98,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "BioMechanisticLogic.lean",
+      "name": "joint_epistemic_mechanistic_soundness",
+      "full_name": "BioMechanisticLogic.joint_epistemic_mechanistic_soundness",
+      "line": 110,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "BioMechanisticLogic.lean",
+      "name": "zero_dose_rejected",
+      "full_name": "BioMechanisticLogic.zero_dose_rejected",
+      "line": 161,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "BioMechanisticLogic.lean",
+      "name": "brequinar_offtarget_fsp1_threshold",
+      "full_name": "BioMechanisticLogic.brequinar_offtarget_fsp1_threshold",
+      "line": 165,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "BioMechanisticLogic.lean",
+      "name": "inducer_dose_window_soundness",
+      "full_name": "BioMechanisticLogic.inducer_dose_window_soundness",
+      "line": 173,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "BioMechanisticLogic.lean",
+      "name": "autophagy_contrast_rule_consistency",
+      "full_name": "BioMechanisticLogic.autophagy_contrast_rule_consistency",
+      "line": 216,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "BioMechanisticLogic.lean",
+      "name": "opposing_path_signs_do_not_determine_total_effect",
+      "full_name": "BioMechanisticLogic.opposing_path_signs_do_not_determine_total_effect",
+      "line": 229,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "BioMechanisticLogic.lean",
+      "name": "witness_nfe2l2_hmox1_competing_branches",
+      "full_name": "BioMechanisticLogic.witness_nfe2l2_hmox1_competing_branches",
+      "line": 249,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "BioMechanisticLogic.lean",
+      "name": "typed_disjoint_context_never_contradicts",
+      "full_name": "BioMechanisticLogic.typed_disjoint_context_never_contradicts",
+      "line": 304,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "BioMechanisticLogic.lean",
+      "name": "context_erasure_creates_spurious_contradiction",
+      "full_name": "BioMechanisticLogic.context_erasure_creates_spurious_contradiction",
+      "line": 316,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "BioMechanisticLogic.lean",
+      "name": "dixon2012_gao2019_mitochondria_typed_reconciliation",
+      "full_name": "BioMechanisticLogic.dixon2012_gao2019_mitochondria_typed_reconciliation",
+      "line": 331,
+      "axioms": []
+    },
+    {
+      "module": "BioMechanisticLogic.lean",
+      "name": "fang2019_cardiac_nfe2l2_hmox1_typed_reconciliation",
+      "full_name": "BioMechanisticLogic.fang2019_cardiac_nfe2l2_hmox1_typed_reconciliation",
+      "line": 350,
+      "axioms": []
+    },
+    {
+      "module": "BioMechanisticLogic.lean",
+      "name": "nf2_yap1_density_epistasis_typed_reconciliation",
+      "full_name": "BioMechanisticLogic.nf2_yap1_density_epistasis_typed_reconciliation",
+      "line": 364,
+      "axioms": []
+    },
+    {
+      "module": "KernelSelfAudit.lean",
+      "name": "all_six_instantiated_policies_nonempty_obligations",
+      "full_name": "KernelSelfAudit.all_six_instantiated_policies_nonempty_obligations",
+      "line": 37,
+      "axioms": []
+    },
+    {
+      "module": "KernelSelfAudit.lean",
+      "name": "nonempty_policy_blocks_empty_facts",
+      "full_name": "KernelSelfAudit.nonempty_policy_blocks_empty_facts",
+      "line": 49,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "KernelSelfAudit.lean",
+      "name": "micro_single_cage_blocks_strict_preserves_relaxed",
+      "full_name": "KernelSelfAudit.micro_single_cage_blocks_strict_preserves_relaxed",
+      "line": 71,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "KernelSelfAudit.lean",
+      "name": "stepwise_detects_double_cancellation",
+      "full_name": "KernelSelfAudit.stepwise_detects_double_cancellation",
+      "line": 91,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "KernelSelfAudit.lean",
+      "name": "zero_dose_always_rejected",
+      "full_name": "KernelSelfAudit.zero_dose_always_rejected",
+      "line": 99,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "KernelSelfAudit.lean",
+      "name": "kitagawa_stratum_exact_identity",
+      "full_name": "KernelSelfAudit.kitagawa_stratum_exact_identity",
+      "line": 104,
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "KernelSelfAudit.lean",
+      "name": "kitagawa_list_exact_identity",
+      "full_name": "KernelSelfAudit.kitagawa_list_exact_identity",
+      "line": 125,
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "KernelSelfAudit.lean",
+      "name": "xor_parity_3hop_characterization",
+      "full_name": "KernelSelfAudit.xor_parity_3hop_characterization",
+      "line": 141,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "ConjectureTriageKernel.lean",
+      "name": "duplicate_event_idempotence",
+      "full_name": "ConjectureTriageV2.duplicate_event_idempotence",
+      "line": 269,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "ConjectureTriageKernel.lean",
+      "name": "compounded_hold_requires_distinct_event_witnesses",
+      "full_name": "ConjectureTriageV2.compounded_hold_requires_distinct_event_witnesses",
+      "line": 281,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "ConjectureTriageKernel.lean",
+      "name": "pos_ctrl_fail_never_triggers_hold",
+      "full_name": "ConjectureTriageV2.pos_ctrl_fail_never_triggers_hold",
+      "line": 312,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "ConjectureTriageKernel.lean",
+      "name": "thoroughness_events_noninterference",
+      "full_name": "ConjectureTriageV2.thoroughness_events_noninterference",
+      "line": 328,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "ConjectureTriageKernel.lean",
+      "name": "support_blocks_cannot_wash_out_hold",
+      "full_name": "ConjectureTriageV2.support_blocks_cannot_wash_out_hold",
+      "line": 349,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "ConjectureTriageKernel.lean",
+      "name": "competing_mechanism_blocks_tierA",
+      "full_name": "ConjectureTriageV2.competing_mechanism_blocks_tierA",
+      "line": 357,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "ConjectureTriageKernel.lean",
+      "name": "tierA_clean_soundness",
+      "full_name": "ConjectureTriageV2.tierA_clean_soundness",
+      "line": 375,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,383 @@
+{
+  "model": "deepseek-v4-flash-vision-exp",
+  "run_sha256": "eb03a462cc90d77910c6dc892226b50ab4b909b3161feacedec53acb393ee3de",
+  "batch1_jsonl_sha256": "36e75e5ad1ca2ec1397b280d387875500a46914cb97031610df491655f3ed6e3",
+  "n_total": 1923,
+  "n_ok": 1923,
+  "n_err": 0,
+  "quote_grounding": {
+    "total_spans": 16284,
+    "verified_spans": 16183,
+    "exact_verification_rate_pct": 99.38
+  },
+  "stage3_escalation": {
+    "n_escalated": 70,
+    "escalation_rate_pct": 3.64
+  },
+  "deterministic_guards_triggered": {
+    "oxygen_co2_downgraded": 8,
+    "non_orthogonal_agent": 139,
+    "wb_buffer_trap": 2
+  },
+  "distractor_sink_total": 4618,
+  "distractor_sink_breakdown": {
+    "other_polysemy": 1468,
+    "polyacrylamide_sds_page_gel": 1010,
+    "selenoprotein_or_gpx4_mention": 584,
+    "dtt_or_2me_western_blot_or_lysis_buffer": 442,
+    "sec_time_unit_seconds": 971,
+    "bcs_or_ttm_non_chelator_acronym": 133,
+    "dtt_or_2me_routine_culture_antioxidant": 10
+  },
+  "distractor_sink_grounded_total": 4578,
+  "distractor_sink_grounded_breakdown": {
+    "other_polysemy": 1462,
+    "polyacrylamide_sds_page_gel": 1005,
+    "selenoprotein_or_gpx4_mention": 568,
+    "dtt_or_2me_western_blot_or_lysis_buffer": 435,
+    "sec_time_unit_seconds": 966,
+    "bcs_or_ttm_non_chelator_acronym": 132,
+    "dtt_or_2me_routine_culture_antioxidant": 10
+  },
+  "domains": {
+    "C": {
+      "n_orig": 1447,
+      "n_mechanistic_or_applied_wet": 470,
+      "n_any_wet": 1072,
+      "archetype_counts": {
+        "bioinfo_only": 355,
+        "bioinfo_with_minimal_wetlab": 602,
+        "applied_nanomaterial_or_tcm_wet_lab": 236,
+        "mechanistic_wet_lab": 234,
+        "non_original_or_protocol": 11,
+        "clinical_observational_only": 9
+      },
+      "archetype_pct": {
+        "bioinfo_only": 24.53,
+        "bioinfo_with_minimal_wetlab": 41.6,
+        "applied_nanomaterial_or_tcm_wet_lab": 16.31,
+        "mechanistic_wet_lab": 16.17,
+        "non_original_or_protocol": 0.76,
+        "clinical_observational_only": 0.62
+      },
+      "wet_lab_depth_counts": {
+        "none": 371,
+        "expression_only_qpcr_wb_ihc": 412,
+        "functional_viability_or_kd_oe": 226,
+        "mechanistic_rescue_and_genetic": 438
+      },
+      "domain_relevance_counts": {
+        "computational_primary_focus": 791,
+        "secondary_or_mixed_rcd": 160,
+        "background_mention_only": 17,
+        "experimental_primary_focus": 479
+      },
+      "orig_metrics_pct": {
+        "v1_regex_dual_pct": 5.53,
+        "primary_rescue_tested_pct": 32.14,
+        "primary_rescue_positive_pct": 28.89,
+        "extended_rescue_tested_pct": 9.61,
+        "orth_control_tested_pct": 8.71,
+        "dual_tested_linked_pct": 6.84,
+        "dual_tested_linked_ci95": [
+          5.65,
+          8.26
+        ],
+        "dual_supportive_linked_pct": 5.32,
+        "dual_supportive_linked_ci95": [
+          4.28,
+          6.6
+        ],
+        "dual_tested_any_unlinked_pct": 8.29,
+        "state_density_pct": 38.63,
+        "state_media_pct": 50.17,
+        "state_oxygen_explicit_pct": 3.04,
+        "state_oxygen_implicit_co2_pct": 41.6,
+        "state_selenium_pct": 0.21,
+        "state_stiffness_pct": 0.35
+      },
+      "mechanistic_applied_wet_metrics_pct": {
+        "primary_rescue_tested_pct": 73.83,
+        "dual_tested_linked_pct": 20.43,
+        "dual_tested_linked_ci95": [
+          17.03,
+          24.3
+        ],
+        "dual_supportive_linked_pct": 15.74,
+        "dual_supportive_linked_ci95": [
+          12.73,
+          19.31
+        ],
+        "state_oxygen_explicit_pct": 7.23,
+        "state_oxygen_implicit_co2_pct": 64.26,
+        "state_density_pct": 72.98,
+        "state_selenium_pct": 0.43,
+        "state_stiffness_pct": 1.06
+      },
+      "regex_vs_llm_dual_2x2": {
+        "R+L+": 66,
+        "R+L-": 14,
+        "R-L+": 33,
+        "R-L-": 1332,
+        "n_paired": 1445,
+        "n_unmatched_regex": 2
+      },
+      "yearly_breakdown": {
+        "2022": {
+          "n_orig": 217,
+          "n_mechanistic_or_applied_wet": 1,
+          "bioinfo_only_pct": 57.14,
+          "bioinfo_min_wet_pct": 41.47,
+          "mechanistic_wet_pct": 0.46,
+          "orig_primary_rescue_pct": 5.07,
+          "orig_dual_linked_pct": 0.0,
+          "orig_dual_linked_ci95": [
+            0.0,
+            1.74
+          ],
+          "orig_dual_supportive_pct": 0.0,
+          "mech_wet_dual_linked_pct": 0.0,
+          "mech_wet_dual_supportive_pct": 0.0,
+          "oxygen_explicit_pct": 0.46,
+          "oxygen_implicit_co2_pct": 18.89,
+          "density_pct": 7.83
+        },
+        "2023": {
+          "n_orig": 322,
+          "n_mechanistic_or_applied_wet": 15,
+          "bioinfo_only_pct": 37.89,
+          "bioinfo_min_wet_pct": 57.14,
+          "mechanistic_wet_pct": 3.42,
+          "orig_primary_rescue_pct": 10.87,
+          "orig_dual_linked_pct": 2.17,
+          "orig_dual_linked_ci95": [
+            1.06,
+            4.42
+          ],
+          "orig_dual_supportive_pct": 1.55,
+          "mech_wet_dual_linked_pct": 33.33,
+          "mech_wet_dual_supportive_pct": 20.0,
+          "oxygen_explicit_pct": 0.93,
+          "oxygen_implicit_co2_pct": 30.12,
+          "density_pct": 22.67
+        },
+        "2024": {
+          "n_orig": 290,
+          "n_mechanistic_or_applied_wet": 77,
+          "bioinfo_only_pct": 21.03,
+          "bioinfo_min_wet_pct": 51.03,
+          "mechanistic_wet_pct": 10.69,
+          "orig_primary_rescue_pct": 26.21,
+          "orig_dual_linked_pct": 4.14,
+          "orig_dual_linked_ci95": [
+            2.38,
+            7.09
+          ],
+          "orig_dual_supportive_pct": 3.1,
+          "mech_wet_dual_linked_pct": 15.58,
+          "mech_wet_dual_supportive_pct": 11.69,
+          "oxygen_explicit_pct": 3.45,
+          "oxygen_implicit_co2_pct": 43.45,
+          "density_pct": 39.31
+        },
+        "2025": {
+          "n_orig": 310,
+          "n_mechanistic_or_applied_wet": 155,
+          "bioinfo_only_pct": 9.35,
+          "bioinfo_min_wet_pct": 39.03,
+          "mechanistic_wet_pct": 24.84,
+          "orig_primary_rescue_pct": 47.42,
+          "orig_dual_linked_pct": 9.68,
+          "orig_dual_linked_ci95": [
+            6.86,
+            13.48
+          ],
+          "orig_dual_supportive_pct": 6.45,
+          "mech_wet_dual_linked_pct": 18.71,
+          "mech_wet_dual_supportive_pct": 12.26,
+          "oxygen_explicit_pct": 4.19,
+          "oxygen_implicit_co2_pct": 52.9,
+          "density_pct": 53.55
+        },
+        "2026": {
+          "n_orig": 308,
+          "n_mechanistic_or_applied_wet": 222,
+          "bioinfo_only_pct": 6.17,
+          "bioinfo_min_wet_pct": 19.16,
+          "mechanistic_wet_pct": 37.01,
+          "orig_primary_rescue_pct": 63.64,
+          "orig_dual_linked_pct": 16.23,
+          "orig_dual_linked_ci95": [
+            12.54,
+            20.76
+          ],
+          "orig_dual_supportive_pct": 13.96,
+          "mech_wet_dual_linked_pct": 22.52,
+          "mech_wet_dual_supportive_pct": 19.37,
+          "oxygen_explicit_pct": 5.52,
+          "oxygen_implicit_co2_pct": 56.49,
+          "density_pct": 61.36
+        }
+      }
+    },
+    "D": {
+      "n_orig": 476,
+      "n_mechanistic_or_applied_wet": 62,
+      "n_any_wet": 358,
+      "archetype_counts": {
+        "bioinfo_with_minimal_wetlab": 296,
+        "non_original_or_protocol": 6,
+        "mechanistic_wet_lab": 40,
+        "bioinfo_only": 112,
+        "applied_nanomaterial_or_tcm_wet_lab": 22
+      },
+      "archetype_pct": {
+        "bioinfo_with_minimal_wetlab": 62.18,
+        "non_original_or_protocol": 1.26,
+        "mechanistic_wet_lab": 8.4,
+        "bioinfo_only": 23.53,
+        "applied_nanomaterial_or_tcm_wet_lab": 4.62
+      },
+      "wet_lab_depth_counts": {
+        "expression_only_qpcr_wb_ihc": 197,
+        "functional_viability_or_kd_oe": 98,
+        "none": 118,
+        "mechanistic_rescue_and_genetic": 63
+      },
+      "domain_relevance_counts": {
+        "computational_primary_focus": 347,
+        "experimental_primary_focus": 79,
+        "background_mention_only": 5,
+        "secondary_or_mixed_rcd": 45
+      },
+      "orig_metrics_pct": {
+        "v1_regex_dual_pct": 7.56,
+        "primary_rescue_tested_pct": 24.37,
+        "primary_rescue_positive_pct": 18.91,
+        "extended_rescue_tested_pct": 8.82,
+        "orth_control_tested_pct": 10.29,
+        "dual_tested_linked_pct": 8.19,
+        "dual_tested_linked_ci95": [
+          6.05,
+          11.0
+        ],
+        "dual_supportive_linked_pct": 6.72,
+        "dual_supportive_linked_ci95": [
+          4.8,
+          9.34
+        ],
+        "dual_tested_any_unlinked_pct": 9.45,
+        "state_density_pct": 34.87,
+        "state_media_pct": 48.95,
+        "state_oxygen_explicit_pct": 1.68,
+        "state_oxygen_implicit_co2_pct": 41.18,
+        "state_selenium_pct": 0.21,
+        "state_stiffness_pct": 0.0
+      },
+      "mechanistic_applied_wet_metrics_pct": {
+        "primary_rescue_tested_pct": 91.94,
+        "dual_tested_linked_pct": 51.61,
+        "dual_tested_linked_ci95": [
+          39.45,
+          63.59
+        ],
+        "dual_supportive_linked_pct": 40.32,
+        "dual_supportive_linked_ci95": [
+          29.02,
+          52.75
+        ],
+        "state_oxygen_explicit_pct": 4.84,
+        "state_oxygen_implicit_co2_pct": 72.58,
+        "state_density_pct": 77.42,
+        "state_selenium_pct": 1.61,
+        "state_stiffness_pct": 0.0
+      },
+      "regex_vs_llm_dual_2x2": {
+        "R+L+": 31,
+        "R+L-": 5,
+        "R-L+": 8,
+        "R-L-": 432,
+        "n_paired": 476,
+        "n_unmatched_regex": 0
+      },
+      "yearly_breakdown": {
+        "2023": {
+          "n_orig": 61,
+          "n_mechanistic_or_applied_wet": 2,
+          "bioinfo_only_pct": 39.34,
+          "bioinfo_min_wet_pct": 54.1,
+          "mechanistic_wet_pct": 3.28,
+          "orig_primary_rescue_pct": 11.48,
+          "orig_dual_linked_pct": 4.92,
+          "orig_dual_linked_ci95": [
+            1.69,
+            13.49
+          ],
+          "orig_dual_supportive_pct": 4.92,
+          "mech_wet_dual_linked_pct": 100.0,
+          "mech_wet_dual_supportive_pct": 100.0,
+          "oxygen_explicit_pct": 0.0,
+          "oxygen_implicit_co2_pct": 27.87,
+          "density_pct": 22.95
+        },
+        "2024": {
+          "n_orig": 182,
+          "n_mechanistic_or_applied_wet": 8,
+          "bioinfo_only_pct": 26.92,
+          "bioinfo_min_wet_pct": 68.13,
+          "mechanistic_wet_pct": 2.2,
+          "orig_primary_rescue_pct": 14.29,
+          "orig_dual_linked_pct": 4.4,
+          "orig_dual_linked_ci95": [
+            2.24,
+            8.43
+          ],
+          "orig_dual_supportive_pct": 3.85,
+          "mech_wet_dual_linked_pct": 62.5,
+          "mech_wet_dual_supportive_pct": 50.0,
+          "oxygen_explicit_pct": 1.1,
+          "oxygen_implicit_co2_pct": 37.91,
+          "density_pct": 28.02
+        },
+        "2025": {
+          "n_orig": 142,
+          "n_mechanistic_or_applied_wet": 20,
+          "bioinfo_only_pct": 16.9,
+          "bioinfo_min_wet_pct": 68.31,
+          "mechanistic_wet_pct": 9.86,
+          "orig_primary_rescue_pct": 25.35,
+          "orig_dual_linked_pct": 4.93,
+          "orig_dual_linked_ci95": [
+            2.41,
+            9.83
+          ],
+          "orig_dual_supportive_pct": 4.23,
+          "mech_wet_dual_linked_pct": 30.0,
+          "mech_wet_dual_supportive_pct": 25.0,
+          "oxygen_explicit_pct": 2.11,
+          "oxygen_implicit_co2_pct": 46.48,
+          "density_pct": 38.73
+        },
+        "2026": {
+          "n_orig": 91,
+          "n_mechanistic_or_applied_wet": 32,
+          "bioinfo_only_pct": 16.48,
+          "bioinfo_min_wet_pct": 46.15,
+          "mechanistic_wet_pct": 21.98,
+          "orig_primary_rescue_pct": 51.65,
+          "orig_dual_linked_pct": 23.08,
+          "orig_dual_linked_ci95": [
+            15.62,
+            32.72
+          ],
+          "orig_dual_supportive_pct": 17.58,
+          "mech_wet_dual_linked_pct": 59.38,
+          "mech_wet_dual_supportive_pct": 43.75,
+          "oxygen_explicit_pct": 3.3,
+          "oxygen_implicit_co2_pct": 48.35,
+          "density_pct": 50.55
+        }
+      }
+    }
+  }
+}

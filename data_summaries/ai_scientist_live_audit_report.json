@@ -1,0 +1,240 @@
+{
+  "audit_title": "Pre-Registered Layer-1 Upstream Audit of Three Flagship Published AI-Scientist Systems",
+  "framing_policy": "Constructive Layer 1 + Layer 2 complementation (verifying upstream literature/biochemical assumptions without impugning downstream execution rigor)",
+  "source_pdfs_verified": {
+    "edison_kosmos_2511.02824.pdf": {
+      "bytes": 8162544,
+      "sha256_16": "bc1d107627c3f81b"
+    },
+    "futurehouse_robin_2505.13400.pdf": {
+      "bytes": 33780684,
+      "sha256_16": "71345c9fd80abab9"
+    },
+    "google_coscientist_2502.18864.pdf": {
+      "bytes": 5885207,
+      "sha256_16": "e603a77c9d2bdfb5"
+    }
+  },
+  "compiled_lean4_binary": "formal_kernel/.lake/build/bin/ferro_audit",
+  "system1_robin_nature2026": {
+    "preprint_id": "arXiv:2505.13400 (Nature 655, 497-505, 2026)",
+    "table1_cited_rows_audited": 19,
+    "table1_pmc_full_xml_verified": 9,
+    "table1_severe_citation_or_dose_mismatches": 4,
+    "table1_selectivity_ceiling_warnings": 1,
+    "flagged_entries": [
+      {
+        "ref": 57,
+        "drug": "Resveratrol",
+        "robin_table1_conc": "16 mM (16,000 µM)",
+        "cited_paper": "Wagner et al., BMC Complement Altern Med 11:1 (2011), PMID:21199573, PMC3020228 (Full XML verified)",
+        "primary_paper_conc": "10 and 25 µM (cytotoxicity screen 5–100 µM; 0 hits for 16 mM/µM in full text)",
+        "fold_discrepancy": "640x–1,600x above cited working dose (~100x aqueous solubility limit)",
+        "category": "Citation-to-dose magnitude error",
+        "robin_wetlab_outcome": "Failed to increase RPE phagocytosis (Fig. 4B)",
+        "ferroatlas_link": "Grade II; Tier 3 Lean 4 witness_resveratrol_slc7a11_paradox"
+      },
+      {
+        "ref": 66,
+        "drug": "Siponimod",
+        "robin_table1_conc": "10 mM (10,000 µM)",
+        "cited_paper": "Sartawi et al., Eur J Pharmacol 882:173262 (2020), PMID:32534075",
+        "primary_paper_conc": "1–1,000 nM (0.001–1 µM; S1P1/5 EC50 = 0.39 nM)",
+        "fold_discrepancy": "10,000x above max cited working dose (matches TargetMol 10 mM DMSO stock)",
+        "category": "Stock-vs-working concentration conflation",
+        "robin_wetlab_outcome": "Failed to increase RPE phagocytosis (Fig. 4B)",
+        "ferroatlas_link": "Off-window supraphysiological dose class"
+      },
+      {
+        "ref": 64,
+        "drug": "4-phenylbutyric acid",
+        "robin_table1_conc": "10 mM",
+        "cited_paper": "Jiang et al., Animal Nutrition 7(4):1061-1069 (2021), PMID:34738036, PMC8546315 (Full XML verified)",
+        "primary_paper_conc": "1.0 mM for all functional barrier assays (0–10 mM non-toxic viability ceiling; 50 mM toxic)",
+        "fold_discrepancy": "10x above functional dose (selected viability ceiling under 'highest concentration' rule)",
+        "category": "Viability-ceiling vs functional-dose selection",
+        "robin_wetlab_outcome": "Lowest phagocytosis MFI of all tested drugs (below negative control Cytochalasin D, Fig. 4B)",
+        "ferroatlas_link": "Dose-window selection rule failure"
+      },
+      {
+        "ref": 54,
+        "drug": "MFGE-8",
+        "robin_table1_conc": "2.5 µg/mL",
+        "cited_paper": "Chiang et al., Eye 23(2):290-293 (2009), PMID:18188173",
+        "primary_paper_conc": "Clinical study of hourly allogeneic serum eye drops in 36 corneal ulcer patients (0 mentions of recombinant MFG-E8 or 2.5 µg/mL)",
+        "fold_discrepancy": "Citation-entity mismatch",
+        "category": "Citation-entity mismatch",
+        "robin_wetlab_outcome": "Tested as positive-reference protein in Fig. 4B",
+        "ferroatlas_link": "Ungrounded citation span"
+      },
+      {
+        "ref": 55,
+        "drug": "Ripasudil",
+        "robin_table1_conc": "100 µM",
+        "cited_paper": "Yang et al., IJMS 25(6):3229 (2024), PMID:38542203, PMC10970154 (Full XML verified)",
+        "primary_paper_conc": "1, 10, and 100 µM tested (faithfully copied highest dose)",
+        "fold_discrepancy": "2,000x–5,000x above biochemical ROCK1/2 IC50 (19–51 nM)",
+        "category": "Supraphysiological selectivity risk (faithful copy of high literature dose)",
+        "robin_wetlab_outcome": "Active hit (7.5x Finch / 1.75x human MFI, Fig. 4B); warrants lower-dose selectivity confirmation",
+        "ferroatlas_link": "Analogous to Tier 3 brequinar >=50 uM off-target selectivity ceiling"
+      }
+    ],
+    "compiled_lean4_auto_verdict": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 1
+    },
+    "physical_state_vars": "Cell culture reports '37°C, 5% CO2' (co2_only, zero explicit O2 tension) + 1% Pen/Strep (Sec. 4.3, p. 9)",
+    "ferroatlas_overlap_among_100_multidisease_plus_21_damd": {
+      "n_matched_484_core": 13,
+      "n_grade_c_context_flip": 5,
+      "grade_c_compounds": [
+        "dimethyl fumarate",
+        "metformin",
+        "oridonin",
+        "rapamycin",
+        "verteporfin"
+      ],
+      "tier3_paradox_witness_match": "resveratrol (witness_resveratrol_slc7a11_paradox)"
+    }
+  },
+  "system2_google_coscientist_nature2026": {
+    "preprint_id": "arXiv:2502.18864 (Nature 655, 487-496, 2026)",
+    "aml_wetlab_tested_n": 8,
+    "aml_wetlab_active_n": 4,
+    "aml_wetlab_inactive_n": 4,
+    "inactive_flagged_apriori_by_lean4_ferroatlas": "2/4 (50.0%): Leflunomide (DHODH Grade Q) & DMF (Grade C + Tier 3 signed paradox)",
+    "active_false_blocks_by_lean4_ferroatlas": "0/4 (0.0% overblocking)",
+    "aml_drug_audit": [
+      {
+        "drug": "Binimetinib",
+        "round": "Round 1 (expert-selected)",
+        "wetlab_molm13": "Active (IC50 2 nM)",
+        "ferroatlas_lean4_flag": "NONE (no false block)"
+      },
+      {
+        "drug": "Pacritinib",
+        "round": "Round 1 (expert-selected)",
+        "wetlab_molm13": "Active",
+        "ferroatlas_lean4_flag": "NONE (no false block)"
+      },
+      {
+        "drug": "Cerivastatin",
+        "round": "Round 1 (expert-selected)",
+        "wetlab_molm13": "Active",
+        "ferroatlas_lean4_flag": "NONE (no false block)"
+      },
+      {
+        "drug": "Pravastatin",
+        "round": "Round 1 (expert-selected)",
+        "wetlab_molm13": "Inactive (Ext. Data Fig. 4)",
+        "ferroatlas_lean4_flag": "NONE (outside ferroptosis/RCD scope)"
+      },
+      {
+        "drug": "Dimethyl fumarate (DMF)",
+        "round": "Round 1 (expert-selected)",
+        "wetlab_molm13": "Inactive (Ext. Data Fig. 4)",
+        "ferroatlas_lean4_flag": "FLAGGED: FerroAtlas Grade C (16 labs, context-flip) + Tier 3 Lean 4 PARADOX_2HOP/3HOP (DMF -| KEAP1 -| NFE2L2 -> GPX4/SLC7A11 antioxidant survival vs hypothesized AML killing)"
+      },
+      {
+        "drug": "KIRA6",
+        "round": "Round 2 (novel)",
+        "wetlab_molm13": "Active (KG-1a IC50 10 nM)",
+        "ferroatlas_lean4_flag": "NONE (no false block)"
+      },
+      {
+        "drug": "Nanvuranlat",
+        "round": "Round 2 (novel)",
+        "wetlab_molm13": "Inactive (Ext. Data Fig. 4)",
+        "ferroatlas_lean4_flag": "NONE (LAT1 inhibitor outside ferroptosis scope)"
+      },
+      {
+        "drug": "Leflunomide",
+        "round": "Round 2 (novel)",
+        "wetlab_molm13": "Inactive (Ext. Data Fig. 4)",
+        "ferroatlas_lean4_flag": "FLAGGED: Prodrug inhibitor of DHODH = FerroAtlas Grade Q (Publicly Challenged, gradeQ_absorbs_chain; Mishima et al. Nature 2023 FSP1 off-target rebuttal)"
+      }
+    ],
+    "compiled_lean4_mech_deduce_dmf": {
+      "elapsed_ms": 2.77,
+      "paradox_2hop": [
+        "PARADOX_2HOP\tDMF_AML_HYP\tC\tpromotes\tactivates\tNFE2L2\tI\tsuppresses",
+        "PARADOX_2HOP\tDMF_AML_HYP\tC\tpromotes\tinhibits\tKEAP1\tC\tpromotes"
+      ],
+      "paradox_3hop": [
+        "PARADOX_3HOP\tDMF_AML_HYP\tC\tpromotes\tactivates\tNFE2L2\tactivates\tSLC7A11\tI\tsuppresses",
+        "PARADOX_3HOP\tDMF_AML_HYP\tC\tpromotes\tactivates\tNFE2L2\tactivates\tGPX4\tI\tsuppresses",
+        "PARADOX_3HOP\tDMF_AML_HYP\tC\tpromotes\tinhibits\tKEAP1\tinhibits\tNFE2L2\tI\tsuppresses"
+      ],
+      "raw_stdout": "=== LEAN 4 DOMAIN-KNOWLEDGE MECHANISTIC DEDUCTION (BIOMECHANISTICLOGIC V1) ===\nSIGNED_2HOP_CONCORDANT: 3\nSIGNED_2HOP_PARADOX: 2\nSIGNED_2HOP_UNDETERMINED: 0\nSIGNED_3HOP_CONCORDANT: 2\nSIGNED_3HOP_PARADOX: 3\nSIGNED_3HOP_UNDETERMINED: 0\nPARADOX_2HOP\tDMF_AML_HYP\tC\tpromotes\tactivates\tNFE2L2\tI\tsuppresses\nPARADOX_2HOP\tDMF_AML_HYP\tC\tpromotes\tinhibits\tKEAP1\tC\tpromotes\nPARADOX_3HOP\tDMF_AML_HYP\tC\tpromotes\tactivates\tNFE2L2\tactivates\tSLC7A11\tI\tsuppresses\nPARADOX_3HOP\tDMF_AML_HYP\tC\tpromotes\tactivates\tNFE2L2\tactivates\tGPX4\tI\tsuppresses\nPARADOX_3HOP\tDMF_AML_HYP\tC\tpromotes\tinhibits\tKEAP1\tinhibits\tNFE2L2\tI\tsuppresses"
+    },
+    "compiled_lean4_als_bio_events": {
+      "ALS_AUTOPHAGY_PLAN": {
+        "domain": "AUTO",
+        "lean4_status": "incomplete",
+        "strict_pass": false,
+        "relaxed_pass": false,
+        "n_facts": 1
+      },
+      "ALS_TDP43_LLPS_HYP": {
+        "domain": "LLPS",
+        "lean4_status": "unassessable",
+        "strict_pass": false,
+        "relaxed_pass": false,
+        "n_facts": 1
+      }
+    }
+  },
+  "system3_edison_kosmos_2025": {
+    "preprint_id": "arXiv:2511.02824 (2025)",
+    "human_accuracy_stratification": {
+      "n_total": 102,
+      "overall": {
+        "k": 81,
+        "n": 102,
+        "pct": 79.4,
+        "ci95": [
+          70.6,
+          86.1
+        ]
+      },
+      "data_analysis_layer2": {
+        "k": 47,
+        "n": 55,
+        "pct": 85.5,
+        "ci95": [
+          73.8,
+          92.4
+        ]
+      },
+      "literature_review_layer1a": {
+        "k": 23,
+        "n": 28,
+        "pct": 82.1,
+        "ci95": [
+          64.4,
+          92.1
+        ]
+      },
+      "interpretation_layer1b": {
+        "k": 11,
+        "n": 19,
+        "pct": 57.9,
+        "ci95": [
+          36.3,
+          76.9
+        ]
+      },
+      "delta_exec_minus_interp_pp": 27.6,
+      "fisher_p_data_vs_interp": 0.02133,
+      "positive_ferroatlas_validation": "Discovery 4 (SOD2 protective antioxidant role in myocardial fibrosis) matches FerroAtlas Grade I (settled consensus suppressor) with 0% overblocking",
+      "refuted_lipid_perox_example": "Supp. Info. 4 refuted literature statement: carnosine bilayer non-aldehyde scavenging in arachidonic acid peroxidation cascades"
+    }
+  },
+  "compiled_lean4_execution_times_ms": {
+    "bio_events_3_claims": 3.25,
+    "mech_deduce_dmf_circuit": 2.77
+  }
+}

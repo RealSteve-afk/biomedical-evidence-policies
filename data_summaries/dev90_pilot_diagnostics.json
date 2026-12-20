@@ -1,0 +1,130 @@
+{
+  "model": "deepseek-v4-flash-vision-exp",
+  "n_total": 90,
+  "n_ok": 90,
+  "n_err": 0,
+  "quote_grounding": {
+    "total_spans": 850,
+    "verified_spans": 803,
+    "exact_verification_rate_pct": 94.47
+  },
+  "stage3_escalation": {
+    "n_escalated": 8,
+    "escalation_rate_pct": 8.89,
+    "reason_breakdown": {
+      "quote_grounding_failed": 33,
+      "section_downgrade": 10
+    }
+  },
+  "deterministic_polysemy_guards_triggered": {
+    "non_orthogonal_agent": 20,
+    "oxygen_co2_downgraded": 1
+  },
+  "distractor_sink_captured_total": 167,
+  "distractor_sink_breakdown": {
+    "polyacrylamide_sds_page_gel": 48,
+    "dtt_or_2me_western_blot_or_lysis_buffer": 23,
+    "sec_time_unit_seconds": 42,
+    "selenoprotein_or_gpx4_mention": 31,
+    "other_polysemy": 18,
+    "dtt_or_2me_routine_culture_antioxidant": 4,
+    "bcs_or_ttm_non_chelator_acronym": 1
+  },
+  "throughput_and_projections_w4": {
+    "mean_prompt_tokens": 13491.2,
+    "median_prompt_tokens": 12029.0,
+    "mean_completion_tokens": 1682.0,
+    "median_completion_tokens": 1210.5,
+    "mean_latency_per_worker_sec": 56.52,
+    "effective_sec_per_paper_w4": 14.13,
+    "est_hours_CD_1923_w4": 7.55,
+    "est_hours_all_14306_w4": 56.15,
+    "est_api_cost_usd": 0.0
+  },
+  "by_domain": {
+    "F": {
+      "n": 30,
+      "archetypes": {
+        "bioinfo_only": 1,
+        "mechanistic_wet_lab": 24,
+        "non_original_or_protocol": 5
+      },
+      "regex_bioinfo_only_n": null,
+      "llm_bioinfo_only_n": 1,
+      "llm_bioinfo_min_wet_n": 0,
+      "regex_dual_n": 14,
+      "llm_dual_tested_linked_n": 7,
+      "llm_dual_supportive_linked_n": 7,
+      "llm_dual_any_unlinked_n": 8,
+      "dual_2x2_regex_vs_linked": {
+        "R+L+": 7,
+        "R+L-": 7,
+        "R-L+": 0,
+        "R-L-": 16
+      },
+      "llm_primary_rescue_n": 20,
+      "llm_oxygen_explicit_n": 2,
+      "llm_oxygen_implicit_co2_n": 14,
+      "llm_selenium_n": 1,
+      "llm_stiffness_n": 0,
+      "llm_density_n": 16
+    },
+    "C": {
+      "n": 30,
+      "archetypes": {
+        "bioinfo_only": 9,
+        "bioinfo_with_minimal_wetlab": 9,
+        "mechanistic_wet_lab": 10,
+        "applied_nanomaterial_or_tcm_wet_lab": 2
+      },
+      "regex_bioinfo_only_n": 11,
+      "llm_bioinfo_only_n": 9,
+      "llm_bioinfo_min_wet_n": 9,
+      "regex_dual_n": 8,
+      "llm_dual_tested_linked_n": 7,
+      "llm_dual_supportive_linked_n": 4,
+      "llm_dual_any_unlinked_n": 8,
+      "dual_2x2_regex_vs_linked": {
+        "R+L+": 7,
+        "R+L-": 1,
+        "R-L+": 0,
+        "R-L-": 22
+      },
+      "llm_primary_rescue_n": 11,
+      "llm_oxygen_explicit_n": 2,
+      "llm_oxygen_implicit_co2_n": 14,
+      "llm_selenium_n": 0,
+      "llm_stiffness_n": 0,
+      "llm_density_n": 12
+    },
+    "D": {
+      "n": 30,
+      "archetypes": {
+        "bioinfo_only": 8,
+        "bioinfo_with_minimal_wetlab": 15,
+        "mechanistic_wet_lab": 5,
+        "applied_nanomaterial_or_tcm_wet_lab": 1,
+        "non_original_or_protocol": 1
+      },
+      "regex_bioinfo_only_n": 10,
+      "llm_bioinfo_only_n": 8,
+      "llm_bioinfo_min_wet_n": 15,
+      "regex_dual_n": 10,
+      "llm_dual_tested_linked_n": 6,
+      "llm_dual_supportive_linked_n": 6,
+      "llm_dual_any_unlinked_n": 6,
+      "dual_2x2_regex_vs_linked": {
+        "R+L+": 6,
+        "R+L-": 4,
+        "R-L+": 0,
+        "R-L-": 20
+      },
+      "llm_primary_rescue_n": 7,
+      "llm_oxygen_explicit_n": 1,
+      "llm_oxygen_implicit_co2_n": 13,
+      "llm_selenium_n": 0,
+      "llm_stiffness_n": 0,
+      "llm_density_n": 9
+    }
+  }
+}

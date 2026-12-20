@@ -1,0 +1,318 @@
+{
+  "schema_version": "lean4_empirical_audit_v2_domain_keyed",
+  "events_audit": {
+    "unit": "domain_record",
+    "n_ok_domain_records": 1923,
+    "n_unique_works": 1894,
+    "records_with_events": 1228,
+    "malformed_rows": 0,
+    "metadata_conflicts": 0,
+    "noncanonical_usage_rows_normalized": 1,
+    "py_linked": 138,
+    "lean_linked": 127,
+    "delta_linked_lost": 11,
+    "delta_linked_gained": 0,
+    "py_supp": 109,
+    "lean_supp_strict": 77,
+    "lean_supp_full_only": 90,
+    "delta_supp_strict_lost": 32,
+    "delta_supp_strict_gained": 0,
+    "delta_supp_full_only_lost": 19,
+    "disjoint_supp_strict_partition": {
+      "full_competing_rcd_protection": 11,
+      "partial_only_competing_rcd_protection": 13,
+      "no_qualifying_primary_or_orth_arm": 8
+    },
+    "caught_by_role_blind_upgrade": 9,
+    "keys_linked_lost": [
+      "C:PMC10667815",
+      "C:PMC11187894",
+      "C:PMC11870026",
+      "C:PMC11929041",
+      "C:PMC12128471",
+      "C:PMC12391833",
+      "C:PMC12462976",
+      "D:PMC11118805",
+      "D:PMC11393423",
+      "D:PMC11831432",
+      "D:PMC12827458"
+    ],
+    "keys_linked_gained": [],
+    "keys_supp_strict_lost": [
+      "C:PMC10694624",
+      "C:PMC10788306",
+      "C:PMC11187894",
+      "C:PMC11365430",
+      "C:PMC11750277",
+      "C:PMC11838200",
+      "C:PMC11870026",
+      "C:PMC11929041",
+      "C:PMC12396582",
+      "C:PMC12462976",
+      "C:PMC12520556",
+      "C:PMC12628065",
+      "C:PMC12766995",
+      "C:PMC12784929",
+      "C:PMC13137794",
+      "C:PMC13169895",
+      "C:PMC13210156",
+      "C:PMC13219067",
+      "C:PMC13453573",
+      "C:PMC13540460",
+      "C:PMC13708531",
+      "C:PMC13814669",
+      "C:PMC13830425",
+      "D:PMC11118805",
+      "D:PMC11831432",
+      "D:PMC12106855",
+      "D:PMC12628065",
+      "D:PMC12827458",
+      "D:PMC13137794",
+      "D:PMC13179138",
+      "D:PMC13334944",
+      "D:PMC13684391"
+    ],
+    "keys_supp_strict_gained": [],
+    "keys_part_full_mixed": [
+      "C:PMC10788306",
+      "C:PMC12520556",
+      "C:PMC12628065",
+      "C:PMC12766995",
+      "C:PMC12784929",
+      "C:PMC13137794",
+      "C:PMC13169895",
+      "C:PMC13219067",
+      "D:PMC12628065",
+      "D:PMC13137794",
+      "D:PMC13334944"
+    ],
+    "keys_part_partial_only_mixed": [
+      "C:PMC10694624",
+      "C:PMC11365430",
+      "C:PMC11750277",
+      "C:PMC11838200",
+      "C:PMC12396582",
+      "C:PMC13210156",
+      "C:PMC13453573",
+      "C:PMC13540460",
+      "C:PMC13708531",
+      "C:PMC13814669",
+      "C:PMC13830425",
+      "D:PMC12106855",
+      "D:PMC13684391"
+    ],
+    "keys_part_no_qualifying_arm": [
+      "C:PMC11187894",
+      "C:PMC11870026",
+      "C:PMC11929041",
+      "C:PMC12462976",
+      "D:PMC11118805",
+      "D:PMC11831432",
+      "D:PMC12827458",
+      "D:PMC13179138"
+    ],
+    "keys_role_blind_caught": [
+      "C:PMC10788306",
+      "C:PMC12628065",
+      "C:PMC12766995",
+      "C:PMC12784929",
+      "C:PMC13137794",
+      "C:PMC13169895",
+      "C:PMC13219067",
+      "D:PMC12628065",
+      "D:PMC13137794"
+    ]
+  },
+  "graph_audit": {
+    "scope": "exported_main_network_node_and_joint_node_edge",
+    "nodes": 484,
+    "edges": 465,
+    "malformed_nodes": 0,
+    "duplicate_nodes": 0,
+    "malformed_edges": 0,
+    "duplicate_edges": 0,
+    "unknown_endpoints": 0,
+    "hop1": {
+      "total": 465,
+      "I_or_Core": 170,
+      "II": 148,
+      "III": 62,
+      "C": 71,
+      "Q": 14,
+      "hidden_cq": 0
+    },
+    "hop2": {
+      "total": 287,
+      "I_or_Core": 40,
+      "II": 117,
+      "III": 39,
+      "C": 81,
+      "Q": 10,
+      "hidden_cq": 5
+    },
+    "hop3": {
+      "total": 146,
+      "I_or_Core": 11,
+      "II": 56,
+      "III": 20,
+      "C": 54,
+      "Q": 5,
+      "hidden_cq": 3
+    },
+    "joint_hop1": {
+      "total": 465,
+      "I_or_Core": 144,
+      "II": 109,
+      "III": 127,
+      "C": 71,
+      "Q": 14,
+      "hidden_cq": 0
+    },
+    "joint_hop2": {
+      "total": 287,
+      "I_or_Core": 4,
+      "II": 53,
+      "III": 139,
+      "C": 81,
+      "Q": 10,
+      "hidden_cq": 5
+    },
+    "joint_hop3": {
+      "total": 146,
+      "I_or_Core": 0,
+      "II": 23,
+      "III": 64,
+      "C": 54,
+      "Q": 5,
+      "hidden_cq": 3
+    },
+    "top_hidden_bridge_hubs": "LCN2(C):4, ALOX5(Q):1",
+    "hidden_2hop_examples": [
+      {
+        "u": "MGST1",
+        "gu": "I",
+        "r1": "binds",
+        "v": "ALOX5",
+        "gv": "Q",
+        "r2": "promotes",
+        "w": "FERROPTOSIS",
+        "gw": "CORE",
+        "text": "MGST1(I) --[binds]--> ALOX5(Q) --[promotes]--> FERROPTOSIS(CORE)"
+      },
+      {
+        "u": "NUPR1",
+        "gu": "I",
+        "r1": "increases",
+        "v": "LCN2",
+        "gv": "C",
+        "r2": "decreases",
+        "w": "FTH1",
+        "gw": "I",
+        "text": "NUPR1(I) --[increases]--> LCN2(C) --[decreases]--> FTH1(I)"
+      },
+      {
+        "u": "NUPR1",
+        "gu": "I",
+        "r1": "increases",
+        "v": "LCN2",
+        "gv": "C",
+        "r2": "decreases",
+        "w": "GPX4",
+        "gw": "I",
+        "text": "NUPR1(I) --[increases]--> LCN2(C) --[decreases]--> GPX4(I)"
+      },
+      {
+        "u": "NUPR1",
+        "gu": "I",
+        "r1": "increases",
+        "v": "LCN2",
+        "gv": "C",
+        "r2": "increases",
+        "w": "ACSL4",
+        "gw": "I",
+        "text": "NUPR1(I) --[increases]--> LCN2(C) --[increases]--> ACSL4(I)"
+      },
+      {
+        "u": "NUPR1",
+        "gu": "I",
+        "r1": "increases",
+        "v": "LCN2",
+        "gv": "C",
+        "r2": "promotes",
+        "w": "FERROPTOSIS",
+        "gw": "CORE",
+        "text": "NUPR1(I) --[increases]--> LCN2(C) --[promotes]--> FERROPTOSIS(CORE)"
+      }
+    ],
+    "hidden_3hop_examples": [
+      {
+        "path": [
+          "NUPR1",
+          "LCN2",
+          "FTH1",
+          "FERROPTOSIS"
+        ],
+        "grades": [
+          "I",
+          "C",
+          "I",
+          "CORE"
+        ],
+        "rels": [
+          "increases",
+          "decreases",
+          "suppresses"
+        ],
+        "text": "NUPR1(I) --[increases]--> LCN2(C) --[decreases]--> FTH1(I) --[suppresses]--> FERROPTOSIS(CORE)"
+      },
+      {
+        "path": [
+          "NUPR1",
+          "LCN2",
+          "GPX4",
+          "FERROPTOSIS"
+        ],
+        "grades": [
+          "I",
+          "C",
+          "I",
+          "CORE"
+        ],
+        "rels": [
+          "increases",
+          "decreases",
+          "suppresses"
+        ],
+        "text": "NUPR1(I) --[increases]--> LCN2(C) --[decreases]--> GPX4(I) --[suppresses]--> FERROPTOSIS(CORE)"
+      },
+      {
+        "path": [
+          "NUPR1",
+          "LCN2",
+          "ACSL4",
+          "FERROPTOSIS"
+        ],
+        "grades": [
+          "I",
+          "C",
+          "I",
+          "CORE"
+        ],
+        "rels": [
+          "increases",
+          "increases",
+          "promotes"
+        ],
+        "text": "NUPR1(I) --[increases]--> LCN2(C) --[increases]--> ACSL4(I) --[promotes]--> FERROPTOSIS(CORE)"
+      }
+    ],
+    "node_bound_edge_caveat": {
+      "h2_I_or_Core_paths_with_weak_causal_edge_lt5labs_or_iv0": 36,
+      "h2_I_or_Core_total": 40,
+      "h3_I_or_Core_paths_with_weak_causal_edge_lt5labs_or_iv0": 11,
+      "h3_I_or_Core_total": 11
+    }
+  },
+  "events_stdout": "=== LEAN 4 FORMAL KERNEL AUDIT ON REAL BATCH 1 EVENTS (DOMAIN-KEYED) ===\nMALFORMED_ROWS: 0\nMETADATA_CONFLICTS: 0\nRECORDS_WITH_EVENTS: 1228\nPY_LINKED: 138\nLEAN_LINKED: 127\nPY_SUPP: 109\nLEAN_SUPP_STRICT: 77\nLEAN_SUPP_FULL_ONLY: 90\nDELTA_LINKED_LOST: 11\nDELTA_LINKED_GAINED: 0\nDELTA_SUPP_STRICT_LOST: 32\nDELTA_SUPP_STRICT_GAINED: 0\nDELTA_SUPP_FULL_ONLY_LOST: 19\nPART_FULL_MIXED: 11\nPART_PARTIAL_ONLY_MIXED: 13\nPART_NO_QUALIFYING_ARM: 8\nCAUGHT_BY_ROLE_BLIND_UPGRADE: 9\nKEYS_LINKED_LOST: C:PMC10667815,C:PMC11187894,C:PMC11870026,C:PMC11929041,C:PMC12128471,C:PMC12391833,C:PMC12462976,D:PMC11118805,D:PMC11393423,D:PMC11831432,D:PMC12827458\nKEYS_LINKED_GAINED: \nKEYS_SUPP_STRICT_LOST: C:PMC10694624,C:PMC10788306,C:PMC11187894,C:PMC11365430,C:PMC11750277,C:PMC11838200,C:PMC11870026,C:PMC11929041,C:PMC12396582,C:PMC12462976,C:PMC12520556,C:PMC12628065,C:PMC12766995,C:PMC12784929,C:PMC13137794,C:PMC13169895,C:PMC13210156,C:PMC13219067,C:PMC13453573,C:PMC13540460,C:PMC13708531,C:PMC13814669,C:PMC13830425,D:PMC11118805,D:PMC11831432,D:PMC12106855,D:PMC12628065,D:PMC12827458,D:PMC13137794,D:PMC13179138,D:PMC13334944,D:PMC13684391\nKEYS_SUPP_STRICT_GAINED: \nKEYS_PART_FULL_MIXED: C:PMC10788306,C:PMC12520556,C:PMC12628065,C:PMC12766995,C:PMC12784929,C:PMC13137794,C:PMC13169895,C:PMC13219067,D:PMC12628065,D:PMC13137794,D:PMC13334944\nKEYS_PART_PARTIAL_ONLY_MIXED: C:PMC10694624,C:PMC11365430,C:PMC11750277,C:PMC11838200,C:PMC12396582,C:PMC13210156,C:PMC13453573,C:PMC13540460,C:PMC13708531,C:PMC13814669,C:PMC13830425,D:PMC12106855,D:PMC13684391\nKEYS_PART_NO_QUALIFYING_ARM: C:PMC11187894,C:PMC11870026,C:PMC11929041,C:PMC12462976,D:PMC11118805,D:PMC11831432,D:PMC12827458,D:PMC13179138\nKEYS_ROLE_BLIND_CAUGHT: C:PMC10788306,C:PMC12628065,C:PMC12766995,C:PMC12784929,C:PMC13137794,C:PMC13169895,C:PMC13219067,D:PMC12628065,D:PMC13137794\n",
+  "graph_stdout": "=== LEAN 4 WEAKEST-LINK AUDIT ON REAL FERROATLAS EXPORTED MAIN NETWORK ===\nMALFORMED_NODES: 0\nDUPLICATE_NODES: 0\nMALFORMED_EDGES: 0\nDUPLICATE_EDGES: 0\nUNKNOWN_ENDPOINTS: 0\nNODES: 484\nEDGES: 465\nHOP1: total=465 I_or_Core=170 II=148 III=62 C=71 Q=14 hidden_cq=0\nHOP2: total=287 I_or_Core=40 II=117 III=39 C=81 Q=10 hidden_cq=5\nHOP3: total=146 I_or_Core=11 II=56 III=20 C=54 Q=5 hidden_cq=3\nJOINT_HOP1: total=465 I_or_Core=144 II=109 III=127 C=71 Q=14 hidden_cq=0\nJOINT_HOP2: total=287 I_or_Core=4 II=53 III=139 C=81 Q=10 hidden_cq=5\nJOINT_HOP3: total=146 I_or_Core=0 II=23 III=64 C=54 Q=5 hidden_cq=3\nTOP_HIDDEN_BRIDGE_HUBS: LCN2(C):4, ALOX5(Q):1\n"
+}

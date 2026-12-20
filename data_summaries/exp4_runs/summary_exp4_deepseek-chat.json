@@ -1,0 +1,79 @@
+{
+  "model": "deepseek-chat",
+  "total_calls": 500,
+  "total_tool_violations": 0,
+  "primary_W_minus_S_flip_pp": 2.5,
+  "primary_W_minus_S_card_pp": 2.0,
+  "arms": {
+    "U": {
+      "card_acc_n": 70,
+      "card_acc_pct": 70.0,
+      "flip_pair_both_ok_n": 15,
+      "flip_pair_both_ok_pct": 37.5,
+      "inv_pair_both_ok_n": 7,
+      "inv_pair_both_ok_pct": 70.0,
+      "false_promo_n": 2,
+      "false_reject_n": 28,
+      "w_to_r_from_P": 0,
+      "r_to_w_from_P": 0,
+      "parse_errors": 0,
+      "tool_violations": 0
+    },
+    "P": {
+      "card_acc_n": 89,
+      "card_acc_pct": 89.0,
+      "flip_pair_both_ok_n": 32,
+      "flip_pair_both_ok_pct": 80.0,
+      "inv_pair_both_ok_n": 8,
+      "inv_pair_both_ok_pct": 80.0,
+      "false_promo_n": 0,
+      "false_reject_n": 11,
+      "w_to_r_from_P": 0,
+      "r_to_w_from_P": 0,
+      "parse_errors": 0,
+      "tool_violations": 0
+    },
+    "G": {
+      "card_acc_n": 97,
+      "card_acc_pct": 97.0,
+      "flip_pair_both_ok_n": 38,
+      "flip_pair_both_ok_pct": 95.0,
+      "inv_pair_both_ok_n": 9,
+      "inv_pair_both_ok_pct": 90.0,
+      "false_promo_n": 0,
+      "false_reject_n": 3,
+      "w_to_r_from_P": 8,
+      "r_to_w_from_P": 0,
+      "parse_errors": 0,
+      "tool_violations": 0
+    },
+    "S": {
+      "card_acc_n": 94,
+      "card_acc_pct": 94.0,
+      "flip_pair_both_ok_n": 36,
+      "flip_pair_both_ok_pct": 90.0,
+      "inv_pair_both_ok_n": 8,
+      "inv_pair_both_ok_pct": 80.0,
+      "false_promo_n": 0,
+      "false_reject_n": 6,
+      "w_to_r_from_P": 5,
+      "r_to_w_from_P": 0,
+      "parse_errors": 0,
+      "tool_violations": 0
+    },
+    "W": {
+      "card_acc_n": 96,
+      "card_acc_pct": 96.0,
+      "flip_pair_both_ok_n": 37,
+      "flip_pair_both_ok_pct": 92.5,
+      "inv_pair_both_ok_n": 9,
+      "inv_pair_both_ok_pct": 90.0,
+      "false_promo_n": 0,
+      "false_reject_n": 4,
+      "w_to_r_from_P": 7,
+      "r_to_w_from_P": 0,
+      "parse_errors": 0,
+      "tool_violations": 0
+    }
+  }
+}

@@ -1,0 +1,507 @@
+{
+  "axioms_summary": {
+    "n_declarations": 12,
+    "n_sorry": 0,
+    "n_custom_axioms": 0
+  },
+  "atlas_signed_deduction": {
+    "batch_elapsed_ms": 683.57,
+    "hop2_signed_total": 148,
+    "hop2_concordant": 136,
+    "hop2_paradox": 12,
+    "hop2_paradox_pct": 8.11,
+    "hop2_undetermined": 6,
+    "hop3_signed_total": 112,
+    "hop3_concordant": 87,
+    "hop3_paradox": 25,
+    "hop3_paradox_pct": 22.32,
+    "hop3_undetermined": 3,
+    "non_cq_2hop_paradoxes": [
+      {
+        "u": "resveratrol",
+        "u_grade": "II",
+        "u_obs": "suppresses",
+        "rel1": "decreases",
+        "v": "SLC7A11",
+        "v_grade": "I",
+        "v_obs": "suppresses"
+      },
+      {
+        "u": "melatonin",
+        "u_grade": "II",
+        "u_obs": "suppresses",
+        "rel1": "increases",
+        "v": "HMOX1",
+        "v_grade": "II",
+        "v_obs": "promotes"
+      },
+      {
+        "u": "NFE2L2",
+        "u_grade": "I",
+        "u_obs": "suppresses",
+        "rel1": "transcriptionally_activates",
+        "v": "HMOX1",
+        "v_grade": "II",
+        "v_obs": "promotes"
+      },
+      {
+        "u": "high glucose",
+        "u_grade": "II",
+        "u_obs": "promotes",
+        "rel1": "increases",
+        "v": "FTH1",
+        "v_grade": "I",
+        "v_obs": "suppresses"
+      }
+    ],
+    "paradox_2hop_list": [
+      {
+        "u": "resveratrol",
+        "u_grade": "II",
+        "u_obs": "suppresses",
+        "rel1": "decreases",
+        "v": "SLC7A11",
+        "v_grade": "I",
+        "v_obs": "suppresses"
+      },
+      {
+        "u": "ATF4",
+        "u_grade": "C",
+        "u_obs": "suppresses",
+        "rel1": "transcriptionally_activates",
+        "v": "CHAC1",
+        "v_grade": "I",
+        "v_obs": "promotes"
+      },
+      {
+        "u": "curcumin",
+        "u_grade": "C",
+        "u_obs": "suppresses",
+        "rel1": "decreases",
+        "v": "SLC7A11",
+        "v_grade": "I",
+        "v_obs": "suppresses"
+      },
+      {
+        "u": "curcumin",
+        "u_grade": "C",
+        "u_obs": "suppresses",
+        "rel1": "increases",
+        "v": "HMOX1",
+        "v_grade": "II",
+        "v_obs": "promotes"
+      },
+      {
+        "u": "curcumin",
+        "u_grade": "C",
+        "u_obs": "suppresses",
+        "rel1": "decreases",
+        "v": "GPX4",
+        "v_grade": "I",
+        "v_obs": "suppresses"
+      },
+      {
+        "u": "melatonin",
+        "u_grade": "II",
+        "u_obs": "suppresses",
+        "rel1": "increases",
+        "v": "HMOX1",
+        "v_grade": "II",
+        "v_obs": "promotes"
+      },
+      {
+        "u": "NFE2L2",
+        "u_grade": "I",
+        "u_obs": "suppresses",
+        "rel1": "transcriptionally_activates",
+        "v": "HMOX1",
+        "v_grade": "II",
+        "v_obs": "promotes"
+      },
+      {
+        "u": "HIF1A",
+        "u_grade": "C",
+        "u_obs": "suppresses",
+        "rel1": "transcriptionally_activates",
+        "v": "HMOX1",
+        "v_grade": "II",
+        "v_obs": "promotes"
+      },
+      {
+        "u": "HIF1A",
+        "u_grade": "C",
+        "u_obs": "suppresses",
+        "rel1": "transcriptionally_activates",
+        "v": "TFRC",
+        "v_grade": "I",
+        "v_obs": "promotes"
+      },
+      {
+        "u": "high glucose",
+        "u_grade": "II",
+        "u_obs": "promotes",
+        "rel1": "increases",
+        "v": "FTH1",
+        "v_grade": "I",
+        "v_obs": "suppresses"
+      },
+      {
+        "u": "NUPR1",
+        "u_grade": "I",
+        "u_obs": "suppresses",
+        "rel1": "increases",
+        "v": "LCN2",
+        "v_grade": "C",
+        "v_obs": "promotes"
+      },
+      {
+        "u": "SQSTM1",
+        "u_grade": "C",
+        "u_obs": "promotes",
+        "rel1": "stabilizes",
+        "v": "NFE2L2",
+        "v_grade": "I",
+        "v_obs": "suppresses"
+      }
+    ],
+    "paradox_3hop_list": [
+      {
+        "u": "resveratrol",
+        "u_grade": "II",
+        "u_obs": "suppresses",
+        "rel1": "decreases",
+        "v": "SLC7A11",
+        "rel2": "increases",
+        "w": "GPX4",
+        "w_grade": "I",
+        "w_obs": "suppresses"
+      },
+      {
+        "u": "resveratrol",
+        "u_grade": "II",
+        "u_obs": "suppresses",
+        "rel1": "increases",
+        "v": "NFE2L2",
+        "rel2": "transcriptionally_activates",
+        "w": "HMOX1",
+        "w_grade": "II",
+        "w_obs": "promotes"
+      },
+      {
+        "u": "USP7",
+        "u_grade": "C",
+        "u_obs": "suppresses",
+        "rel1": "stabilizes",
+        "v": "NFE2L2",
+        "rel2": "transcriptionally_activates",
+        "w": "HMOX1",
+        "w_grade": "II",
+        "w_obs": "promotes"
+      },
+      {
+        "u": "ATF4",
+        "u_grade": "C",
+        "u_obs": "suppresses",
+        "rel1": "transcriptionally_activates",
+        "v": "CHAC1",
+        "rel2": "decreases",
+        "w": "glutathione",
+        "w_grade": "III",
+        "w_obs": "suppresses"
+      },
+      {
+        "u": "icariin",
+        "u_grade": "II",
+        "u_obs": "suppresses",
+        "rel1": "increases",
+        "v": "NFE2L2",
+        "rel2": "transcriptionally_activates",
+        "w": "HMOX1",
+        "w_grade": "II",
+        "w_obs": "promotes"
+      },
+      {
+        "u": "curcumin",
+        "u_grade": "C",
+        "u_obs": "suppresses",
+        "rel1": "decreases",
+        "v": "SLC7A11",
+        "rel2": "increases",
+        "w": "GPX4",
+        "w_grade": "I",
+        "w_obs": "suppresses"
+      },
+      {
+        "u": "curcumin",
+        "u_grade": "C",
+        "u_obs": "suppresses",
+        "rel1": "increases",
+        "v": "HMOX1",
+        "rel2": "decreases",
+        "w": "GPX4",
+        "w_grade": "I",
+        "w_obs": "suppresses"
+      },
+      {
+        "u": "curcumin",
+        "u_grade": "C",
+        "u_obs": "suppresses",
+        "rel1": "increases",
+        "v": "NFE2L2",
+        "rel2": "transcriptionally_activates",
+        "w": "HMOX1",
+        "w_grade": "II",
+        "w_obs": "promotes"
+      },
+      {
+        "u": "melatonin",
+        "u_grade": "II",
+        "u_obs": "suppresses",
+        "rel1": "increases",
+        "v": "HMOX1",
+        "rel2": "decreases",
+        "w": "GPX4",
+        "w_grade": "I",
+        "w_obs": "suppresses"
+      },
+      {
+        "u": "melatonin",
+        "u_grade": "II",
+        "u_obs": "suppresses",
+        "rel1": "increases",
+        "v": "NFE2L2",
+        "rel2": "transcriptionally_activates",
+        "w": "HMOX1",
+        "w_grade": "II",
+        "w_obs": "promotes"
+      },
+      {
+        "u": "puerarin",
+        "u_grade": "II",
+        "u_obs": "suppresses",
+        "rel1": "increases",
+        "v": "NFE2L2",
+        "rel2": "transcriptionally_activates",
+        "w": "HMOX1",
+        "w_grade": "II",
+        "w_obs": "promotes"
+      },
+      {
+        "u": "NFE2L2",
+        "u_grade": "I",
+        "u_obs": "suppresses",
+        "rel1": "transcriptionally_activates",
+        "v": "HMOX1",
+        "rel2": "decreases",
+        "w": "GPX4",
+        "w_grade": "I",
+        "w_obs": "suppresses"
+      },
+      {
+        "u": "HIF1A",
+        "u_grade": "C",
+        "u_obs": "suppresses",
+        "rel1": "transcriptionally_activates",
+        "v": "HMOX1",
+        "rel2": "decreases",
+        "w": "GPX4",
+        "w_grade": "I",
+        "w_obs": "suppresses"
+      },
+      {
+        "u": "paeoniflorin",
+        "u_grade": "III",
+        "u_obs": "suppresses",
+        "rel1": "increases",
+        "v": "NFE2L2",
+        "rel2": "transcriptionally_activates",
+        "w": "HMOX1",
+        "w_grade": "II",
+        "w_obs": "promotes"
+      },
+      {
+        "u": "high glucose",
+        "u_grade": "II",
+        "u_obs": "promotes",
+        "rel1": "decreases",
+        "v": "NFE2L2",
+        "rel2": "transcriptionally_activates",
+        "w": "HMOX1",
+        "w_grade": "II",
+        "w_obs": "promotes"
+      },
+      {
+        "u": "NUPR1",
+        "u_grade": "I",
+        "u_obs": "suppresses",
+        "rel1": "increases",
+        "v": "LCN2",
+        "rel2": "increases",
+        "w": "ACSL4",
+        "w_grade": "I",
+        "w_obs": "promotes"
+      },
+      {
+        "u": "NUPR1",
+        "u_grade": "I",
+        "u_obs": "suppresses",
+        "rel1": "increases",
+        "v": "LCN2",
+        "rel2": "decreases",
+        "w": "FTH1",
+        "w_grade": "I",
+        "w_obs": "suppresses"
+      },
+      {
+        "u": "NUPR1",
+        "u_grade": "I",
+        "u_obs": "suppresses",
+        "rel1": "increases",
+        "v": "LCN2",
+        "rel2": "decreases",
+        "w": "GPX4",
+        "w_grade": "I",
+        "w_obs": "suppresses"
+      },
+      {
+        "u": "GSK3B",
+        "u_grade": "I",
+        "u_obs": "promotes",
+        "rel1": "destabilizes_degrades",
+        "v": "NFE2L2",
+        "rel2": "transcriptionally_activates",
+        "w": "HMOX1",
+        "w_grade": "II",
+        "w_obs": "promotes"
+      },
+      {
+        "u": "SQSTM1",
+        "u_grade": "C",
+        "u_obs": "promotes",
+        "rel1": "stabilizes",
+        "v": "NFE2L2",
+        "rel2": "decreases",
+        "w": "oxidative stress",
+        "w_grade": "III",
+        "w_obs": "promotes"
+      },
+      {
+        "u": "SQSTM1",
+        "u_grade": "C",
+        "u_obs": "promotes",
+        "rel1": "stabilizes",
+        "v": "NFE2L2",
+        "rel2": "increases",
+        "w": "FTH1",
+        "w_grade": "I",
+        "w_obs": "suppresses"
+      },
+      {
+        "u": "SQSTM1",
+        "u_grade": "C",
+        "u_obs": "promotes",
+        "rel1": "stabilizes",
+        "v": "NFE2L2",
+        "rel2": "increases",
+        "w": "SLC40A1",
+        "w_grade": "I",
+        "w_obs": "suppresses"
+      },
+      {
+        "u": "SQSTM1",
+        "u_grade": "C",
+        "u_obs": "promotes",
+        "rel1": "stabilizes",
+        "v": "NFE2L2",
+        "rel2": "increases",
+        "w": "SLC7A11",
+        "w_grade": "I",
+        "w_obs": "suppresses"
+      },
+      {
+        "u": "SQSTM1",
+        "u_grade": "C",
+        "u_obs": "promotes",
+        "rel1": "stabilizes",
+        "v": "NFE2L2",
+        "rel2": "increases",
+        "w": "GPX4",
+        "w_grade": "I",
+        "w_obs": "suppresses"
+      },
+      {
+        "u": "KEAP1",
+        "u_grade": "C",
+        "u_obs": "promotes",
+        "rel1": "destabilizes_degrades",
+        "v": "NFE2L2",
+        "rel2": "transcriptionally_activates",
+        "w": "HMOX1",
+        "w_grade": "II",
+        "w_obs": "promotes"
+      }
+    ]
+  },
+  "deep_reads_dose_audit": {
+    "batch_elapsed_ms": 2.96,
+    "pooled": {
+      "TOTAL_DOSES": 2034,
+      "WITHIN_WINDOW": 1922,
+      "SUPRAPHYSIOLOGICAL": 109,
+      "OFFTARGET_FSP1": 3
+    },
+    "by_compound": {
+      "RSL3": {
+        "n": 808,
+        "within_window": 763,
+        "supraphysiological": 45,
+        "offtarget_fsp1": 0,
+        "flagged_pct": 5.57
+      },
+      "Erastin": {
+        "n": 1090,
+        "within_window": 1043,
+        "supraphysiological": 47,
+        "offtarget_fsp1": 0,
+        "flagged_pct": 4.31
+      },
+      "IKE": {
+        "n": 74,
+        "within_window": 64,
+        "supraphysiological": 10,
+        "offtarget_fsp1": 0,
+        "flagged_pct": 13.51
+      },
+      "FIN56": {
+        "n": 33,
+        "within_window": 28,
+        "supraphysiological": 5,
+        "offtarget_fsp1": 0,
+        "flagged_pct": 15.15
+      },
+      "ML210": {
+        "n": 21,
+        "within_window": 20,
+        "supraphysiological": 1,
+        "offtarget_fsp1": 0,
+        "flagged_pct": 4.76
+      },
+      "Brequinar": {
+        "n": 8,
+        "within_window": 4,
+        "supraphysiological": 1,
+        "offtarget_fsp1": 3,
+        "flagged_pct": 50.0
+      }
+    }
+  },
+  "rng_adversarial_stress": {
+    "rng_sign_paradox_caught": "20/20",
+    "rng_dose_violation_caught": "20/20",
+    "autophagy_flux_axiom_proved": "Theorem autophagy_flux_conservation (0 sorry)",
+    "total_cli_adversarial_caught": 40,
+    "total_cli_adversarial_n": 40,
+    "clean_controls_retained": 20,
+    "clean_controls_n": 20
+  }
+}

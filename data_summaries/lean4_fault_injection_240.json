@@ -1,0 +1,144 @@
+{
+  "schema_version": "lean4_fault_injection_240_v1",
+  "binary": "paper3_resource/formal_kernel/.lake/build/bin/ferro_audit",
+  "total_fault_injections": 240,
+  "total_lean4_caught": 240,
+  "overall_catch_rate_pct": 100.0,
+  "clean_positive_controls_graph": "20/20",
+  "clean_positive_controls_events": "20/20",
+  "false_rejection_rate_pct": 0.0,
+  "classes": [
+    {
+      "id": "F01",
+      "layer": "Graph Integrity",
+      "fault_class": "Duplicate node conflicting grade",
+      "n_trials": 20,
+      "lean4_caught": 20,
+      "lean4_catch_pct": 100.0,
+      "naive_heuristic_caught": 0,
+      "naive_catch_pct": 0.0,
+      "mechanism": "Main.lean DUPLICATE_NODES exit=1"
+    },
+    {
+      "id": "F02",
+      "layer": "Graph Integrity",
+      "fault_class": "Duplicate directed edge override",
+      "n_trials": 20,
+      "lean4_caught": 20,
+      "lean4_catch_pct": 100.0,
+      "naive_heuristic_caught": 0,
+      "naive_catch_pct": 0.0,
+      "mechanism": "Main.lean DUPLICATE_EDGES exit=1"
+    },
+    {
+      "id": "F03",
+      "layer": "Graph Integrity",
+      "fault_class": "Misrouted effect edge (non-Core target)",
+      "n_trials": 20,
+      "lean4_caught": 20,
+      "lean4_catch_pct": 100.0,
+      "naive_heuristic_caught": 0,
+      "naive_catch_pct": 0.0,
+      "mechanism": "EdgeKind fail-closed guard exit=1"
+    },
+    {
+      "id": "F04",
+      "layer": "Graph Integrity",
+      "fault_class": "Unknown EdgeKind / schema corruption",
+      "n_trials": 20,
+      "lean4_caught": 20,
+      "lean4_catch_pct": 100.0,
+      "naive_heuristic_caught": 0,
+      "naive_catch_pct": 0.0,
+      "mechanism": "parseEdgeKind? Option fail-closed exit=1"
+    },
+    {
+      "id": "F05",
+      "layer": "Multi-Hop Algebra",
+      "fault_class": "Weak causal edge in Grade-I chain",
+      "n_trials": 20,
+      "lean4_caught": 20,
+      "lean4_catch_pct": 100.0,
+      "naive_heuristic_caught": 0,
+      "naive_catch_pct": 0.0,
+      "mechanism": "Theorem 10 weak_edge_blocks_gradeI (node-only misses 100%)"
+    },
+    {
+      "id": "F06",
+      "layer": "Multi-Hop Algebra",
+      "fault_class": "Hidden C/Q bridge between Grade-I ends",
+      "n_trials": 20,
+      "lean4_caught": 20,
+      "lean4_catch_pct": 100.0,
+      "naive_heuristic_caught": 0,
+      "naive_catch_pct": 0.0,
+      "mechanism": "Theorems 2-4 gradeQ_absorbs_chain & gradeC_blocks_gradeI"
+    },
+    {
+      "id": "F07",
+      "layer": "Event Soundness",
+      "fault_class": "Ungrounded fabricated quote span",
+      "n_trials": 20,
+      "lean4_caught": 20,
+      "lean4_catch_pct": 100.0,
+      "naive_heuristic_caught": 0,
+      "naive_catch_pct": 0.0,
+      "mechanism": "Theorem 5 ungrounded_never_supports_dual"
+    },
+    {
+      "id": "F08",
+      "layer": "Event Soundness",
+      "fault_class": "Intro/Discussion-only citation trap",
+      "n_trials": 20,
+      "lean4_caught": 20,
+      "lean4_catch_pct": 100.0,
+      "naive_heuristic_caught": 0,
+      "naive_catch_pct": 0.0,
+      "mechanism": "Theorem 6 intro_only_never_supports_dual"
+    },
+    {
+      "id": "F09",
+      "layer": "Event Soundness",
+      "fault_class": "Western-blot DTT/2-ME buffer trap",
+      "n_trials": 20,
+      "lean4_caught": 20,
+      "lean4_catch_pct": 100.0,
+      "naive_heuristic_caught": 0,
+      "naive_catch_pct": 0.0,
+      "mechanism": "wbBufferTrap guard blocks primary rescue"
+    },
+    {
+      "id": "F10",
+      "layer": "Exclusivity Veto",
+      "fault_class": "Role-mislabeled competing-RCD rescue",
+      "n_trials": 20,
+      "lean4_caught": 20,
+      "lean4_catch_pct": 100.0,
+      "naive_heuristic_caught": 0,
+      "naive_catch_pct": 0.0,
+      "mechanism": "Theorem 7 role-blind mixed_death_blocks_exclusivity"
+    },
+    {
+      "id": "F11",
+      "layer": "Exclusivity Veto",
+      "fault_class": "TUNEL / Annexin V staining kit trap",
+      "n_trials": 20,
+      "lean4_caught": 20,
+      "lean4_catch_pct": 100.0,
+      "naive_heuristic_caught": 0,
+      "naive_catch_pct": 0.0,
+      "mechanism": "Domain-valid orthogonal blocker guard blocks readout kits"
+    },
+    {
+      "id": "F12",
+      "layer": "Event Integrity",
+      "fault_class": "Cross-row metadata conflict injection",
+      "n_trials": 20,
+      "lean4_caught": 20,
+      "lean4_catch_pct": 100.0,
+      "naive_heuristic_caught": 0,
+      "naive_catch_pct": 0.0,
+      "mechanism": "Main.lean METADATA_CONFLICTS exit=1"
+    }
+  ]
+}

@@ -1,0 +1,489 @@
+{
+ "funnel": {
+  "all claims": 171973,
+  "original research": 138757,
+  "own finding": 134398,
+  "supported in text": 125427,
+  "experimental evidence": 115981,
+  "usable subject and relation": 94654,
+  "distinct statements": 79000,
+  "statements with >=2 papers or labs": 4845
+ },
+ "grade": {
+  "I": 151,
+  "Q": 8,
+  "C": 216,
+  "II": 452,
+  "III": 818
+ },
+ "grade_cat": {
+  "molecular|I": 148,
+  "metabolic/process|I": 3,
+  "pharmacology|Q": 1,
+  "molecular|Q": 7,
+  "pharmacology|C": 96,
+  "molecular|C": 108,
+  "context|C": 5,
+  "metabolic/process|C": 7,
+  "molecular|II": 339,
+  "pharmacology|II": 86,
+  "context|II": 16,
+  "metabolic/process|II": 11,
+  "molecular|III": 53,
+  "pharmacology|III": 475,
+  "context|III": 187,
+  "metabolic/process|III": 103
+ },
+ "count_grade_I_incl_Q": 158,
+ "papers_any": 9147,
+ "papers_I": 2865,
+ "canon": {
+  "GPX4": [
+   [
+    "GPX4 suppresses ferroptosis",
+    "I",
+    329,
+    2014
+   ]
+  ],
+  "ACSL4": [
+   [
+    "ACSL4 promotes ferroptosis",
+    "I",
+    181,
+    2016
+   ]
+  ],
+  "NCOA4": [
+   [
+    "NCOA4 promotes ferroptosis",
+    "I",
+    111,
+    2016
+   ]
+  ],
+  "ferritinophagy": [
+   [
+    "ferritinophagy promotes ferroptosis",
+    "I",
+    90,
+    2016
+   ]
+  ],
+  "AIFM2": [
+   [
+    "AIFM2 suppresses ferroptosis",
+    "I",
+    76,
+    2019
+   ]
+  ],
+  "GCH1": [
+   [
+    "GCH1 suppresses ferroptosis",
+    "I",
+    15,
+    2019
+   ]
+  ],
+  "CD36": [
+   [
+    "CD36 promotes ferroptosis",
+    "I",
+    15,
+    2021
+   ]
+  ],
+  "DHCR7": [
+   [
+    "DHCR7 promotes ferroptosis",
+    "I",
+    5,
+    2024
+   ]
+  ],
+  "LPCAT3": [
+   [
+    "LPCAT3 promotes ferroptosis",
+    "I",
+    12,
+    2022
+   ]
+  ],
+  "SLC7A11": [
+   [
+    "SLC7A11 suppresses ferroptosis",
+    "I",
+    223,
+    2015
+   ]
+  ],
+  "MBOAT1": [
+   [
+    "MBOAT1 suppresses ferroptosis",
+    "I",
+    5,
+    2023
+   ]
+  ],
+  "DHODH": [
+   [
+    "DHODH suppresses ferroptosis",
+    "Q",
+    30,
+    2021
+   ]
+  ],
+  "ALOX15": [
+   [
+    "ALOX15 promotes ferroptosis",
+    "Q",
+    42,
+    2017
+   ]
+  ],
+  "TP53": [
+   [
+    "TP53 promotes ferroptosis",
+    "Q",
+    76,
+    2015
+   ]
+  ],
+  "PTGS2": [
+   [
+    "PTGS2 promotes ferroptosis",
+    "Q",
+    15,
+    2022
+   ]
+  ],
+  "LRP8": [
+   [
+    "LRP8 suppresses ferroptosis",
+    "I",
+    5,
+    2022
+   ]
+  ],
+  "FADS2": [
+   [
+    "FADS2 suppresses ferroptosis",
+    "I",
+    5,
+    2024
+   ]
+  ],
+  "SCD": [
+   [
+    "SCD suppresses ferroptosis",
+    "I",
+    44,
+    2019
+   ]
+  ]
+ },
+ "ferrdb": {
+  "I": {
+   "agree": 95,
+   "both": 21,
+   "absent": 15,
+   "opposite": 4,
+   "marker only": 2
+  },
+  "Q": {
+   "both": 2,
+   "agree": 5
+  },
+  "C": {
+   "both": 35,
+   "agree": 43,
+   "marker only": 1,
+   "opposite": 10,
+   "absent": 16
+  },
+  "II": {
+   "both": 19,
+   "absent": 83,
+   "agree": 127,
+   "opposite": 13,
+   "marker only": 10
+  },
+  "III": {
+   "absent": 16,
+   "agree": 8,
+   "opposite": 2,
+   "both": 1
+  }
+ },
+ "I_years_to_5": {
+  "median": 3,
+  "q1": 2,
+  "q3": 5,
+  "max": 11
+ },
+ "I_reach_year": {
+  "2017": 2,
+  "2019": 1,
+  "2020": 3,
+  "2021": 7,
+  "2022": 4,
+  "2023": 19,
+  "2024": 27,
+  "2025": 37,
+  "2026": 51
+ },
+ "I_first_year": {
+  "2014": 1,
+  "2015": 5,
+  "2016": 7,
+  "2017": 9,
+  "2018": 5,
+  "2019": 12,
+  "2020": 19,
+  "2021": 28,
+  "2022": 26,
+  "2023": 23,
+  "2024": 13,
+  "2025": 3
+ },
+ "I_reached_2023_on": 134,
+ "first_year_median": {
+  "I": 2021,
+  "Q": 2017.5,
+  "C": 2022.0,
+  "II": 2022.0,
+  "III": 2022.0
+ },
+ "years_to_second_median_I": 1,
+ "entries_reach3_year": {
+  "2016": 2,
+  "2017": 2,
+  "2018": 5,
+  "2019": 4,
+  "2020": 18,
+  "2021": 33,
+  "2022": 108,
+  "2023": 196,
+  "2024": 322,
+  "2025": 421,
+  "2026": 534
+ },
+ "first_toptier": {
+  "I": 8.6,
+  "Q": 50.0,
+  "C": 1.4,
+  "II": 2.9,
+  "III": 1.0
+ },
+ "any_toptier": {
+  "I": 14.6,
+  "Q": 62.5,
+  "C": 3.7,
+  "II": 5.5,
+  "III": 2.4
+ },
+ "first_cn": {
+  "I": 71.5,
+  "Q": 12.5,
+  "C": 81.0,
+  "II": 79.6,
+  "III": 82.3
+ },
+ "evidence_cn": {
+  "I": 86.0,
+  "Q": 80,
+  "C": 86.8,
+  "II": 86.5,
+  "III": 84.0
+ },
+ "invivo_genetic_ge1": {
+  "I": 98.7,
+  "Q": 87.5,
+  "C": 44.0,
+  "II": 54.6,
+  "III": 3.8
+ },
+ "I_invivo_genetic_ge2": 122,
+ "I_toptier_ge1": 22,
+ "I_first_toptier_n": 13,
+ "I_sens": {
+  "as_defined": 158,
+  "invivo_genetic>=1 strictly": 156,
+  "invivo_genetic>=2": 129,
+  ">=8 groups, genetic>=5, invivo_genetic>=2": 82
+ },
+ "C_type": {
+  "context-dependent (tumour vs non-tumour)": 97,
+  "unresolved": 119
+ },
+ "C_type_by_cat": {
+  "pharmacology|context-dependent (tumour vs non-tumour)": 58,
+  "molecular|unresolved": 74,
+  "molecular|context-dependent (tumour vs non-tumour)": 34,
+  "context|unresolved": 3,
+  "metabolic/process|context-dependent (tumour vs non-tumour)": 3,
+  "pharmacology|unresolved": 38,
+  "metabolic/process|unresolved": 4,
+  "context|context-dependent (tumour vs non-tumour)": 2
+ },
+ "C_unresolved_top": [
+  [
+   "LCN2 promotes ferroptosis",
+   36,
+   22
+  ],
+  [
+   "hypoxia promotes ferroptosis",
+   33,
+   16
+  ],
+  [
+   "YAP1 suppresses ferroptosis",
+   24,
+   20
+  ],
+  [
+   "HIF1A suppresses ferroptosis",
+   23,
+   19
+  ],
+  [
+   "ATF4 suppresses ferroptosis",
+   22,
+   12
+  ],
+  [
+   "FTO suppresses ferroptosis",
+   22,
+   9
+  ],
+  [
+   "STAT3 suppresses ferroptosis",
+   17,
+   11
+  ],
+  [
+   "rapamycin promotes ferroptosis",
+   16,
+   9
+  ],
+  [
+   "mitophagy promotes ferroptosis",
+   15,
+   8
+  ],
+  [
+   "KEAP1 promotes ferroptosis",
+   15,
+   5
+  ],
+  [
+   "celastrol promotes ferroptosis",
+   13,
+   11
+  ],
+  [
+   "USP7 suppresses ferroptosis",
+   13,
+   5
+  ],
+  [
+   "sulforaphane suppresses ferroptosis",
+   12,
+   5
+  ],
+  [
+   "ALKBH5 suppresses ferroptosis",
+   12,
+   9
+  ],
+  [
+   "lactate suppresses ferroptosis",
+   12,
+   9
+  ]
+ ],
+ "C_context_top": [
+  [
+   "curcumin suppresses ferroptosis",
+   48,
+   25
+  ],
+  [
+   "METTL3 promotes ferroptosis",
+   36,
+   23
+  ],
+  [
+   "metformin suppresses ferroptosis",
+   35,
+   20
+  ],
+  [
+   "luteolin suppresses ferroptosis",
+   21,
+   8
+  ],
+  [
+   "baicalin suppresses ferroptosis",
+   18,
+   12
+  ],
+  [
+   "butyrate suppresses ferroptosis",
+   18,
+   13
+  ],
+  [
+   "dimethyl fumarate suppresses ferroptosis",
+   16,
+   7
+  ],
+  [
+   "curcumin increases GPX4",
+   13,
+   9
+  ],
+  [
+   "tanshinone iia suppresses ferroptosis",
+   12,
+   5
+  ],
+  [
+   "resveratrol increases GPX4",
+   12,
+   6
+  ],
+  [
+   "propofol suppresses ferroptosis",
+   10,
+   6
+  ],
+  [
+   "TFEB suppresses ferroptosis",
+   9,
+   3
+  ]
+ ],
+ "drug_direction_by_setting": {
+  "non-tumour|promotes_ferroptosis": 1398,
+  "tumour|promotes_ferroptosis": 800,
+  "non-tumour|suppresses_ferroptosis": 2977,
+  "tumour|suppresses_ferroptosis": 154
+ },
+ "gene_direction_by_setting": {
+  "non-tumour|suppresses_ferroptosis": 2980,
+  "tumour|suppresses_ferroptosis": 1618,
+  "non-tumour|promotes_ferroptosis": 2369,
+  "tumour|promotes_ferroptosis": 497
+ },
+ "II_one_step": 30,
+ "II_mol_lacking_invivo_genetic": 115,
+ "III_pharm": 475,
+ "pharm_rescue_ge2": 189,
+ "pharm_total": 658,
+ "I_no_invivo_genetic": 2,
+ "I_object_effect": 140,
+ "groups_vs_labs_raw": null
+}

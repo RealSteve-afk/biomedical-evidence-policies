@@ -1,0 +1,93 @@
+{
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "module": "BioMechanisticLogic.lean",
+  "n_declarations": 12,
+  "n_sorry": 0,
+  "n_custom_axioms": 0,
+  "declarations": [
+    {
+      "name": "mulSign_assoc",
+      "line": 70,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "mulSign_comm",
+      "line": 74,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "mulSign_pos_left",
+      "line": 78,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "mulSign_neg_involution",
+      "line": 82,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "mulSign_unsigned_absorbs",
+      "line": 86,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "evalChainSign_append",
+      "line": 90,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "paradox_iff_opposite_signs",
+      "line": 98,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "joint_epistemic_mechanistic_soundness",
+      "line": 110,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "brequinar_offtarget_fsp1_axiom",
+      "line": 158,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "inducer_dose_window_soundness",
+      "line": 163,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "autophagy_flux_conservation",
+      "line": 203,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "witness_resveratrol_slc7a11_paradox",
+      "line": 213,
+      "axioms": [
+        "propext"
+      ]
+    }
+  ]
+}

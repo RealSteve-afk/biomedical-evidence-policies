@@ -1,0 +1,163 @@
+{
+  "utc_timestamp": "2026-12-14T13:26:47.765569+00:00",
+  "source": "NCBI PMC Open Access E-utilities",
+  "seed": "20261214",
+  "domains": {
+    "AUTO": {
+      "early_2017_2020": {
+        "hit_count_pmc": 4755,
+        "enumerated_ids": 4755,
+        "screened_xml": 40,
+        "accepted_primary": 40,
+        "accepted_exp4_reserve": 0,
+        "xml_reject_reasons": {},
+        "elapsed_s": 8.3
+      },
+      "contemp_2023_2026": {
+        "hit_count_pmc": 3942,
+        "enumerated_ids": 3942,
+        "screened_xml": 140,
+        "accepted_primary": 80,
+        "accepted_exp4_reserve": 25,
+        "xml_reject_reasons": {
+          "jats_type:correction": 4,
+          "jats_type:abstract": 5,
+          "jats_type:letter": 1,
+          "jats_type:retraction": 6,
+          "jats_type:article-commentary": 3,
+          "jats_type:case-report": 1,
+          "jats_type:review-article": 1
+        },
+        "elapsed_s": 18.2
+      }
+    },
+    "ICB": {
+      "early_2017_2020": {
+        "hit_count_pmc": 1947,
+        "enumerated_ids": 1947,
+        "screened_xml": 60,
+        "accepted_primary": 40,
+        "accepted_exp4_reserve": 0,
+        "xml_reject_reasons": {
+          "jats_type:case-report": 7,
+          "jats_type:abstract": 6,
+          "jats_type:correction": 4,
+          "jats_type:discussion": 1
+        },
+        "elapsed_s": 10.4
+      },
+      "contemp_2023_2026": {
+        "hit_count_pmc": 3840,
+        "enumerated_ids": 3840,
+        "screened_xml": 140,
+        "accepted_primary": 80,
+        "accepted_exp4_reserve": 25,
+        "xml_reject_reasons": {
+          "jats_type:abstract": 14,
+          "jats_type:correction": 8,
+          "jats_type:case-report": 7,
+          "jats_type:other": 3,
+          "jats_type:article-commentary": 1,
+          "jats_type:review-article": 1,
+          "jats_type:letter": 1
+        },
+        "elapsed_s": 18.9
+      }
+    },
+    "SEN": {
+      "early_2017_2020": {
+        "hit_count_pmc": 867,
+        "enumerated_ids": 867,
+        "screened_xml": 60,
+        "accepted_primary": 40,
+        "accepted_exp4_reserve": 0,
+        "xml_reject_reasons": {
+          "jats_type:abstract": 4,
+          "jats_type:addendum": 1,
+          "jats_type:editorial": 1,
+          "jats_type:correction": 2,
+          "jats_type:meeting-report": 1
+        },
+        "elapsed_s": 9.0
+      },
+      "contemp_2023_2026": {
+        "hit_count_pmc": 1243,
+        "enumerated_ids": 1243,
+        "screened_xml": 140,
+        "accepted_primary": 80,
+        "accepted_exp4_reserve": 25,
+        "xml_reject_reasons": {
+          "jats_type:correction": 6,
+          "jats_type:abstract": 20,
+          "jats_type:other": 2,
+          "jats_type:editorial": 1,
+          "jats_type:article-commentary": 1
+        },
+        "elapsed_s": 17.5
+      }
+    },
+    "LLPS": {
+      "early_2017_2020": {
+        "hit_count_pmc": 167,
+        "enumerated_ids": 167,
+        "screened_xml": 60,
+        "accepted_primary": 40,
+        "accepted_exp4_reserve": 0,
+        "xml_reject_reasons": {
+          "jats_type:article-commentary": 3,
+          "jats_type:abstract": 2,
+          "jats_type:correction": 1
+        },
+        "elapsed_s": 7.4
+      },
+      "contemp_2023_2026": {
+        "hit_count_pmc": 698,
+        "enumerated_ids": 698,
+        "screened_xml": 120,
+        "accepted_primary": 80,
+        "accepted_exp4_reserve": 25,
+        "xml_reject_reasons": {
+          "jats_type:abstract": 4,
+          "jats_type:methods-article": 2,
+          "jats_type:letter": 1,
+          "jats_type:correction": 3,
+          "jats_type:article-commentary": 2,
+          "no_body_xml": 1
+        },
+        "elapsed_s": 19.5
+      }
+    },
+    "MICRO": {
+      "early_2017_2020": {
+        "hit_count_pmc": 3999,
+        "enumerated_ids": 3999,
+        "screened_xml": 60,
+        "accepted_primary": 40,
+        "accepted_exp4_reserve": 0,
+        "xml_reject_reasons": {
+          "jats_type:abstract": 4,
+          "jats_type:correction": 2
+        },
+        "elapsed_s": 11.8
+      },
+      "contemp_2023_2026": {
+        "hit_count_pmc": 4585,
+        "enumerated_ids": 4585,
+        "screened_xml": 160,
+        "accepted_primary": 80,
+        "accepted_exp4_reserve": 25,
+        "xml_reject_reasons": {
+          "jats_type:methods-article": 2,
+          "jats_type:abstract": 27,
+          "jats_type:correction": 8,
+          "jats_type:other": 2,
+          "jats_type:letter": 1,
+          "jats_type:article-commentary": 2,
+          "jats_type:data-paper": 1,
+          "no_body_xml": 1
+        },
+        "elapsed_s": 32.2
+      }
+    }
+  }
+}

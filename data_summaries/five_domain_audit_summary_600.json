@@ -1,0 +1,2236 @@
+{
+  "n_total_ok": 600,
+  "lean4_meta": {
+    "batch_elapsed_ms": 14.06,
+    "MALFORMED_ROWS": "0",
+    "METADATA_CONFLICTS": "0",
+    "DUPLICATE_FACTS": "0",
+    "N_RECORDS": "600"
+  },
+  "by_domain": {
+    "AUTO": {
+      "all_2017_2026": {
+        "n_records": 120,
+        "archetypes": {
+          "correlative_observational": 3,
+          "mechanistic_wetlab": 104,
+          "bioinfo_only": 5,
+          "bioinfo_plus_minimal_wetlab": 8
+        },
+        "wet_lab_depth": {
+          "expression_or_marker_only": 12,
+          "full_mechanistic_controlled": 63,
+          "functional_perturbation_no_orth": 40,
+          "none": 5
+        },
+        "claim_scopes": {
+          "associative": 12,
+          "causal_mechanistic": 104,
+          "descriptive": 3,
+          "therapeutic_clinical": 1
+        },
+        "bioinfo_or_correlative_n": 16,
+        "bioinfo_or_correlative_pct": 13.33,
+        "bioinfo_or_correlative_ci95": [
+          8.38,
+          20.56
+        ],
+        "no_functional_perturbation_n": 17,
+        "no_functional_perturbation_pct": 14.17,
+        "no_functional_perturbation_ci95": [
+          9.04,
+          21.52
+        ],
+        "grounding": {
+          "primary_spans_total": 1072,
+          "primary_spans_grounded": 1072,
+          "quote_alignment_pct": 100.0,
+          "exact_n": 1072,
+          "normalized_n": 0,
+          "remapped_n": 26,
+          "zero_span_records": 0,
+          "section_downgrades": 2,
+          "polysemy_traps_caught": 13
+        },
+        "distractor_sink": {
+          "proposed": 169,
+          "grounded": 169,
+          "by_category": {
+            "other_auto_polysemy": 92,
+            "serum_free_transfection_starvation": 43,
+            "cq_qpcr_or_questionnaire": 32,
+            "p62_nup62_nuclear_pore": 2
+          }
+        },
+        "state_variables": {
+          "nutrient_starvation_regime": {
+            "N_eligible": 99,
+            "R_documented": 50,
+            "M_absent": 49,
+            "U_unresolved": 0,
+            "inapplicable": 21,
+            "documented_resolved_pct": 50.51,
+            "documented_resolved_ci95": [
+              40.82,
+              60.15
+            ],
+            "bounds_pct": [
+              50.51,
+              50.51
+            ]
+          },
+          "cell_density_confluency": {
+            "N_eligible": 97,
+            "R_documented": 63,
+            "M_absent": 34,
+            "U_unresolved": 0,
+            "inapplicable": 23,
+            "documented_resolved_pct": 64.95,
+            "documented_resolved_ci95": [
+              55.05,
+              73.71
+            ],
+            "bounds_pct": [
+              64.95,
+              64.95
+            ]
+          },
+          "blockade_dose_window": {
+            "N_eligible": 91,
+            "R_documented": 46,
+            "M_absent": 38,
+            "U_unresolved": 7,
+            "inapplicable": 29,
+            "documented_resolved_pct": 54.76,
+            "documented_resolved_ci95": [
+              44.14,
+              64.96
+            ],
+            "bounds_pct": [
+              50.55,
+              58.24
+            ]
+          },
+          "lysosomal_pH_or_reporter_calib": {
+            "N_eligible": 100,
+            "R_documented": 17,
+            "M_absent": 83,
+            "U_unresolved": 0,
+            "inapplicable": 20,
+            "documented_resolved_pct": 17.0,
+            "documented_resolved_ci95": [
+              10.89,
+              25.55
+            ],
+            "bounds_pct": [
+              17.0,
+              17.0
+            ]
+          }
+        },
+        "lean4_policy": {
+          "statuses": {
+            "out_of_scope": 18,
+            "strict_pass": 36,
+            "relaxed_only": 24,
+            "incomplete": 40,
+            "unassessable": 2
+          },
+          "in_scope_n": 102,
+          "assessable_n": 100,
+          "strict_pass_n": 36,
+          "strict_pass_of_in_scope_pct": 35.29,
+          "strict_pass_of_in_scope_ci95": [
+            26.71,
+            44.95
+          ],
+          "relaxed_incl_n": 60,
+          "relaxed_incl_of_in_scope_pct": 58.82,
+          "relaxed_incl_of_in_scope_ci95": [
+            49.12,
+            67.88
+          ],
+          "contradicted_n": 0,
+          "incomplete_n": 40
+        }
+      },
+      "early_2017_2020": {
+        "n_records": 40,
+        "archetypes": {
+          "correlative_observational": 2,
+          "mechanistic_wetlab": 34,
+          "bioinfo_only": 3,
+          "bioinfo_plus_minimal_wetlab": 1
+        },
+        "wet_lab_depth": {
+          "expression_or_marker_only": 3,
+          "full_mechanistic_controlled": 22,
+          "functional_perturbation_no_orth": 12,
+          "none": 3
+        },
+        "claim_scopes": {
+          "associative": 3,
+          "causal_mechanistic": 34,
+          "descriptive": 3
+        },
+        "bioinfo_or_correlative_n": 6,
+        "bioinfo_or_correlative_pct": 15.0,
+        "bioinfo_or_correlative_ci95": [
+          7.06,
+          29.07
+        ],
+        "no_functional_perturbation_n": 6,
+        "no_functional_perturbation_pct": 15.0,
+        "no_functional_perturbation_ci95": [
+          7.06,
+          29.07
+        ],
+        "grounding": {
+          "primary_spans_total": 395,
+          "primary_spans_grounded": 395,
+          "quote_alignment_pct": 100.0,
+          "exact_n": 395,
+          "normalized_n": 0,
+          "remapped_n": 13,
+          "zero_span_records": 0,
+          "section_downgrades": 1,
+          "polysemy_traps_caught": 9
+        },
+        "distractor_sink": {
+          "proposed": 56,
+          "grounded": 56,
+          "by_category": {
+            "other_auto_polysemy": 34,
+            "serum_free_transfection_starvation": 14,
+            "cq_qpcr_or_questionnaire": 8
+          }
+        },
+        "state_variables": {
+          "nutrient_starvation_regime": {
+            "N_eligible": 33,
+            "R_documented": 21,
+            "M_absent": 12,
+            "U_unresolved": 0,
+            "inapplicable": 7,
+            "documented_resolved_pct": 63.64,
+            "documented_resolved_ci95": [
+              46.62,
+              77.81
+            ],
+            "bounds_pct": [
+              63.64,
+              63.64
+            ]
+          },
+          "cell_density_confluency": {
+            "N_eligible": 32,
+            "R_documented": 22,
+            "M_absent": 10,
+            "U_unresolved": 0,
+            "inapplicable": 8,
+            "documented_resolved_pct": 68.75,
+            "documented_resolved_ci95": [
+              51.43,
+              82.05
+            ],
+            "bounds_pct": [
+              68.75,
+              68.75
+            ]
+          },
+          "blockade_dose_window": {
+            "N_eligible": 28,
+            "R_documented": 17,
+            "M_absent": 7,
+            "U_unresolved": 4,
+            "inapplicable": 12,
+            "documented_resolved_pct": 70.83,
+            "documented_resolved_ci95": [
+              50.83,
+              85.09
+            ],
+            "bounds_pct": [
+              60.71,
+              75.0
+            ]
+          },
+          "lysosomal_pH_or_reporter_calib": {
+            "N_eligible": 32,
+            "R_documented": 5,
+            "M_absent": 27,
+            "U_unresolved": 0,
+            "inapplicable": 8,
+            "documented_resolved_pct": 15.62,
+            "documented_resolved_ci95": [
+              6.86,
+              31.75
+            ],
+            "bounds_pct": [
+              15.62,
+              15.62
+            ]
+          }
+        },
+        "lean4_policy": {
+          "statuses": {
+            "out_of_scope": 8,
+            "strict_pass": 14,
+            "relaxed_only": 8,
+            "incomplete": 10
+          },
+          "in_scope_n": 32,
+          "assessable_n": 32,
+          "strict_pass_n": 14,
+          "strict_pass_of_in_scope_pct": 43.75,
+          "strict_pass_of_in_scope_ci95": [
+            28.17,
+            60.67
+          ],
+          "relaxed_incl_n": 22,
+          "relaxed_incl_of_in_scope_pct": 68.75,
+          "relaxed_incl_of_in_scope_ci95": [
+            51.43,
+            82.05
+          ],
+          "contradicted_n": 0,
+          "incomplete_n": 10
+        }
+      },
+      "contemp_2023_2026": {
+        "n_records": 80,
+        "archetypes": {
+          "mechanistic_wetlab": 70,
+          "bioinfo_only": 2,
+          "bioinfo_plus_minimal_wetlab": 7,
+          "correlative_observational": 1
+        },
+        "wet_lab_depth": {
+          "functional_perturbation_no_orth": 28,
+          "full_mechanistic_controlled": 41,
+          "none": 2,
+          "expression_or_marker_only": 9
+        },
+        "claim_scopes": {
+          "causal_mechanistic": 70,
+          "associative": 9,
+          "therapeutic_clinical": 1
+        },
+        "bioinfo_or_correlative_n": 10,
+        "bioinfo_or_correlative_pct": 12.5,
+        "bioinfo_or_correlative_ci95": [
+          6.93,
+          21.5
+        ],
+        "no_functional_perturbation_n": 11,
+        "no_functional_perturbation_pct": 13.75,
+        "no_functional_perturbation_ci95": [
+          7.85,
+          22.97
+        ],
+        "grounding": {
+          "primary_spans_total": 677,
+          "primary_spans_grounded": 677,
+          "quote_alignment_pct": 100.0,
+          "exact_n": 677,
+          "normalized_n": 0,
+          "remapped_n": 13,
+          "zero_span_records": 0,
+          "section_downgrades": 1,
+          "polysemy_traps_caught": 4
+        },
+        "distractor_sink": {
+          "proposed": 113,
+          "grounded": 113,
+          "by_category": {
+            "other_auto_polysemy": 58,
+            "cq_qpcr_or_questionnaire": 24,
+            "serum_free_transfection_starvation": 29,
+            "p62_nup62_nuclear_pore": 2
+          }
+        },
+        "state_variables": {
+          "nutrient_starvation_regime": {
+            "N_eligible": 66,
+            "R_documented": 29,
+            "M_absent": 37,
+            "U_unresolved": 0,
+            "inapplicable": 14,
+            "documented_resolved_pct": 43.94,
+            "documented_resolved_ci95": [
+              32.63,
+              55.92
+            ],
+            "bounds_pct": [
+              43.94,
+              43.94
+            ]
+          },
+          "cell_density_confluency": {
+            "N_eligible": 65,
+            "R_documented": 41,
+            "M_absent": 24,
+            "U_unresolved": 0,
+            "inapplicable": 15,
+            "documented_resolved_pct": 63.08,
+            "documented_resolved_ci95": [
+              50.92,
+              73.77
+            ],
+            "bounds_pct": [
+              63.08,
+              63.08
+            ]
+          },
+          "blockade_dose_window": {
+            "N_eligible": 63,
+            "R_documented": 29,
+            "M_absent": 31,
+            "U_unresolved": 3,
+            "inapplicable": 17,
+            "documented_resolved_pct": 48.33,
+            "documented_resolved_ci95": [
+              36.18,
+              60.69
+            ],
+            "bounds_pct": [
+              46.03,
+              50.79
+            ]
+          },
+          "lysosomal_pH_or_reporter_calib": {
+            "N_eligible": 68,
+            "R_documented": 12,
+            "M_absent": 56,
+            "U_unresolved": 0,
+            "inapplicable": 12,
+            "documented_resolved_pct": 17.65,
+            "documented_resolved_ci95": [
+              10.39,
+              28.36
+            ],
+            "bounds_pct": [
+              17.65,
+              17.65
+            ]
+          }
+        },
+        "lean4_policy": {
+          "statuses": {
+            "relaxed_only": 16,
+            "incomplete": 30,
+            "strict_pass": 22,
+            "out_of_scope": 10,
+            "unassessable": 2
+          },
+          "in_scope_n": 70,
+          "assessable_n": 68,
+          "strict_pass_n": 22,
+          "strict_pass_of_in_scope_pct": 31.43,
+          "strict_pass_of_in_scope_ci95": [
+            21.76,
+            43.03
+          ],
+          "relaxed_incl_n": 38,
+          "relaxed_incl_of_in_scope_pct": 54.29,
+          "relaxed_incl_of_in_scope_ci95": [
+            42.7,
+            65.43
+          ],
+          "contradicted_n": 0,
+          "incomplete_n": 30
+        }
+      }
+    },
+    "ICB": {
+      "all_2017_2026": {
+        "n_records": 120,
+        "archetypes": {
+          "correlative_observational": 26,
+          "mechanistic_wetlab": 57,
+          "bioinfo_only": 6,
+          "invitro_biophysical": 3,
+          "non_original": 4,
+          "bioinfo_plus_minimal_wetlab": 19,
+          "clinical_trial": 5
+        },
+        "wet_lab_depth": {
+          "expression_or_marker_only": 32,
+          "full_mechanistic_controlled": 39,
+          "none": 18,
+          "functional_perturbation_no_orth": 31
+        },
+        "claim_scopes": {
+          "associative": 46,
+          "causal_mechanistic": 61,
+          "descriptive": 7,
+          "therapeutic_clinical": 6
+        },
+        "bioinfo_or_correlative_n": 51,
+        "bioinfo_or_correlative_pct": 42.5,
+        "bioinfo_or_correlative_ci95": [
+          34.02,
+          51.44
+        ],
+        "no_functional_perturbation_n": 50,
+        "no_functional_perturbation_pct": 41.67,
+        "no_functional_perturbation_ci95": [
+          33.24,
+          50.61
+        ],
+        "grounding": {
+          "primary_spans_total": 1021,
+          "primary_spans_grounded": 1021,
+          "quote_alignment_pct": 100.0,
+          "exact_n": 1021,
+          "normalized_n": 0,
+          "remapped_n": 39,
+          "zero_span_records": 0,
+          "section_downgrades": 1,
+          "polysemy_traps_caught": 122
+        },
+        "distractor_sink": {
+          "proposed": 463,
+          "grounded": 462,
+          "by_category": {
+            "wb_if_flow_chip_igg_secondary": 152,
+            "pd1_pdl1_diagnostic_ihc_only": 100,
+            "cd8_enumeration_not_depletion": 91,
+            "other_icb_polysemy": 119
+          }
+        },
+        "state_variables": {
+          "implantation_site": {
+            "N_eligible": 51,
+            "R_documented": 50,
+            "M_absent": 1,
+            "U_unresolved": 0,
+            "inapplicable": 69,
+            "documented_resolved_pct": 98.04,
+            "documented_resolved_ci95": [
+              89.7,
+              99.65
+            ],
+            "bounds_pct": [
+              98.04,
+              98.04
+            ]
+          },
+          "strain_sex_age_spf": {
+            "N_eligible": 54,
+            "R_documented": 45,
+            "M_absent": 1,
+            "U_unresolved": 8,
+            "inapplicable": 66,
+            "documented_resolved_pct": 97.83,
+            "documented_resolved_ci95": [
+              88.66,
+              99.62
+            ],
+            "bounds_pct": [
+              83.33,
+              98.15
+            ]
+          },
+          "depletion_or_baseline_volume": {
+            "N_eligible": 66,
+            "R_documented": 36,
+            "M_absent": 30,
+            "U_unresolved": 0,
+            "inapplicable": 54,
+            "documented_resolved_pct": 54.55,
+            "documented_resolved_ci95": [
+              42.62,
+              65.98
+            ],
+            "bounds_pct": [
+              54.55,
+              54.55
+            ]
+          },
+          "randomization_blinding_or_line": {
+            "N_eligible": 98,
+            "R_documented": 59,
+            "M_absent": 38,
+            "U_unresolved": 1,
+            "inapplicable": 22,
+            "documented_resolved_pct": 60.82,
+            "documented_resolved_ci95": [
+              50.88,
+              69.95
+            ],
+            "bounds_pct": [
+              60.2,
+              61.22
+            ]
+          }
+        },
+        "lean4_policy": {
+          "statuses": {
+            "out_of_scope": 65,
+            "strict_pass": 7,
+            "relaxed_only": 11,
+            "incomplete": 29,
+            "unassessable": 6,
+            "contradicted": 2
+          },
+          "in_scope_n": 55,
+          "assessable_n": 49,
+          "strict_pass_n": 7,
+          "strict_pass_of_in_scope_pct": 12.73,
+          "strict_pass_of_in_scope_ci95": [
+            6.3,
+            24.02
+          ],
+          "relaxed_incl_n": 18,
+          "relaxed_incl_of_in_scope_pct": 32.73,
+          "relaxed_incl_of_in_scope_ci95": [
+            21.81,
+            45.9
+          ],
+          "contradicted_n": 2,
+          "incomplete_n": 29
+        }
+      },
+      "early_2017_2020": {
+        "n_records": 40,
+        "archetypes": {
+          "correlative_observational": 12,
+          "mechanistic_wetlab": 18,
+          "bioinfo_only": 4,
+          "invitro_biophysical": 2,
+          "non_original": 3,
+          "bioinfo_plus_minimal_wetlab": 1
+        },
+        "wet_lab_depth": {
+          "expression_or_marker_only": 15,
+          "full_mechanistic_controlled": 12,
+          "none": 7,
+          "functional_perturbation_no_orth": 6
+        },
+        "claim_scopes": {
+          "associative": 16,
+          "causal_mechanistic": 18,
+          "descriptive": 5,
+          "therapeutic_clinical": 1
+        },
+        "bioinfo_or_correlative_n": 17,
+        "bioinfo_or_correlative_pct": 42.5,
+        "bioinfo_or_correlative_ci95": [
+          28.51,
+          57.8
+        ],
+        "no_functional_perturbation_n": 22,
+        "no_functional_perturbation_pct": 55.0,
+        "no_functional_perturbation_ci95": [
+          39.83,
+          69.29
+        ],
+        "grounding": {
+          "primary_spans_total": 319,
+          "primary_spans_grounded": 319,
+          "quote_alignment_pct": 100.0,
+          "exact_n": 319,
+          "normalized_n": 0,
+          "remapped_n": 5,
+          "zero_span_records": 0,
+          "section_downgrades": 1,
+          "polysemy_traps_caught": 52
+        },
+        "distractor_sink": {
+          "proposed": 146,
+          "grounded": 145,
+          "by_category": {
+            "wb_if_flow_chip_igg_secondary": 45,
+            "pd1_pdl1_diagnostic_ihc_only": 34,
+            "cd8_enumeration_not_depletion": 28,
+            "other_icb_polysemy": 38
+          }
+        },
+        "state_variables": {
+          "implantation_site": {
+            "N_eligible": 14,
+            "R_documented": 13,
+            "M_absent": 1,
+            "U_unresolved": 0,
+            "inapplicable": 26,
+            "documented_resolved_pct": 92.86,
+            "documented_resolved_ci95": [
+              68.53,
+              98.73
+            ],
+            "bounds_pct": [
+              92.86,
+              92.86
+            ]
+          },
+          "strain_sex_age_spf": {
+            "N_eligible": 16,
+            "R_documented": 14,
+            "M_absent": 1,
+            "U_unresolved": 1,
+            "inapplicable": 24,
+            "documented_resolved_pct": 93.33,
+            "documented_resolved_ci95": [
+              70.18,
+              98.81
+            ],
+            "bounds_pct": [
+              87.5,
+              93.75
+            ]
+          },
+          "depletion_or_baseline_volume": {
+            "N_eligible": 20,
+            "R_documented": 9,
+            "M_absent": 11,
+            "U_unresolved": 0,
+            "inapplicable": 20,
+            "documented_resolved_pct": 45.0,
+            "documented_resolved_ci95": [
+              25.82,
+              65.79
+            ],
+            "bounds_pct": [
+              45.0,
+              45.0
+            ]
+          },
+          "randomization_blinding_or_line": {
+            "N_eligible": 30,
+            "R_documented": 15,
+            "M_absent": 15,
+            "U_unresolved": 0,
+            "inapplicable": 10,
+            "documented_resolved_pct": 50.0,
+            "documented_resolved_ci95": [
+              33.15,
+              66.85
+            ],
+            "bounds_pct": [
+              50.0,
+              50.0
+            ]
+          }
+        },
+        "lean4_policy": {
+          "statuses": {
+            "out_of_scope": 27,
+            "strict_pass": 2,
+            "relaxed_only": 3,
+            "incomplete": 5,
+            "unassessable": 2,
+            "contradicted": 1
+          },
+          "in_scope_n": 13,
+          "assessable_n": 11,
+          "strict_pass_n": 2,
+          "strict_pass_of_in_scope_pct": 15.38,
+          "strict_pass_of_in_scope_ci95": [
+            4.33,
+            42.23
+          ],
+          "relaxed_incl_n": 5,
+          "relaxed_incl_of_in_scope_pct": 38.46,
+          "relaxed_incl_of_in_scope_ci95": [
+            17.71,
+            64.48
+          ],
+          "contradicted_n": 1,
+          "incomplete_n": 5
+        }
+      },
+      "contemp_2023_2026": {
+        "n_records": 80,
+        "archetypes": {
+          "correlative_observational": 14,
+          "mechanistic_wetlab": 39,
+          "clinical_trial": 5,
+          "bioinfo_plus_minimal_wetlab": 18,
+          "bioinfo_only": 2,
+          "non_original": 1,
+          "invitro_biophysical": 1
+        },
+        "wet_lab_depth": {
+          "expression_or_marker_only": 17,
+          "full_mechanistic_controlled": 27,
+          "functional_perturbation_no_orth": 25,
+          "none": 11
+        },
+        "claim_scopes": {
+          "associative": 30,
+          "causal_mechanistic": 43,
+          "therapeutic_clinical": 5,
+          "descriptive": 2
+        },
+        "bioinfo_or_correlative_n": 34,
+        "bioinfo_or_correlative_pct": 42.5,
+        "bioinfo_or_correlative_ci95": [
+          32.26,
+          53.43
+        ],
+        "no_functional_perturbation_n": 28,
+        "no_functional_perturbation_pct": 35.0,
+        "no_functional_perturbation_ci95": [
+          25.45,
+          45.92
+        ],
+        "grounding": {
+          "primary_spans_total": 702,
+          "primary_spans_grounded": 702,
+          "quote_alignment_pct": 100.0,
+          "exact_n": 702,
+          "normalized_n": 0,
+          "remapped_n": 34,
+          "zero_span_records": 0,
+          "section_downgrades": 0,
+          "polysemy_traps_caught": 70
+        },
+        "distractor_sink": {
+          "proposed": 317,
+          "grounded": 317,
+          "by_category": {
+            "wb_if_flow_chip_igg_secondary": 107,
+            "cd8_enumeration_not_depletion": 63,
+            "pd1_pdl1_diagnostic_ihc_only": 66,
+            "other_icb_polysemy": 81
+          }
+        },
+        "state_variables": {
+          "implantation_site": {
+            "N_eligible": 37,
+            "R_documented": 37,
+            "M_absent": 0,
+            "U_unresolved": 0,
+            "inapplicable": 43,
+            "documented_resolved_pct": 100.0,
+            "documented_resolved_ci95": [
+              90.59,
+              100.0
+            ],
+            "bounds_pct": [
+              100.0,
+              100.0
+            ]
+          },
+          "strain_sex_age_spf": {
+            "N_eligible": 38,
+            "R_documented": 31,
+            "M_absent": 0,
+            "U_unresolved": 7,
+            "inapplicable": 42,
+            "documented_resolved_pct": 100.0,
+            "documented_resolved_ci95": [
+              88.97,
+              100.0
+            ],
+            "bounds_pct": [
+              81.58,
+              100.0
+            ]
+          },
+          "depletion_or_baseline_volume": {
+            "N_eligible": 46,
+            "R_documented": 27,
+            "M_absent": 19,
+            "U_unresolved": 0,
+            "inapplicable": 34,
+            "documented_resolved_pct": 58.7,
+            "documented_resolved_ci95": [
+              44.34,
+              71.71
+            ],
+            "bounds_pct": [
+              58.7,
+              58.7
+            ]
+          },
+          "randomization_blinding_or_line": {
+            "N_eligible": 68,
+            "R_documented": 44,
+            "M_absent": 23,
+            "U_unresolved": 1,
+            "inapplicable": 12,
+            "documented_resolved_pct": 65.67,
+            "documented_resolved_ci95": [
+              53.73,
+              75.91
+            ],
+            "bounds_pct": [
+              64.71,
+              66.18
+            ]
+          }
+        },
+        "lean4_policy": {
+          "statuses": {
+            "out_of_scope": 38,
+            "unassessable": 4,
+            "incomplete": 24,
+            "strict_pass": 5,
+            "relaxed_only": 8,
+            "contradicted": 1
+          },
+          "in_scope_n": 42,
+          "assessable_n": 38,
+          "strict_pass_n": 5,
+          "strict_pass_of_in_scope_pct": 11.9,
+          "strict_pass_of_in_scope_ci95": [
+            5.19,
+            25.0
+          ],
+          "relaxed_incl_n": 13,
+          "relaxed_incl_of_in_scope_pct": 30.95,
+          "relaxed_incl_of_in_scope_ci95": [
+            19.07,
+            46.03
+          ],
+          "contradicted_n": 1,
+          "incomplete_n": 24
+        }
+      }
+    },
+    "SEN": {
+      "all_2017_2026": {
+        "n_records": 120,
+        "archetypes": {
+          "mechanistic_wetlab": 94,
+          "correlative_observational": 6,
+          "bioinfo_plus_minimal_wetlab": 9,
+          "clinical_trial": 1,
+          "non_original": 1,
+          "bioinfo_only": 4,
+          "invitro_biophysical": 5
+        },
+        "wet_lab_depth": {
+          "expression_or_marker_only": 23,
+          "functional_perturbation_no_orth": 42,
+          "full_mechanistic_controlled": 50,
+          "none": 5
+        },
+        "claim_scopes": {
+          "associative": 19,
+          "causal_mechanistic": 91,
+          "descriptive": 8,
+          "therapeutic_clinical": 2
+        },
+        "bioinfo_or_correlative_n": 19,
+        "bioinfo_or_correlative_pct": 15.83,
+        "bioinfo_or_correlative_ci95": [
+          10.38,
+          23.41
+        ],
+        "no_functional_perturbation_n": 28,
+        "no_functional_perturbation_pct": 23.33,
+        "no_functional_perturbation_ci95": [
+          16.67,
+          31.66
+        ],
+        "grounding": {
+          "primary_spans_total": 1303,
+          "primary_spans_grounded": 1302,
+          "quote_alignment_pct": 99.92,
+          "exact_n": 1302,
+          "normalized_n": 0,
+          "remapped_n": 29,
+          "zero_span_records": 0,
+          "section_downgrades": 3,
+          "polysemy_traps_caught": 11
+        },
+        "distractor_sink": {
+          "proposed": 201,
+          "grounded": 201,
+          "by_category": {
+            "pd_disease_not_doublings": 24,
+            "other_sen_polysemy": 150,
+            "p21_pak_or_ras_not_cdkn1a": 13,
+            "reporter_betagal_not_sabgal": 14
+          }
+        },
+        "state_variables": {
+          "oxygen_tension_explicit": {
+            "N_eligible": 106,
+            "R_documented": 10,
+            "M_absent": 95,
+            "U_unresolved": 1,
+            "inapplicable": 14,
+            "documented_resolved_pct": 9.52,
+            "documented_resolved_ci95": [
+              5.26,
+              16.65
+            ],
+            "bounds_pct": [
+              9.43,
+              10.38
+            ]
+          },
+          "passage_or_population_doublings": {
+            "N_eligible": 92,
+            "R_documented": 44,
+            "M_absent": 48,
+            "U_unresolved": 0,
+            "inapplicable": 28,
+            "documented_resolved_pct": 47.83,
+            "documented_resolved_ci95": [
+              37.91,
+              57.91
+            ],
+            "bounds_pct": [
+              47.83,
+              47.83
+            ]
+          },
+          "seeding_confluency": {
+            "N_eligible": 95,
+            "R_documented": 67,
+            "M_absent": 28,
+            "U_unresolved": 0,
+            "inapplicable": 25,
+            "documented_resolved_pct": 70.53,
+            "documented_resolved_ci95": [
+              60.71,
+              78.75
+            ],
+            "bounds_pct": [
+              70.53,
+              70.53
+            ]
+          },
+          "post_induction_recovery_days": {
+            "N_eligible": 102,
+            "R_documented": 84,
+            "M_absent": 15,
+            "U_unresolved": 3,
+            "inapplicable": 18,
+            "documented_resolved_pct": 84.85,
+            "documented_resolved_ci95": [
+              76.5,
+              90.6
+            ],
+            "bounds_pct": [
+              82.35,
+              85.29
+            ]
+          }
+        },
+        "lean4_policy": {
+          "statuses": {
+            "out_of_scope": 32,
+            "relaxed_only": 69,
+            "incomplete": 4,
+            "unassessable": 5,
+            "strict_pass": 8,
+            "contradicted": 2
+          },
+          "in_scope_n": 88,
+          "assessable_n": 83,
+          "strict_pass_n": 8,
+          "strict_pass_of_in_scope_pct": 9.09,
+          "strict_pass_of_in_scope_ci95": [
+            4.68,
+            16.93
+          ],
+          "relaxed_incl_n": 77,
+          "relaxed_incl_of_in_scope_pct": 87.5,
+          "relaxed_incl_of_in_scope_ci95": [
+            78.99,
+            92.87
+          ],
+          "contradicted_n": 2,
+          "incomplete_n": 4
+        }
+      },
+      "early_2017_2020": {
+        "n_records": 40,
+        "archetypes": {
+          "mechanistic_wetlab": 34,
+          "correlative_observational": 2,
+          "bioinfo_plus_minimal_wetlab": 2,
+          "clinical_trial": 1,
+          "non_original": 1
+        },
+        "wet_lab_depth": {
+          "expression_or_marker_only": 8,
+          "functional_perturbation_no_orth": 18,
+          "full_mechanistic_controlled": 13,
+          "none": 1
+        },
+        "claim_scopes": {
+          "associative": 5,
+          "causal_mechanistic": 32,
+          "descriptive": 2,
+          "therapeutic_clinical": 1
+        },
+        "bioinfo_or_correlative_n": 4,
+        "bioinfo_or_correlative_pct": 10.0,
+        "bioinfo_or_correlative_ci95": [
+          3.96,
+          23.05
+        ],
+        "no_functional_perturbation_n": 9,
+        "no_functional_perturbation_pct": 22.5,
+        "no_functional_perturbation_ci95": [
+          12.32,
+          37.5
+        ],
+        "grounding": {
+          "primary_spans_total": 431,
+          "primary_spans_grounded": 430,
+          "quote_alignment_pct": 99.77,
+          "exact_n": 430,
+          "normalized_n": 0,
+          "remapped_n": 13,
+          "zero_span_records": 0,
+          "section_downgrades": 3,
+          "polysemy_traps_caught": 10
+        },
+        "distractor_sink": {
+          "proposed": 69,
+          "grounded": 69,
+          "by_category": {
+            "pd_disease_not_doublings": 13,
+            "other_sen_polysemy": 47,
+            "p21_pak_or_ras_not_cdkn1a": 5,
+            "reporter_betagal_not_sabgal": 4
+          }
+        },
+        "state_variables": {
+          "oxygen_tension_explicit": {
+            "N_eligible": 36,
+            "R_documented": 1,
+            "M_absent": 34,
+            "U_unresolved": 1,
+            "inapplicable": 4,
+            "documented_resolved_pct": 2.86,
+            "documented_resolved_ci95": [
+              0.51,
+              14.53
+            ],
+            "bounds_pct": [
+              2.78,
+              5.56
+            ]
+          },
+          "passage_or_population_doublings": {
+            "N_eligible": 34,
+            "R_documented": 19,
+            "M_absent": 15,
+            "U_unresolved": 0,
+            "inapplicable": 6,
+            "documented_resolved_pct": 55.88,
+            "documented_resolved_ci95": [
+              39.45,
+              71.12
+            ],
+            "bounds_pct": [
+              55.88,
+              55.88
+            ]
+          },
+          "seeding_confluency": {
+            "N_eligible": 34,
+            "R_documented": 23,
+            "M_absent": 11,
+            "U_unresolved": 0,
+            "inapplicable": 6,
+            "documented_resolved_pct": 67.65,
+            "documented_resolved_ci95": [
+              50.84,
+              80.87
+            ],
+            "bounds_pct": [
+              67.65,
+              67.65
+            ]
+          },
+          "post_induction_recovery_days": {
+            "N_eligible": 35,
+            "R_documented": 29,
+            "M_absent": 5,
+            "U_unresolved": 1,
+            "inapplicable": 5,
+            "documented_resolved_pct": 85.29,
+            "documented_resolved_ci95": [
+              69.87,
+              93.55
+            ],
+            "bounds_pct": [
+              82.86,
+              85.71
+            ]
+          }
+        },
+        "lean4_policy": {
+          "statuses": {
+            "out_of_scope": 11,
+            "relaxed_only": 22,
+            "incomplete": 3,
+            "unassessable": 2,
+            "strict_pass": 1,
+            "contradicted": 1
+          },
+          "in_scope_n": 29,
+          "assessable_n": 27,
+          "strict_pass_n": 1,
+          "strict_pass_of_in_scope_pct": 3.45,
+          "strict_pass_of_in_scope_ci95": [
+            0.61,
+            17.18
+          ],
+          "relaxed_incl_n": 23,
+          "relaxed_incl_of_in_scope_pct": 79.31,
+          "relaxed_incl_of_in_scope_ci95": [
+            61.61,
+            90.15
+          ],
+          "contradicted_n": 1,
+          "incomplete_n": 3
+        }
+      },
+      "contemp_2023_2026": {
+        "n_records": 80,
+        "archetypes": {
+          "mechanistic_wetlab": 60,
+          "bioinfo_plus_minimal_wetlab": 7,
+          "bioinfo_only": 4,
+          "correlative_observational": 4,
+          "invitro_biophysical": 5
+        },
+        "wet_lab_depth": {
+          "functional_perturbation_no_orth": 24,
+          "full_mechanistic_controlled": 37,
+          "none": 4,
+          "expression_or_marker_only": 15
+        },
+        "claim_scopes": {
+          "causal_mechanistic": 59,
+          "therapeutic_clinical": 1,
+          "associative": 14,
+          "descriptive": 6
+        },
+        "bioinfo_or_correlative_n": 15,
+        "bioinfo_or_correlative_pct": 18.75,
+        "bioinfo_or_correlative_ci95": [
+          11.71,
+          28.66
+        ],
+        "no_functional_perturbation_n": 19,
+        "no_functional_perturbation_pct": 23.75,
+        "no_functional_perturbation_ci95": [
+          15.76,
+          34.14
+        ],
+        "grounding": {
+          "primary_spans_total": 872,
+          "primary_spans_grounded": 872,
+          "quote_alignment_pct": 100.0,
+          "exact_n": 872,
+          "normalized_n": 0,
+          "remapped_n": 16,
+          "zero_span_records": 0,
+          "section_downgrades": 0,
+          "polysemy_traps_caught": 1
+        },
+        "distractor_sink": {
+          "proposed": 132,
+          "grounded": 132,
+          "by_category": {
+            "p21_pak_or_ras_not_cdkn1a": 8,
+            "other_sen_polysemy": 103,
+            "reporter_betagal_not_sabgal": 10,
+            "pd_disease_not_doublings": 11
+          }
+        },
+        "state_variables": {
+          "oxygen_tension_explicit": {
+            "N_eligible": 70,
+            "R_documented": 9,
+            "M_absent": 61,
+            "U_unresolved": 0,
+            "inapplicable": 10,
+            "documented_resolved_pct": 12.86,
+            "documented_resolved_ci95": [
+              6.91,
+              22.66
+            ],
+            "bounds_pct": [
+              12.86,
+              12.86
+            ]
+          },
+          "passage_or_population_doublings": {
+            "N_eligible": 58,
+            "R_documented": 25,
+            "M_absent": 33,
+            "U_unresolved": 0,
+            "inapplicable": 22,
+            "documented_resolved_pct": 43.1,
+            "documented_resolved_ci95": [
+              31.18,
+              55.88
+            ],
+            "bounds_pct": [
+              43.1,
+              43.1
+            ]
+          },
+          "seeding_confluency": {
+            "N_eligible": 61,
+            "R_documented": 44,
+            "M_absent": 17,
+            "U_unresolved": 0,
+            "inapplicable": 19,
+            "documented_resolved_pct": 72.13,
+            "documented_resolved_ci95": [
+              59.83,
+              81.81
+            ],
+            "bounds_pct": [
+              72.13,
+              72.13
+            ]
+          },
+          "post_induction_recovery_days": {
+            "N_eligible": 67,
+            "R_documented": 55,
+            "M_absent": 10,
+            "U_unresolved": 2,
+            "inapplicable": 13,
+            "documented_resolved_pct": 84.62,
+            "documented_resolved_ci95": [
+              73.94,
+              91.42
+            ],
+            "bounds_pct": [
+              82.09,
+              85.07
+            ]
+          }
+        },
+        "lean4_policy": {
+          "statuses": {
+            "incomplete": 1,
+            "relaxed_only": 47,
+            "unassessable": 3,
+            "strict_pass": 7,
+            "out_of_scope": 21,
+            "contradicted": 1
+          },
+          "in_scope_n": 59,
+          "assessable_n": 56,
+          "strict_pass_n": 7,
+          "strict_pass_of_in_scope_pct": 11.86,
+          "strict_pass_of_in_scope_ci95": [
+            5.87,
+            22.52
+          ],
+          "relaxed_incl_n": 54,
+          "relaxed_incl_of_in_scope_pct": 91.53,
+          "relaxed_incl_of_in_scope_ci95": [
+            81.65,
+            96.33
+          ],
+          "contradicted_n": 1,
+          "incomplete_n": 1
+        }
+      }
+    },
+    "LLPS": {
+      "all_2017_2026": {
+        "n_records": 120,
+        "archetypes": {
+          "mechanistic_wetlab": 55,
+          "invitro_biophysical": 47,
+          "bioinfo_only": 11,
+          "non_original": 3,
+          "correlative_observational": 2,
+          "bioinfo_plus_minimal_wetlab": 2
+        },
+        "wet_lab_depth": {
+          "functional_perturbation_no_orth": 56,
+          "none": 18,
+          "full_mechanistic_controlled": 44,
+          "expression_or_marker_only": 2
+        },
+        "claim_scopes": {
+          "causal_mechanistic": 97,
+          "descriptive": 17,
+          "associative": 6
+        },
+        "bioinfo_or_correlative_n": 15,
+        "bioinfo_or_correlative_pct": 12.5,
+        "bioinfo_or_correlative_ci95": [
+          7.72,
+          19.6
+        ],
+        "no_functional_perturbation_n": 20,
+        "no_functional_perturbation_pct": 16.67,
+        "no_functional_perturbation_ci95": [
+          11.06,
+          24.35
+        ],
+        "grounding": {
+          "primary_spans_total": 1429,
+          "primary_spans_grounded": 1424,
+          "quote_alignment_pct": 99.65,
+          "exact_n": 1424,
+          "normalized_n": 0,
+          "remapped_n": 36,
+          "zero_span_records": 0,
+          "section_downgrades": 0,
+          "polysemy_traps_caught": 17
+        },
+        "distractor_sink": {
+          "proposed": 160,
+          "grounded": 160,
+          "by_category": {
+            "other_llps_polysemy": 93,
+            "lipid_or_microfluidic_droplet": 26,
+            "frap_antioxidant_assay": 10,
+            "chemical_or_mitotic_condensate": 31
+          }
+        },
+        "state_variables": {
+          "protein_concentration_endog_vs_ectopic": {
+            "N_eligible": 100,
+            "R_documented": 84,
+            "M_absent": 6,
+            "U_unresolved": 10,
+            "inapplicable": 20,
+            "documented_resolved_pct": 93.33,
+            "documented_resolved_ci95": [
+              86.21,
+              96.91
+            ],
+            "bounds_pct": [
+              84.0,
+              94.0
+            ]
+          },
+          "salt_ionic_strength_pH": {
+            "N_eligible": 110,
+            "R_documented": 86,
+            "M_absent": 23,
+            "U_unresolved": 1,
+            "inapplicable": 10,
+            "documented_resolved_pct": 78.9,
+            "documented_resolved_ci95": [
+              70.32,
+              85.51
+            ],
+            "bounds_pct": [
+              78.18,
+              79.09
+            ]
+          },
+          "crowding_agent_disclosure": {
+            "N_eligible": 92,
+            "R_documented": 44,
+            "M_absent": 48,
+            "U_unresolved": 0,
+            "inapplicable": 28,
+            "documented_resolved_pct": 47.83,
+            "documented_resolved_ci95": [
+              37.91,
+              57.91
+            ],
+            "bounds_pct": [
+              47.83,
+              47.83
+            ]
+          },
+          "assay_temp_and_time": {
+            "N_eligible": 117,
+            "R_documented": 108,
+            "M_absent": 5,
+            "U_unresolved": 4,
+            "inapplicable": 3,
+            "documented_resolved_pct": 95.58,
+            "documented_resolved_ci95": [
+              90.06,
+              98.1
+            ],
+            "bounds_pct": [
+              92.31,
+              95.73
+            ]
+          }
+        },
+        "lean4_policy": {
+          "statuses": {
+            "out_of_scope": 35,
+            "incomplete": 7,
+            "strict_pass": 50,
+            "relaxed_only": 20,
+            "unassessable": 7,
+            "contradicted": 1
+          },
+          "in_scope_n": 85,
+          "assessable_n": 78,
+          "strict_pass_n": 50,
+          "strict_pass_of_in_scope_pct": 58.82,
+          "strict_pass_of_in_scope_ci95": [
+            48.2,
+            68.68
+          ],
+          "relaxed_incl_n": 70,
+          "relaxed_incl_of_in_scope_pct": 82.35,
+          "relaxed_incl_of_in_scope_ci95": [
+            72.9,
+            89.0
+          ],
+          "contradicted_n": 1,
+          "incomplete_n": 7
+        }
+      },
+      "early_2017_2020": {
+        "n_records": 40,
+        "archetypes": {
+          "mechanistic_wetlab": 14,
+          "invitro_biophysical": 20,
+          "bioinfo_only": 4,
+          "non_original": 1,
+          "correlative_observational": 1
+        },
+        "wet_lab_depth": {
+          "functional_perturbation_no_orth": 26,
+          "none": 5,
+          "full_mechanistic_controlled": 8,
+          "expression_or_marker_only": 1
+        },
+        "claim_scopes": {
+          "causal_mechanistic": 31,
+          "descriptive": 8,
+          "associative": 1
+        },
+        "bioinfo_or_correlative_n": 5,
+        "bioinfo_or_correlative_pct": 12.5,
+        "bioinfo_or_correlative_ci95": [
+          5.46,
+          26.11
+        ],
+        "no_functional_perturbation_n": 6,
+        "no_functional_perturbation_pct": 15.0,
+        "no_functional_perturbation_ci95": [
+          7.06,
+          29.07
+        ],
+        "grounding": {
+          "primary_spans_total": 441,
+          "primary_spans_grounded": 439,
+          "quote_alignment_pct": 99.55,
+          "exact_n": 439,
+          "normalized_n": 0,
+          "remapped_n": 17,
+          "zero_span_records": 0,
+          "section_downgrades": 0,
+          "polysemy_traps_caught": 11
+        },
+        "distractor_sink": {
+          "proposed": 53,
+          "grounded": 53,
+          "by_category": {
+            "other_llps_polysemy": 33,
+            "lipid_or_microfluidic_droplet": 7,
+            "frap_antioxidant_assay": 3,
+            "chemical_or_mitotic_condensate": 10
+          }
+        },
+        "state_variables": {
+          "protein_concentration_endog_vs_ectopic": {
+            "N_eligible": 28,
+            "R_documented": 22,
+            "M_absent": 3,
+            "U_unresolved": 3,
+            "inapplicable": 12,
+            "documented_resolved_pct": 88.0,
+            "documented_resolved_ci95": [
+              70.04,
+              95.83
+            ],
+            "bounds_pct": [
+              78.57,
+              89.29
+            ]
+          },
+          "salt_ionic_strength_pH": {
+            "N_eligible": 35,
+            "R_documented": 26,
+            "M_absent": 9,
+            "U_unresolved": 0,
+            "inapplicable": 5,
+            "documented_resolved_pct": 74.29,
+            "documented_resolved_ci95": [
+              57.93,
+              85.84
+            ],
+            "bounds_pct": [
+              74.29,
+              74.29
+            ]
+          },
+          "crowding_agent_disclosure": {
+            "N_eligible": 26,
+            "R_documented": 15,
+            "M_absent": 11,
+            "U_unresolved": 0,
+            "inapplicable": 14,
+            "documented_resolved_pct": 57.69,
+            "documented_resolved_ci95": [
+              38.95,
+              74.46
+            ],
+            "bounds_pct": [
+              57.69,
+              57.69
+            ]
+          },
+          "assay_temp_and_time": {
+            "N_eligible": 39,
+            "R_documented": 37,
+            "M_absent": 2,
+            "U_unresolved": 0,
+            "inapplicable": 1,
+            "documented_resolved_pct": 94.87,
+            "documented_resolved_ci95": [
+              83.11,
+              98.58
+            ],
+            "bounds_pct": [
+              94.87,
+              94.87
+            ]
+          }
+        },
+        "lean4_policy": {
+          "statuses": {
+            "out_of_scope": 20,
+            "incomplete": 2,
+            "strict_pass": 12,
+            "relaxed_only": 4,
+            "unassessable": 2
+          },
+          "in_scope_n": 20,
+          "assessable_n": 18,
+          "strict_pass_n": 12,
+          "strict_pass_of_in_scope_pct": 60.0,
+          "strict_pass_of_in_scope_ci95": [
+            38.66,
+            78.12
+          ],
+          "relaxed_incl_n": 16,
+          "relaxed_incl_of_in_scope_pct": 80.0,
+          "relaxed_incl_of_in_scope_ci95": [
+            58.4,
+            91.93
+          ],
+          "contradicted_n": 0,
+          "incomplete_n": 2
+        }
+      },
+      "contemp_2023_2026": {
+        "n_records": 80,
+        "archetypes": {
+          "invitro_biophysical": 27,
+          "mechanistic_wetlab": 41,
+          "correlative_observational": 1,
+          "bioinfo_plus_minimal_wetlab": 2,
+          "bioinfo_only": 7,
+          "non_original": 2
+        },
+        "wet_lab_depth": {
+          "none": 13,
+          "functional_perturbation_no_orth": 30,
+          "full_mechanistic_controlled": 36,
+          "expression_or_marker_only": 1
+        },
+        "claim_scopes": {
+          "causal_mechanistic": 66,
+          "descriptive": 9,
+          "associative": 5
+        },
+        "bioinfo_or_correlative_n": 10,
+        "bioinfo_or_correlative_pct": 12.5,
+        "bioinfo_or_correlative_ci95": [
+          6.93,
+          21.5
+        ],
+        "no_functional_perturbation_n": 14,
+        "no_functional_perturbation_pct": 17.5,
+        "no_functional_perturbation_ci95": [
+          10.72,
+          27.26
+        ],
+        "grounding": {
+          "primary_spans_total": 988,
+          "primary_spans_grounded": 985,
+          "quote_alignment_pct": 99.7,
+          "exact_n": 985,
+          "normalized_n": 0,
+          "remapped_n": 19,
+          "zero_span_records": 0,
+          "section_downgrades": 0,
+          "polysemy_traps_caught": 6
+        },
+        "distractor_sink": {
+          "proposed": 107,
+          "grounded": 107,
+          "by_category": {
+            "other_llps_polysemy": 60,
+            "frap_antioxidant_assay": 7,
+            "chemical_or_mitotic_condensate": 21,
+            "lipid_or_microfluidic_droplet": 19
+          }
+        },
+        "state_variables": {
+          "protein_concentration_endog_vs_ectopic": {
+            "N_eligible": 72,
+            "R_documented": 62,
+            "M_absent": 3,
+            "U_unresolved": 7,
+            "inapplicable": 8,
+            "documented_resolved_pct": 95.38,
+            "documented_resolved_ci95": [
+              87.29,
+              98.42
+            ],
+            "bounds_pct": [
+              86.11,
+              95.83
+            ]
+          },
+          "salt_ionic_strength_pH": {
+            "N_eligible": 75,
+            "R_documented": 60,
+            "M_absent": 14,
+            "U_unresolved": 1,
+            "inapplicable": 5,
+            "documented_resolved_pct": 81.08,
+            "documented_resolved_ci95": [
+              70.71,
+              88.38
+            ],
+            "bounds_pct": [
+              80.0,
+              81.33
+            ]
+          },
+          "crowding_agent_disclosure": {
+            "N_eligible": 66,
+            "R_documented": 29,
+            "M_absent": 37,
+            "U_unresolved": 0,
+            "inapplicable": 14,
+            "documented_resolved_pct": 43.94,
+            "documented_resolved_ci95": [
+              32.63,
+              55.92
+            ],
+            "bounds_pct": [
+              43.94,
+              43.94
+            ]
+          },
+          "assay_temp_and_time": {
+            "N_eligible": 78,
+            "R_documented": 71,
+            "M_absent": 3,
+            "U_unresolved": 4,
+            "inapplicable": 2,
+            "documented_resolved_pct": 95.95,
+            "documented_resolved_ci95": [
+              88.75,
+              98.61
+            ],
+            "bounds_pct": [
+              91.03,
+              96.15
+            ]
+          }
+        },
+        "lean4_policy": {
+          "statuses": {
+            "incomplete": 5,
+            "unassessable": 5,
+            "strict_pass": 38,
+            "out_of_scope": 15,
+            "relaxed_only": 16,
+            "contradicted": 1
+          },
+          "in_scope_n": 65,
+          "assessable_n": 60,
+          "strict_pass_n": 38,
+          "strict_pass_of_in_scope_pct": 58.46,
+          "strict_pass_of_in_scope_ci95": [
+            46.34,
+            69.64
+          ],
+          "relaxed_incl_n": 54,
+          "relaxed_incl_of_in_scope_pct": 83.08,
+          "relaxed_incl_of_in_scope_ci95": [
+            72.18,
+            90.28
+          ],
+          "contradicted_n": 1,
+          "incomplete_n": 5
+        }
+      }
+    },
+    "MICRO": {
+      "all_2017_2026": {
+        "n_records": 120,
+        "archetypes": {
+          "clinical_trial": 5,
+          "bioinfo_only": 26,
+          "correlative_observational": 34,
+          "non_original": 4,
+          "bioinfo_plus_minimal_wetlab": 8,
+          "mechanistic_wetlab": 42,
+          "invitro_biophysical": 1
+        },
+        "wet_lab_depth": {
+          "expression_or_marker_only": 21,
+          "none": 52,
+          "functional_perturbation_no_orth": 30,
+          "full_mechanistic_controlled": 17
+        },
+        "claim_scopes": {
+          "therapeutic_clinical": 4,
+          "descriptive": 21,
+          "associative": 53,
+          "causal_mechanistic": 42
+        },
+        "bioinfo_or_correlative_n": 68,
+        "bioinfo_or_correlative_pct": 56.67,
+        "bioinfo_or_correlative_ci95": [
+          47.73,
+          65.19
+        ],
+        "no_functional_perturbation_n": 73,
+        "no_functional_perturbation_pct": 60.83,
+        "no_functional_perturbation_ci95": [
+          51.89,
+          69.1
+        ],
+        "grounding": {
+          "primary_spans_total": 825,
+          "primary_spans_grounded": 823,
+          "quote_alignment_pct": 99.76,
+          "exact_n": 822,
+          "normalized_n": 1,
+          "remapped_n": 30,
+          "zero_span_records": 0,
+          "section_downgrades": 3,
+          "polysemy_traps_caught": 4
+        },
+        "distractor_sink": {
+          "proposed": 115,
+          "grounded": 115,
+          "by_category": {
+            "other_micro_polysemy": 52,
+            "culture_pen_strep_or_cloning_abx": 58,
+            "gf_growth_factor_or_spf_sunscreen": 4,
+            "fmt_fluorescence_tomography": 1
+          }
+        },
+        "state_variables": {
+          "cage_littermate_cohousing_unit": {
+            "N_eligible": 49,
+            "R_documented": 25,
+            "M_absent": 20,
+            "U_unresolved": 4,
+            "inapplicable": 71,
+            "documented_resolved_pct": 55.56,
+            "documented_resolved_ci95": [
+              41.18,
+              69.06
+            ],
+            "bounds_pct": [
+              51.02,
+              59.18
+            ]
+          },
+          "vendor_and_spf_status": {
+            "N_eligible": 47,
+            "R_documented": 38,
+            "M_absent": 9,
+            "U_unresolved": 0,
+            "inapplicable": 73,
+            "documented_resolved_pct": 80.85,
+            "documented_resolved_ci95": [
+              67.46,
+              89.58
+            ],
+            "bounds_pct": [
+              80.85,
+              80.85
+            ]
+          },
+          "diet_fiber_composition": {
+            "N_eligible": 76,
+            "R_documented": 37,
+            "M_absent": 37,
+            "U_unresolved": 2,
+            "inapplicable": 44,
+            "documented_resolved_pct": 50.0,
+            "documented_resolved_ci95": [
+              38.89,
+              61.11
+            ],
+            "bounds_pct": [
+              48.68,
+              51.32
+            ]
+          },
+          "host_sex_age_engraftment": {
+            "N_eligible": 95,
+            "R_documented": 87,
+            "M_absent": 6,
+            "U_unresolved": 2,
+            "inapplicable": 25,
+            "documented_resolved_pct": 93.55,
+            "documented_resolved_ci95": [
+              86.63,
+              97.01
+            ],
+            "bounds_pct": [
+              91.58,
+              93.68
+            ]
+          }
+        },
+        "lean4_policy": {
+          "statuses": {
+            "incomplete": 15,
+            "out_of_scope": 76,
+            "contradicted": 7,
+            "relaxed_only": 22
+          },
+          "in_scope_n": 44,
+          "assessable_n": 44,
+          "strict_pass_n": 0,
+          "strict_pass_of_in_scope_pct": 0.0,
+          "strict_pass_of_in_scope_ci95": [
+            0.0,
+            8.03
+          ],
+          "relaxed_incl_n": 22,
+          "relaxed_incl_of_in_scope_pct": 50.0,
+          "relaxed_incl_of_in_scope_ci95": [
+            35.83,
+            64.17
+          ],
+          "contradicted_n": 7,
+          "incomplete_n": 15
+        }
+      },
+      "early_2017_2020": {
+        "n_records": 40,
+        "archetypes": {
+          "clinical_trial": 2,
+          "bioinfo_only": 6,
+          "correlative_observational": 15,
+          "non_original": 2,
+          "bioinfo_plus_minimal_wetlab": 3,
+          "mechanistic_wetlab": 11,
+          "invitro_biophysical": 1
+        },
+        "wet_lab_depth": {
+          "expression_or_marker_only": 8,
+          "none": 19,
+          "functional_perturbation_no_orth": 8,
+          "full_mechanistic_controlled": 5
+        },
+        "claim_scopes": {
+          "therapeutic_clinical": 1,
+          "descriptive": 6,
+          "associative": 22,
+          "causal_mechanistic": 11
+        },
+        "bioinfo_or_correlative_n": 24,
+        "bioinfo_or_correlative_pct": 60.0,
+        "bioinfo_or_correlative_ci95": [
+          44.6,
+          73.65
+        ],
+        "no_functional_perturbation_n": 27,
+        "no_functional_perturbation_pct": 67.5,
+        "no_functional_perturbation_ci95": [
+          52.02,
+          79.92
+        ],
+        "grounding": {
+          "primary_spans_total": 240,
+          "primary_spans_grounded": 239,
+          "quote_alignment_pct": 99.58,
+          "exact_n": 239,
+          "normalized_n": 0,
+          "remapped_n": 13,
+          "zero_span_records": 0,
+          "section_downgrades": 0,
+          "polysemy_traps_caught": 1
+        },
+        "distractor_sink": {
+          "proposed": 36,
+          "grounded": 36,
+          "by_category": {
+            "other_micro_polysemy": 17,
+            "culture_pen_strep_or_cloning_abx": 18,
+            "gf_growth_factor_or_spf_sunscreen": 1
+          }
+        },
+        "state_variables": {
+          "cage_littermate_cohousing_unit": {
+            "N_eligible": 15,
+            "R_documented": 8,
+            "M_absent": 6,
+            "U_unresolved": 1,
+            "inapplicable": 25,
+            "documented_resolved_pct": 57.14,
+            "documented_resolved_ci95": [
+              32.59,
+              78.62
+            ],
+            "bounds_pct": [
+              53.33,
+              60.0
+            ]
+          },
+          "vendor_and_spf_status": {
+            "N_eligible": 15,
+            "R_documented": 13,
+            "M_absent": 2,
+            "U_unresolved": 0,
+            "inapplicable": 25,
+            "documented_resolved_pct": 86.67,
+            "documented_resolved_ci95": [
+              62.12,
+              96.26
+            ],
+            "bounds_pct": [
+              86.67,
+              86.67
+            ]
+          },
+          "diet_fiber_composition": {
+            "N_eligible": 24,
+            "R_documented": 12,
+            "M_absent": 11,
+            "U_unresolved": 1,
+            "inapplicable": 16,
+            "documented_resolved_pct": 52.17,
+            "documented_resolved_ci95": [
+              32.96,
+              70.76
+            ],
+            "bounds_pct": [
+              50.0,
+              54.17
+            ]
+          },
+          "host_sex_age_engraftment": {
+            "N_eligible": 32,
+            "R_documented": 29,
+            "M_absent": 2,
+            "U_unresolved": 1,
+            "inapplicable": 8,
+            "documented_resolved_pct": 93.55,
+            "documented_resolved_ci95": [
+              79.28,
+              98.21
+            ],
+            "bounds_pct": [
+              90.62,
+              93.75
+            ]
+          }
+        },
+        "lean4_policy": {
+          "statuses": {
+            "incomplete": 3,
+            "out_of_scope": 29,
+            "contradicted": 2,
+            "relaxed_only": 6
+          },
+          "in_scope_n": 11,
+          "assessable_n": 11,
+          "strict_pass_n": 0,
+          "strict_pass_of_in_scope_pct": 0.0,
+          "strict_pass_of_in_scope_ci95": [
+            0.0,
+            25.88
+          ],
+          "relaxed_incl_n": 6,
+          "relaxed_incl_of_in_scope_pct": 54.55,
+          "relaxed_incl_of_in_scope_ci95": [
+            28.01,
+            78.73
+          ],
+          "contradicted_n": 2,
+          "incomplete_n": 3
+        }
+      },
+      "contemp_2023_2026": {
+        "n_records": 80,
+        "archetypes": {
+          "mechanistic_wetlab": 31,
+          "bioinfo_only": 20,
+          "correlative_observational": 19,
+          "bioinfo_plus_minimal_wetlab": 5,
+          "clinical_trial": 3,
+          "non_original": 2
+        },
+        "wet_lab_depth": {
+          "functional_perturbation_no_orth": 22,
+          "none": 33,
+          "expression_or_marker_only": 13,
+          "full_mechanistic_controlled": 12
+        },
+        "claim_scopes": {
+          "causal_mechanistic": 31,
+          "descriptive": 15,
+          "associative": 31,
+          "therapeutic_clinical": 3
+        },
+        "bioinfo_or_correlative_n": 44,
+        "bioinfo_or_correlative_pct": 55.0,
+        "bioinfo_or_correlative_ci95": [
+          44.12,
+          65.42
+        ],
+        "no_functional_perturbation_n": 46,
+        "no_functional_perturbation_pct": 57.5,
+        "no_functional_perturbation_ci95": [
+          46.57,
+          67.74
+        ],
+        "grounding": {
+          "primary_spans_total": 585,
+          "primary_spans_grounded": 584,
+          "quote_alignment_pct": 99.83,
+          "exact_n": 583,
+          "normalized_n": 1,
+          "remapped_n": 17,
+          "zero_span_records": 0,
+          "section_downgrades": 3,
+          "polysemy_traps_caught": 3
+        },
+        "distractor_sink": {
+          "proposed": 79,
+          "grounded": 79,
+          "by_category": {
+            "culture_pen_strep_or_cloning_abx": 40,
+            "other_micro_polysemy": 35,
+            "gf_growth_factor_or_spf_sunscreen": 3,
+            "fmt_fluorescence_tomography": 1
+          }
+        },
+        "state_variables": {
+          "cage_littermate_cohousing_unit": {
+            "N_eligible": 34,
+            "R_documented": 17,
+            "M_absent": 14,
+            "U_unresolved": 3,
+            "inapplicable": 46,
+            "documented_resolved_pct": 54.84,
+            "documented_resolved_ci95": [
+              37.77,
+              70.84
+            ],
+            "bounds_pct": [
+              50.0,
+              58.82
+            ]
+          },
+          "vendor_and_spf_status": {
+            "N_eligible": 32,
+            "R_documented": 25,
+            "M_absent": 7,
+            "U_unresolved": 0,
+            "inapplicable": 48,
+            "documented_resolved_pct": 78.12,
+            "documented_resolved_ci95": [
+              61.25,
+              88.98
+            ],
+            "bounds_pct": [
+              78.12,
+              78.12
+            ]
+          },
+          "diet_fiber_composition": {
+            "N_eligible": 52,
+            "R_documented": 25,
+            "M_absent": 26,
+            "U_unresolved": 1,
+            "inapplicable": 28,
+            "documented_resolved_pct": 49.02,
+            "documented_resolved_ci95": [
+              35.86,
+              62.32
+            ],
+            "bounds_pct": [
+              48.08,
+              50.0
+            ]
+          },
+          "host_sex_age_engraftment": {
+            "N_eligible": 63,
+            "R_documented": 58,
+            "M_absent": 4,
+            "U_unresolved": 1,
+            "inapplicable": 17,
+            "documented_resolved_pct": 93.55,
+            "documented_resolved_ci95": [
+              84.55,
+              97.46
+            ],
+            "bounds_pct": [
+              92.06,
+              93.65
+            ]
+          }
+        },
+        "lean4_policy": {
+          "statuses": {
+            "incomplete": 12,
+            "out_of_scope": 47,
+            "relaxed_only": 16,
+            "contradicted": 5
+          },
+          "in_scope_n": 33,
+          "assessable_n": 33,
+          "strict_pass_n": 0,
+          "strict_pass_of_in_scope_pct": 0.0,
+          "strict_pass_of_in_scope_ci95": [
+            0.0,
+            10.43
+          ],
+          "relaxed_incl_n": 16,
+          "relaxed_incl_of_in_scope_pct": 48.48,
+          "relaxed_incl_of_in_scope_ci95": [
+            32.5,
+            64.78
+          ],
+          "contradicted_n": 5,
+          "incomplete_n": 12
+        }
+      }
+    }
+  },
+  "pooled": {
+    "primary_spans_total": 5650,
+    "primary_spans_grounded": 5642,
+    "quote_alignment_pct": 99.86,
+    "distractors_grounded_total": 1107,
+    "in_scope_n": 374,
+    "strict_pass_n": 101,
+    "strict_pass_pct": 27.01,
+    "strict_pass_ci95": [
+      22.76,
+      31.72
+    ],
+    "relaxed_incl_n": 247,
+    "relaxed_incl_pct": 66.04,
+    "contradicted_n": 12
+  }
+}

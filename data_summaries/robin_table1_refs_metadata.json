@@ -1,0 +1,193 @@
+[
+  {
+    "ref": 48,
+    "drug": "Y-27632",
+    "robin_conc": "20 µM",
+    "pmid": "26673160",
+    "pmcid": "PMC4684472",
+    "title": "Y-27632, a ROCK Inhibitor, Promoted Limbal Epithelial Cell Proliferation and Corneal Wound Healing.",
+    "abstract": "Transplantation of ex vivo cultured limbal epithelial cells is proven effective in restoring limbal stem cell deficiency. The present study aimed to investigate the promoting effect of Y-27632 on limbal epithelial cell proliferation. Limbal explants isolated from human donor eyes were expanded three weeks on culture dishes and outgrowth of epithelial cells was subsequently subcultured for in vitro experiments. In the presence of Y-27632, the ex vivo limbal outgrowth was accelerated, particularly the cells with epithelial cell-like morphology. Y-27632 dose-dependently promoted the proliferation of in vitro cultured human limbal epithelial cells as examined by phase contrast microscopy and luminescent cell-viability assay 30 hours after the treatment. The colony forming efficacy determined 7 days after the treatment was enhanced by Y-27632 also in a dose-dependent manner. The number of p63- or Ki67-positive cells was dose-dependently increased in Y-27632-treated cultures as detected by immunofluorescent staining and western blotanalysis. Cell cycle analysis by flow cytometric method revealed an increase in S-phase proliferating cells. The epithelial woundclosure rate was shown to be faster in experimental group received topical treatment withY-27632 than the sham control using a rat corneal wounding model. These resultsdemonstrate that Y-27632 can promote both the ex vivo and in vitro proliferation oflimbal epithelial cell proliferation. The in vivo enhanced epithelial wound healingfurther implies that the Y-27632 may act as a new strategy for treating limbal stem cell deficiency.",
+    "pmc_xml_saved": true
+  },
+  {
+    "ref": 49,
+    "drug": "AICAR",
+    "robin_conc": "1 mM",
+    "pmid": "29247196",
+    "pmcid": "PMC5732305",
+    "title": "AICAR suppresses TNF-α-induced complement factor B in RPE cells.",
+    "abstract": "Age related macular degeneration is the leading cause of blindness in the developed world. Although its precise cause remains elusive, dysfunction of the retinal pigment epithelium (RPE) and dysregulation of complement have been implicated in its pathogenesis. The goal of this study was to evaluate the role of an AMP-dependent kinase (AMPK) activator, 5-aminoimidazole-4-carboxamide riboside (AICAR), on tumor necrosis factor alpha (TNF-α) induction of complement factor B (CFB) in RPE cells. We found that AICAR inhibited TNF-α-induced CFB expression in ARPE-19 and human primary RPE cells in a dose-dependent fashion. Treatment of cells with dipyridamole, which blocks AICAR cellular uptake abolished these effects. In contrast, the adenosine kinase inhibitor, 5-iodotubericidin, which inhibits the conversion of AICAR to the direct activator of AMPK, ZMP, did not reverse the effects on TNF-α-induced CFB expression, suggesting AMPK-independent effects. Indeed, knockout of AMPK in RPE cells using Clustered Regularly Interspaced Palindromic Repeats (CRISPR)/Cas9 did not abolish the inhibitory effects of AICAR on RPE CFB expression. Collectively, our results suggest that AICAR can suppress TNF-α-induced CFB expression in RPE cells in an AMPK-independent mechanism, and could be used as a therapeutic target in certain complement over-activation scenarios.",
+    "pmc_xml_saved": true
+  },
+  {
+    "ref": 50,
+    "drug": "TUDCA",
+    "robin_conc": "100 µM",
+    "pmid": "31254957",
+    "pmcid": "",
+    "title": "TUDCA attenuates intestinal injury and inhibits endoplasmic reticulum stress-mediated intestinal cell apoptosis in necrotizing enterocolitis.",
+    "abstract": "Neonatal necrotizing enterocolitis (NEC) is a life-threatening disease with severe inflammation and intestinal cell apoptosis. Tauroursodeoxycholic acid (TUDCA) is a recognized endoplasmic reticulum stress (ERS) inhibitor which can inhibit cell apoptosis. Recently, intestinal cell apoptosis has been demonstrated to be vital for the pathogenesis of NEC. The purpose of the present study was to investigate the potential of TUDCA in the treatment of NEC and the possible mechanisms in vivo and in vitro. Our results showed that TUDCA reduced mortality rates, prolonged survival times, significantly diminished intestinal damage, and inhibited intestinal inflammation in the mouse model of NEC. The protective effect of TUDCA on the NEC mouse model was realized through inhibiting the expression levels of ERS markers and inhibiting the apoptosis of intestinal cells. In addition, TUDCA increased the expression of phospho-Akt (p-Akt). Furthermore, we confirmed that TUDCA inhibited the apoptosis of intestinal cells by modulating the PERK-eIF2α ERS pathway and the Akt pathway in vitro studies. Besides, TUDCA effects were impaired by AKT specific inhibitor MK2206 in vitro studies. Therefore, these results indicated that TUDCA alleviated intestinal injury in a mouse model of NEC and inhibited ERS-mediated intestinal cell apoptosis by activating the Akt pathway.",
+    "pmc_xml_saved": false
+  },
+  {
+    "ref": 51,
+    "drug": "Exendin-4",
+    "robin_conc": "1 µM",
+    "pmid": "31865348",
+    "pmcid": "",
+    "title": "Exendin-4 Protects Human Retinal Pigment Epithelial Cells from H2O2-Induced Oxidative Damage via Activation of NRF2 Signaling.",
+    "abstract": "Oxidative damage plays a vital role in the pathogenesis of age-related macular degeneration (AMD). Exendin-4 (EX4), a glucagon-like peptide-1 receptor agonist, possesses several pharmacological functions, such as anti-inflammatory and antioxidative properties. However, the effects and mechanism of EX4 on oxidative stress in retinal pigment epithelial (RPE) cells induced by hydrogen peroxide (H2O2) remain unclear. The present study aimed to investigate the protective mechanism of EX4 on human RPE cells subjected to oxidative stress. Human RPE ARPE-19 cells were treated with H2O2 to induce oxidative damage. Cell viability was determined by Cell Counting Kit-8 and lactate dehydrogenase assay. Levels of intracellular reactive oxygen species (ROS), malonyldialdehyde (MDA), superoxide dismutase (SOD), and glutathione peroxidase (GSH) were measured using commercial kits. The expression of nuclear factor erythroid 2-related factor-2 (NRF2), heme oxygenase-1 (HO-1), and NAD(P)H:quinone oxidoreductase-1 (NQO-1) was measured using reverse transcription quantitative polymerase chain reaction assay and western blot, respectively. H2O2 significantly induced oxidative stress to reduce viability of RPE cells and increased intracellular ROS generation. EX4 significantly ameliorated H2O2-induced oxidative damage by reducing intracellular ROS generation, decreasing MDA concentration, and increasing antioxidant enzymes activities (SOD and GSH). In addition, EX4 markedly increased expression of NRF2, HO-1, and NQO-1 and significantly improved protein expression of NRF2 and HO-1 in H2O2-treated ARPE-19 cells, caused by increased nuclear NRF2 protein expression. NRF2 knockdown by targeted siRNA alleviated EX4-mediated HO-1 expression and significantly nullified EX4-mediated RPE cell protection against H2O2. EX4 attenuated oxidative damage induced by H2O2 in ARPE-19 cells through the activation of the NRF2 signaling pathway. The findings suggested that EX4 may be a potential therapeutic agent for the treatment of AMD.",
+    "pmc_xml_saved": false
+  },
+  {
+    "ref": 52,
+    "drug": "MLN120B",
+    "robin_conc": "20 µM",
+    "pmid": "17020997",
+    "pmcid": "",
+    "title": "MLN120B, a novel IkappaB kinase beta inhibitor, blocks multiple myeloma cell growth in vitro and in vivo.",
+    "abstract": "The purpose of this study is to delineate the biological significance of IkappaB kinase (IKK) beta inhibition in multiple myeloma cells in the context of bone marrow stromal cells (BMSC) using a novel IKKbeta inhibitor MLN120B. Growth-inhibitory effect of MLN120B in multiple myeloma cells in the presence of cytokines [interleukin-6 (IL-6) and insulin-like growth factor-I (IGF-1)], conventional agents (dexamethasone, melphalan, and doxorubicin), or BMSC was assessed in vitro. In vivo anti-multiple myeloma activity of MLN120B was evaluated in severe combined immunodeficient (SCID)-hu model. MLN120B inhibits both baseline and tumor necrosis factor-alpha-induced nuclear factor-kappaB activation, associated with down-regulation of IkappaBalpha and p65 nuclear factor-kappaB phosphorylation. MLN120B triggers 25% to 90% growth inhibition in a dose-dependent fashion in multiple myeloma cell lines and significantly augments tumor necrosis factor-alpha-induced cytotoxicity in MM.1S cells. MLN120B augments growth inhibition triggered by doxorubicin and melphalan in both RPMI 8226 and IL-6-dependent INA6 cell lines. Neither IL-6 nor IGF-1 overcomes the growth-inhibitory effect of MLN120B. MLN120B inhibits constitutive IL-6 secretion by BMSCs by 70% to 80% without affecting viability. Importantly, MLN120B almost completely blocks stimulation of MM.1S, U266, and INA6 cell growth, as well as IL-6 secretion from BMSCs, induced by multiple myeloma cell adherence to BMSCs. MLN120B overcomes the protective effect of BMSCs against conventional (dexamethasone) therapy. Our data show that the novel IKKbeta inhibitor MLN120B induces growth inhibition of multiple myeloma cells in SCID-hu mouse model. These studies provide the framework for clinical evaluation of MLN120B, alone and in combined therapies, trials of these novel agents to improve patient outcome in multiple myeloma.",
+    "pmc_xml_saved": false
+  },
+  {
+    "ref": 53,
+    "drug": "Fingolimod",
+    "robin_conc": "1 µM",
+    "pmid": "19659769",
+    "pmcid": "PMC2710591",
+    "title": "Immunomodulatory drug FTY720 induces regulatory CD4(+)CD25(+) T cells in vitro.",
+    "abstract": "As a novel immunosuppressant, FTY720 (2-amino-2-(2-[4-octylphenyl] ethyl)-1, 3-propanediol hydrochloride) has been used to prevent the allograft rejection in organ transplantation. FTY720 can prolong markedly survival of the allograft by inducing apoptosis of reactive lymphocytes and by redirecting the homing of lymphocytes. However, as the archetype of a new class of immune modulators, the potential effect of FTY720 on the immune response needs to be elucidated further. In this study, FTY720 was added into the mixed lymphocyte reaction (MLR) consisting of murine splenocytes from BALB/c and C57BL/6, to observe its direct effect on the induction of CD4(+)CD25(+) regulatory T cells. It was demonstrated that the proportion of CD4(+)CD25(+) and CD4(+)CD25(+)forkhead box P3 (FoxP3)(+) T cells in MLR were increased significantly by FTY720 treatment, and the expression of FoxP3 mRNA in lymphocytes was also enhanced markedly by the drug. A synergetic effect was observed between FTY720 and co-stimulation blockades. Moreover, analysis of the function of FTY720-treated cells manifested an increased suppressive activity in an in vitro antigen-specific proliferation assay. In conclusion, FTY720 can increase the number and enhance the functional activity of CD4(+)CD25(+) regulatory T cells in MLR, and these FTY720-treated cells possess the activity to down-regulate the alloreactivity of lymphocytes, indicating its potential use for therapeutic purposes.",
+    "pmc_xml_saved": true
+  },
+  {
+    "ref": 54,
+    "drug": "MFGE-8",
+    "robin_conc": "2.5 µg/mL",
+    "pmid": "18188173",
+    "pmcid": "",
+    "title": "Allogeneic serum eye drops for the treatment of persistent corneal epithelial defect.",
+    "abstract": "To evaluate the efficacy and safety of allogeneic serum in the treatment of persistent corneal epithelial defect (PED). Thirty-six patients with PED whose autologous serum was unavailable or unsuitable for use were included in the study. Blood was obtained from the patients' family members who were healthy and had no history of hepatitis, bacteremia, or HIV. After standard serological testing used in blood transfusion, the allogeneic serum was prepared. The patients applied the serum eyedrops once every hour while awake and discontinued non-preservative artificial tears. If the epithelial defect was healing, the allogenic serum was gradually tapered. If the epithelial defect remained nearly the same size at day 14, amniotic membrane transplantation (AMT) was performed. Among the 36 patients, the epithelial defect healed in 6 patients (16.7%) within 1 week, in an additional 9 patients (25%) in 1-2 weeks, totaling 15 patients (41.7%) within 2 weeks. Twenty-one patients (58.3%) did not completely heal at the second week. Among these 21 patients, 10 (27.8%) underwent AMT and had subsequent healing of the epithelial defect, 8 completely healed within 1 month, and the remaining 3 healed within 2 months. None of the 36 patients reported any adverse events during therapy. In patients for whom serum treatment is indicated but autologous serum is unavailable or unsuitable for use, allogeneic serum offers an alternative option for therapy.",
+    "pmc_xml_saved": false
+  },
+  {
+    "ref": 55,
+    "drug": "Ripasudil",
+    "robin_conc": "100 µM",
+    "pmid": "38542203",
+    "pmcid": "PMC10970154",
+    "title": "Ripasudil as a Potential Therapeutic Agent in Treating Secondary Glaucoma in HTLV-1-Uveitis: An In Vitro Analysis.",
+    "abstract": "Human T-cell leukemia virus type 1 (HTLV-1), a virus that affects 5-10 million people globally, causes several diseases, including adult T-cell leukemia-lymphoma and HTLV-1-associated uveitis (HU). HU is prevalent in Japan and often leads to secondary glaucoma, which is a serious complication. We investigated the efficacy of ripasudil, a Rho-associated coiled coil-forming protein kinase inhibitor, in alleviating changes in human trabecular meshwork cells (hTM cells) infected with HTLV-1. HTLV-1-infected hTM cells were modeled in vitro using MT-2 cells, followed by treatment with varying concentrations of ripasudil. We assessed changes in cell morphology, viability, and inflammatory cytokine levels, as well as NF-κB activation. The results showed that ripasudil treatment changed the cell morphology, reduced the distribution of F-actin and fibronectin, and decreased the levels of certain inflammatory cytokines, such as interleukin (IL)-6, IL-8, and IL-12. However, ripasudil did not significantly affect NF-κB activation or overall cell viability. These findings suggest that ripasudil has the potential to treat secondary glaucoma in patients with HU by modulating cytoskeletal organization and alleviating inflammation in HTLV-1-infected hTM cells. This study lays the foundation for further clinical studies exploring the effectiveness of ripasudil for the treatment of secondary glaucoma associated with HU.",
+    "pmc_xml_saved": true
+  },
+  {
+    "ref": 56,
+    "drug": "Vorinostat",
+    "robin_conc": "5 µM",
+    "pmid": "37751867",
+    "pmcid": "",
+    "title": "Histone Methyltransferases as a New Target for Epigenetic Action of Vorinostat.",
+    "abstract": "Epigenetic genome regulation during malignant cell transformation is characterized by the aberrant methylation and acetylation of histones. Vorinostat (SAHA) is an epigenetic modulator actively used in clinical oncology. The antitumor activity of vorinostat is commonly believed to be associated with the inhibition of histone deacetylases, while the impact of this drug on histone methylation has been poorly studied. Using HeLa TI cells as a test system allowing evaluation of the effect of epigenetically active compounds from the expression of the GFP reporter gene and gene knockdown by small interfering RNAs, we showed that vorinostat not only suppressed HDAC1, but also reduced the activity of EZH2, SUV39H1, SUV39H2, and SUV420H1. The ability of vorinostat to suppress expression of EZH2, SUV39H1/2, SUV420H1 was confirmed by Western blotting. Vorinostat also downregulated expression of SUV420H2 and DOT1L enzymes. The data obtained expand our understanding of the epigenetic effects of vorinostat and demonstrate the need for a large-scale analysis of its activity toward other enzymes involved in the epigenetic genome regulation. Elucidation of the mechanism underlying the epigenetic action of vorinostat will contribute to its more proper use in the treatment of tumors with an aberrant epigenetic profile.",
+    "pmc_xml_saved": false
+  },
+  {
+    "ref": 57,
+    "drug": "Resveratrol",
+    "robin_conc": "16 mM",
+    "pmid": "21199573",
+    "pmcid": "PMC3020228",
+    "title": "Ascorbic acid partly antagonizes resveratrol mediated heme oxygenase-1 but not paraoxonase-1 induction in cultured hepatocytes - role of the redox-regulated transcription factor Nrf2.",
+    "abstract": "Both resveratrol and vitamin C (ascorbic acid) are frequently used in complementary and alternative medicine. However, little is known about the underlying mechanisms for potential health benefits of resveratrol and its interactions with ascorbic acid. The antioxidant enzymes heme oxygenase-1 and paraoxonase-1 were analysed for their mRNA and protein levels in HUH7 liver cells treated with 10 and 25 μmol/l resveratrol in the absence and presence of 100 and 1000 μmol/l ascorbic acid. Additionally the transactivation of the transcription factor Nrf2 and paraoxonase-1 were determined by reporter gene assays. Here, we demonstrate that resveratrol induces the antioxidant enzymes heme oxygenase-1 and paraoxonase-1 in cultured hepatocytes. Heme oxygenase-1 induction by resveratrol was accompanied by an increase in Nrf2 transactivation. Resveratrol mediated Nrf2 transactivation as well as heme oxygenase-1 induction were partly antagonized by 1000 μmol/l ascorbic acid. Unlike heme oxygenase-1 (which is highly regulated by Nrf2) paraoxonase-1 (which exhibits fewer ARE/Nrf2 binding sites in its promoter) induction by resveratrol was not counteracted by ascorbic acid. Addition of resveratrol to the cell culture medium produced relatively low levels of hydrogen peroxide which may be a positive hormetic redox-signal for Nrf2 dependent gene expression thereby driving heme oxygenase-1 induction. However, high concentrations of ascorbic acid manifold increased hydrogen peroxide production in the cell culture medium which may be a stress signal thereby disrupting the Nrf2 signalling pathway.",
+    "pmc_xml_saved": true
+  },
+  {
+    "ref": 58,
+    "drug": "Bay K8644",
+    "robin_conc": "3 µM",
+    "pmid": "17637606",
+    "pmcid": "",
+    "title": "The role of Akt-GSK-3beta signaling and synaptic strength in phencyclidine-induced neurodegeneration.",
+    "abstract": "N-methyl-D-aspartate (NMDA) receptor antagonists such as phencyclidine (PCP) can induce positive and negative symptoms of schizophrenia in humans and related effects in rodents. PCP treatment of developing rats induces apoptotic neurodegeneration and behavioral deficits later in life that mimic some symptoms of schizophrenia. The precise mechanism of PCP-induced neural degeneration is unknown. This study used selective antagonists, siRNA, and Western analysis to investigate the role of the Akt-glycogen synthase kinase-3beta (GSK-3beta) pathway in PCP-induced neuronal apoptosis in both neuronal culture and postnatal day 7 rats. PCP administration in vivo and in vitro reduced the phosphorylation of Akt Ser427 and GSK-3beta Ser9, decreasing Akt activity and increasing GSK-3beta activity. The alteration of Akt-GSK-3beta signaling parallels the temporal profile of caspase-3 activation by PCP. Reducing GSK-3beta activity by application of selective inhibitors or depletion of GSK-3beta by siRNA attenuates caspase-3 activity and blocks PCP-induced neurotoxicity. Moreover, increasing synaptic strength by either activation of L-type calcium channels with BAY K8644 or potentiation of synaptic NMDA receptors with either a low concentration of NMDA or bicuculline plus 4-aminopyridine completely blocks PCP-induced cell death by increasing Akt phosphorylation. These neuroprotective effects are associated with activation of phosphoinositide-3-kinase-Akt signaling, and to a lesser extent, the MAPK signaling pathway. Overall, these data suggest that PCP-induced hypofunction of synaptic NMDA receptors impairs the Akt-GSK-3beta cascade, which is necessary for neuronal survival during development, and that interference with this cascade by PCP or natural factors may contribute to neural pathologies, perhaps including schizophrenia.",
+    "pmc_xml_saved": false
+  },
+  {
+    "ref": 59,
+    "drug": "KL001",
+    "robin_conc": "50 µM",
+    "pmid": "22798407",
+    "pmcid": "PMC3589997",
+    "title": "Identification of small molecule activators of cryptochrome.",
+    "abstract": "Hirota et al., Science 337, 1094-1097 (2012) [verified PMID 22798407; replaced prior query collision PMID 32502390].",
+    "pmc_xml_saved": false,
+    "correction_note": "Corrected Ref. 59 query resolution from PMID 32502390 to Hirota et al., Science 2012 (PMID 22798407)."
+  },
+  {
+    "ref": 60,
+    "drug": "Rapamycin",
+    "robin_conc": "100 nM",
+    "pmid": "36185289",
+    "pmcid": "PMC9520465",
+    "title": "Rapamycin inhibits oral cancer cell growth by promoting oxidative stress and suppressing ERK1/2, NF-κB and beta-catenin pathways.",
+    "abstract": "Treatment of oral cancer is based exclusively on surgery combined with or without chemotherapy. However, it has several side effects. Targeting a new, more effective therapy has become an urgent matter. The purpose of this study was to evaluate the anti-tumor activity of rapamycin in oral cancer and its mechanism of action. Human gingival carcinoma cells were stimulated with different concentrations of rapamycin to assess proliferation, colony formation, cell migration, as well as apoptosis, and autophagy. The expression of proteins involved in the cell cycle (cyclin D1, p15, p21, p27) and autophagy, as well as that of oncogenes and tumor suppressor genes, were determined by quantitative PCR. The signaling pathways were evaluated by Western blotting. Our results show that rapamycin has a selective effect at a low dose on cancer cell growth/survival. This was confirmed by low colony formation and the inhibition of cell migration, while increasing cell apoptosis by activating caspase-9 and -3. Rapamycin promoted cell autophagy and increased mitochondrial oxidative stress by being involved in DNA damage in the exposed cells. Finally, rapamycin exhibits potent anti-oral cancer properties through inhibition of several cancer-promoting pathways (MAPK, NF-κB, and Wnt/beta-catenin). These results indicate that rapamycin could be a potential agent for the treatment of oral cancer and for a prevention strategy.",
+    "pmc_xml_saved": true
+  },
+  {
+    "ref": 61,
+    "drug": "BMS-777607",
+    "robin_conc": "10 µM",
+    "pmid": "24862757",
+    "pmcid": "PMC4094830",
+    "title": "Activation of HER3 interferes with antitumor effects of Axl receptor tyrosine kinase inhibitors: suggestion of combination therapy.",
+    "abstract": "The Axl receptor tyrosine kinase (RTK) has been established as a strong candidate for targeted therapy of cancer. However, the benefits of targeted therapies are limited due to acquired resistance and activation of alternative RTKs. Therefore, we asked if cancer cells are able to overcome targeted Axl therapies. Here, we demonstrate that inhibition of Axl by short interfering RNA or the tyrosine kinase inhibitor (TKI) BMS777607 induces the expression of human epidermal growth factor receptor 3 (HER3) and the neuregulin 1(NRG1)-dependent phosphorylation of HER3 in MDA-MB231 and Ovcar8 cells. Moreover, analysis of 20 Axl-expressing cancer cell lines of different tissue origin indicates a low basal phosphorylation of RAC-α serine/threonine-protein kinase (AKT) as a general requirement for HER3 activation on Axl inhibition. Consequently, phosphorylation of AKT arises as an independent biomarker for Axl treatment. Additionally, we introduce phosphorylation of HER3 as an independent pharmacodynamic biomarker for monitoring of anti-Axl therapy response. Inhibition of cell viability by BMS777607 could be rescued by NRG1-dependent activation of HER3, suggesting an escape mechanism by tumor microenvironment. The Axl-TKI MPCD84111 simultaneously blocked Axl and HER2/3 signaling and thereby prohibited HER3 feedback activation. Furthermore, dual inhibition of Axl and HER2/3 using BMS777607 and lapatinib led to a significant inhibition of cell viability in Axl-expressing MDA-MB231 and Ovcar8 cells. Therefore, we conclude that, in patient cohorts with expression of Axl and low basal activity of AKT, a combined inhibition of Axl and HER2/3 kinase would be beneficial to overcome acquired resistance to Axl-targeted therapies.",
+    "pmc_xml_saved": true
+  },
+  {
+    "ref": 62,
+    "drug": "NECA",
+    "robin_conc": "10 µM",
+    "pmid": "19076726",
+    "pmcid": "PMC2697837",
+    "title": "In vitro induction of T cells that are resistant to A2 adenosine receptor-mediated immunosuppression.",
+    "abstract": "The increased levels of extracellular adenosine in inflamed tissues down-regulate activated immune cells via the A(2A) adenosine receptor. This A(2A) adenosine receptor-mediated immunosuppression is a disqualifying obstacle in cancer immunotherapy as it protects cancerous tissues from adoptively transferred anti-tumour T cells. The aim of this study was to test whether the negative selection of T cells will produce T cells that are resistant to inhibition by extracellular adenosine. Cytotoxic T lymphocytes (CTL) were developed by mixed lymphocyte culture in the presence or absence of the adenosine receptor agonist 5'-N-ethylcarboxamidoadenosine (NECA). The sensitivity of CTL to adenosine analogues was characterized by cAMP induction, interferon-gamma production and cytotoxicity. CTL that could proliferate even in the presence of NECA were less susceptible to inhibition by A(2A) adenosine receptor agonists, as shown by a much smaller accumulation of cAMP and less inhibition of interferon-gamma production compared with control CTL. The successful protocol to produce CTL that are both resistant to adenosine-mediated immunosuppression and maintain strong cytotoxicity and interferon-gamma secretion required NECA to be added only during the expansion stage after the establishment of CTL. In contrast, the priming of resting T cells in the presence of NECA resulted in T cells with impaired effector functions. Adenosine-resistant effector T cells were successfully obtained by exposure of activated T cells to NECA. These in vitro studies form the basis for future attempts to produce anti-tumour T cells that are more effective in adoptive immunotherapy.",
+    "pmc_xml_saved": true
+  },
+  {
+    "ref": 63,
+    "drug": "PF-573228",
+    "robin_conc": "5 µM",
+    "pmid": "29633338",
+    "pmcid": "",
+    "title": "Inhibiting focal adhesion kinase (FAK) blocks IL-4 induced VCAM-1 expression and eosinophil recruitment in vitro and in vivo.",
+    "abstract": "Leukocyte recruitment plays a critical role during both normal inflammation and chronic inflammatory diseases, and ongoing studies endeavor to better understand the complexities of this process. Focal adhesion kinase (FAK) is well known for its role in cancer, yet it also has been shown to regulate aspects of neutrophil and B16 melanoma cell recruitment by rapidly influencing endothelial cell focal adhesion dynamics and junctional opening. Recently, we found that FAK related non-kinase (FRNK), a protein that is often used as a FAK dominant negative, blocked eosinophil transmigration by preventing the transcription of vascular cell adhesion molecule-1 (VCAM-1) and eotaxin-3 (CCL26). Surprisingly, the blocking occurred even in the absence of endogenous FAK. To better understand the role of FAK in leukocyte recruitment, we used a FAK-specific inhibitor (PF-573228) and determined the effect on IL-4 induced eosinophil recruitment in vitro and in vivo. PF-573228 prevented the expression of VCAM-1 and CCL26 expression in IL-4-stimulated human endothelial cells in vitro. As a result, eosinophil adhesion and transmigration were blocked. PF-572338 also prevented IL-4-induced VCAM-1 expression in vivo. Using brightfield intravital microscopy, we found that PF-573228 decreased leukocyte rolling flux, adhesion, and emigration. We specifically examined eosinophil recruitment in vivo by using an eosinophil-GFP reporter mouse and found PF-573228 attenuated eosinophil emigration. This study reveals that a FAK inhibitor influences inflammation through its action on eosinophil recruitment.",
+    "pmc_xml_saved": false
+  },
+  {
+    "ref": 64,
+    "drug": "4-phenylbutyric acid",
+    "robin_conc": "10 mM",
+    "pmid": "34738036",
+    "pmcid": "PMC8546315",
+    "title": "4-Phenylbutyric acid accelerates rehabilitation of barrier function in IPEC-J2 cell monolayer model.",
+    "abstract": "As the first line of defence against pathogens and endotoxins crossing the intestine-blood barrier, the intestinal epithelial barrier plays a determinant role in pigs' health and growth. 4-Phenylbutyric acid (4-PBA), an aromatic fatty acid, was reported to benefit homeostasis of endoplasmic reticulum and protein synthesis. However, whether 4-PBA affects intestinal epithelial barrier function in pigs is unknown. This study aimed to explore the effects of 4-PBA on the intestinal barrier function, using in vitro models of well-differentiated intestinal porcine epithelial cell (IPEC-J2) monolayers in the transwell plates. Cell monolayers with or without 4-PBA (1.0 mmol/L) treatment were challenged with physical scratch, deoxynivalenol (DON, 2.0 μg/mL, 48 h), and lipopolysaccharide (LPS, 5.0 μg/mL, 48 h), respectively. Transepithelial electrical resistance (TEER) and fluorescein isothiocyanate-dextran (FD-4) permeability were measured to indicate barrier integrity and permeability. Real-time PCR and Western blot were conducted to determine relative gene and protein expressions of tight junction proteins. As expected, physical scratch, DON, and LPS challenges decreased TEER and increased FD-4 permeability. 4-PBA treatment accelerated cell mitigation and rehabilitation of the physical scratch-damaged intestinal epithelial barrier but did not alleviate DON or LPS induced barrier damage. However, once 48-h DON and LPS challenges were removed, rehabilitation of the epithelial barrier function of IPEC-J2 monolayer was accelerated by the 4-PBA treatment. Also, the relative gene and protein expressions of zonula occludens-1 (ZO-1), occludin, and claudin-1 were further upregulated by the 4-PBA treatment during the barrier rehabilitation. Taken together, 4-PBA accelerated the IPEC-J2 cell monolayer barrier recovering from physical scratch, DON-, and LPS-induced damage, via enhancing cell mitigation and expressions of tight junction proteins.",
+    "pmc_xml_saved": true
+  },
+  {
+    "ref": 65,
+    "drug": "B-Ionone",
+    "robin_conc": "200 µM",
+    "pmid": "23268108",
+    "pmcid": "",
+    "title": "β-Ionone attenuates LPS-induced pro-inflammatory mediators such as NO, PGE2 and TNF-α in BV2 microglial cells via suppression of the NF-κB and MAPK pathway.",
+    "abstract": "β-Ionone, a precursor of carotenoids, possesses a variety of biological properties such as anti-cancerous, anti-mutagenic and anti-microbial activity. Nevertheless, anti-inflammatory effects of β-ionone remain unknown. In this study, we investigated whether ION attenuates the expression of lipopolysaccharide (LPS)-induced pro-inflammatory mediators such as nitric oxide (NO), prostaglandin E2 (PGE2) and tumor necrosis factor-α (TNF-α) in BV2 microglia cells. Our data showed that β-ionone significantly inhibits secretion of NO, PGE2 and TNF-α. β-Ionone also inhibits the expression of inducible NO synthesis (iNOS), cyclooxygenase-2 (COX-2) and TNF-α protein and their mRNA in LPS-stimulated BV2 microglia cells. In addition, β-ionone significantly reduced DNA-binding activity of nuclear factor-κB (NF-κB) through suppression of nuclear translocation of p50 and p65. We showed that NF-κB inhibitor N-acetyl-L-cysteine (NAC) effectively attenuates the expression of LPS-stimulated iNOS, COX-2 and TNF-α. We also found that LPS-induced NF-κB activation is significantly regulated through inhibition of Akt phosphorylation in the presence of β-ionone. Finally, we showed that β-ionone substantially inhibits the phosphorylation of mitogen-activated protein kinases (MAPKs), including ERK1/2, p38 and JNK, which are closely related to regulation of pro-inflammatory mediator secretion. Taken together, these data imply that β-ionone regulates LPS-induced NF-κB-dependent inflammatory pathways through suppression of Akt and MAPK activation.",
+    "pmc_xml_saved": false
+  },
+  {
+    "ref": 66,
+    "drug": "Siponimod",
+    "robin_conc": "10 mM",
+    "pmid": "32534075",
+    "pmcid": "",
+    "title": "Bone regenerative potential of the selective sphingosine 1-phosphate receptor modulator siponimod: In vitro characterisation using osteoblast and endothelial cells.",
+    "abstract": "The repair of critical bone defects remains a significant therapeutic challenge. While the implantation of drug-eluting scaffolds is an option, a drug with the optimal pharmacological properties has not yet been identified. Agents acting at sphingosine 1-phosphate (S1P) receptors have been considered, but those investigated so far do not discriminate between the five known S1P receptors. This work was undertaken to investigate the potential of the specific S1P1/5 modulator siponimod as a bone regenerative agent, by testing in vitro its effect on cell types critical to the bone regeneration process. hFOB osteoblasts and HUVEC endothelial cells were treated with siponimod and other S1P receptor modulators and investigated for changes in intracellular cyclic AMP content, viability, proliferation, differentiation, attachment and cellular motility. Siponimod showed no effect on the viability and proliferation of osteoblasts and endothelial cells, but increased osteoblast differentiation (as shown by increased alkaline phosphatase activity). Furthermore, siponimod significantly increased endothelial cell motility in scratch and transwell migration assays. These effects on osteoblast differentiation and endothelial cell migration suggest that siponimod may be a potential agent for the stimulation of localised differentiation of osteoblasts in critical bone defects.",
+    "pmc_xml_saved": false
+  }
+]

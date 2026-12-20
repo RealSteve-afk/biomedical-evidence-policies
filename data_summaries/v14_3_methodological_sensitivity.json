@@ -1,0 +1,276 @@
+{
+  "cc270_and_ht": {
+    "n_dossiers": 270,
+    "statuses": {
+      "conjecture": 266,
+      "finding": 4
+    },
+    "tiers": {
+      "B": 134,
+      "C": 134,
+      "A": 2
+    },
+    "pure_prespec_ctrl_intact_by_tier": {
+      "B": 44,
+      "A": 2
+    },
+    "pure_prespec_ctrl_intact_total": 46,
+    "tierA_ids": [
+      "307",
+      "306"
+    ],
+    "tierB_pure_prespec_n": 44,
+    "tierB_other_n": 90,
+    "tierC_coreneg_n": 61,
+    "tierC_other_n": 73,
+    "order_sensitive_dossiers": [],
+    "astra_ht_fpc_uncertainty": {
+      "RCD": {
+        "n_sample": 40,
+        "N_pop": 600,
+        "ht_pct": 5.96,
+        "fpc_se_pp": 0.95,
+        "ci95_pct": [
+          4.09,
+          7.83
+        ],
+        "max_single_positive_contrib_pp": 1.04,
+        "max_single_positive_item": "None (F:++, w=6.2)",
+        "ht_pairwise_agreement_pct": {}
+      },
+      "FIVE_DOMAIN": {
+        "n_sample": 40,
+        "N_pop": 600,
+        "ht_pct": 13.58,
+        "fpc_se_pp": 9.57,
+        "ci95_pct": [
+          0.0,
+          32.34
+        ],
+        "max_single_positive_contrib_pp": 9.08,
+        "max_single_positive_item": "None (SEN:--, w=54.5)",
+        "ht_pairwise_agreement_pct": {}
+      },
+      "CC270": {
+        "n_sample": 20,
+        "N_pop": 270,
+        "ht_pct": 47.59,
+        "fpc_se_pp": 9.88,
+        "ci95_pct": [
+          28.23,
+          66.96
+        ],
+        "max_single_positive_contrib_pp": 8.89,
+        "max_single_positive_item": "None (CC270:++, w=24.0)",
+        "ht_pairwise_agreement_pct": {}
+      }
+    }
+  },
+  "signed_tension_native_lean": {
+    "native_lean_hop2_n": 148,
+    "native_lean_hop2_paradox": 12,
+    "native_lean_hop2_pct": 8.11,
+    "native_lean_hop2_non_cq": 4,
+    "native_lean_hop3_n": 112,
+    "native_lean_hop3_paradox": 25,
+    "native_lean_hop3_pct": 22.32,
+    "native_lean_total_chains": 260,
+    "diff_pp": 14.21,
+    "naive_fisher_p": 0.002,
+    "node_subgraph_bootstrap_p": 0.2786,
+    "edge_discordance_perm_mean": 16.88,
+    "edge_discordance_perm_p": 0.186,
+    "leave_HMOX1_out": {
+      "hop2": "8/141 (5.7%)",
+      "hop3": "11/95 (11.6%)",
+      "diff_pp": 5.91,
+      "fisher_p": 0.1421
+    },
+    "leave_NFE2L2_out": {
+      "hop2": "10/131 (7.6%)",
+      "hop3": "9/44 (20.5%)",
+      "diff_pp": 12.82,
+      "fisher_p": 0.0254
+    },
+    "middle_node_table": [
+      {
+        "node": "NFE2L2",
+        "tension": 15,
+        "total": 66,
+        "rate_pct": 22.7
+      },
+      {
+        "node": "HMOX1",
+        "tension": 4,
+        "total": 6,
+        "rate_pct": 66.7
+      },
+      {
+        "node": "LCN2",
+        "tension": 3,
+        "total": 3,
+        "rate_pct": 100.0
+      },
+      {
+        "node": "SLC7A11",
+        "tension": 2,
+        "total": 26,
+        "rate_pct": 7.7
+      },
+      {
+        "node": "CHAC1",
+        "tension": 1,
+        "total": 1,
+        "rate_pct": 100.0
+      }
+    ],
+    "double_cancellation_paths": [
+      "SQSTM1 -> NFE2L2 -> HMOX1"
+    ],
+    "xor_counts": {
+      "(False, False, False)": 86,
+      "(True, False, True)": 15,
+      "(False, True, True)": 10,
+      "(True, True, False)": 1
+    }
+  },
+  "exp4_clean_sensitivity": {
+    "n_contradictory_cards": 14,
+    "n_clean_cards": 86,
+    "n_clean_flip_pairs": 32,
+    "per_model": {
+      "deepseek-chat": {
+        "clean_card_acc_pct": {
+          "U": 74.4,
+          "P": 89.5,
+          "G": 97.7,
+          "S": 94.2,
+          "W": 96.5
+        },
+        "primary_W_minus_S_flip_pp": 2.5,
+        "W_only_flip": 2,
+        "S_only_flip": 1
+      },
+      "deepseek-reasoner": {
+        "clean_card_acc_pct": {
+          "U": 62.8,
+          "P": 96.5,
+          "G": 97.7,
+          "S": 97.7,
+          "W": 96.5
+        },
+        "primary_W_minus_S_flip_pp": -2.5,
+        "W_only_flip": 0,
+        "S_only_flip": 1
+      },
+      "swe-2-1-high": {
+        "clean_card_acc_pct": {
+          "U": 67.4,
+          "P": 100.0,
+          "G": 100.0,
+          "S": 100.0,
+          "W": 100.0
+        },
+        "primary_W_minus_S_flip_pp": 0.0,
+        "W_only_flip": 0,
+        "S_only_flip": 0
+      },
+      "gemini-4-neon-medium": {
+        "clean_card_acc_pct": {
+          "U": 79.1,
+          "P": 100.0,
+          "G": 100.0,
+          "S": 100.0,
+          "W": 100.0
+        },
+        "primary_W_minus_S_flip_pp": 0.0,
+        "W_only_flip": 0,
+        "S_only_flip": 0
+      },
+      "claude-opus-5-5-medium": {
+        "clean_card_acc_pct": {
+          "U": 81.4,
+          "P": 98.8,
+          "G": 100.0,
+          "S": 100.0,
+          "W": 100.0
+        },
+        "primary_W_minus_S_flip_pp": 0.0,
+        "W_only_flip": 0,
+        "S_only_flip": 0
+      },
+      "gpt-6.3-astra": {
+        "clean_card_acc_pct": {
+          "U": 79.1,
+          "P": 100.0,
+          "G": 100.0,
+          "S": 100.0,
+          "W": 100.0
+        },
+        "primary_W_minus_S_flip_pp": 0.0,
+        "W_only_flip": 0,
+        "S_only_flip": 0
+      }
+    }
+  },
+  "dose_hygiene_sensitivity": {
+    "raw_total": 2034,
+    "raw_flagged": 112,
+    "raw_flagged_pct": 5.51,
+    "excluded_lt_0_5nM_n": 4,
+    "excluded_ge_1000uM_n": 15,
+    "clean_total": 2015,
+    "clean_flagged": 97,
+    "clean_flagged_pct": 4.81,
+    "by_compound": {
+      "Brequinar": {
+        "raw_n": 8,
+        "raw_flagged": 4,
+        "raw_pct": 50.0,
+        "clean_n": 8,
+        "clean_flagged": 4,
+        "clean_pct": 50.0
+      },
+      "FIN56": {
+        "raw_n": 33,
+        "raw_flagged": 5,
+        "raw_pct": 15.15,
+        "clean_n": 33,
+        "clean_flagged": 5,
+        "clean_pct": 15.15
+      },
+      "IKE": {
+        "raw_n": 74,
+        "raw_flagged": 10,
+        "raw_pct": 13.51,
+        "clean_n": 73,
+        "clean_flagged": 9,
+        "clean_pct": 12.33
+      },
+      "RSL3": {
+        "raw_n": 808,
+        "raw_flagged": 45,
+        "raw_pct": 5.57,
+        "clean_n": 798,
+        "clean_flagged": 39,
+        "clean_pct": 4.89
+      },
+      "ML210": {
+        "raw_n": 21,
+        "raw_flagged": 1,
+        "raw_pct": 4.76,
+        "clean_n": 21,
+        "clean_flagged": 1,
+        "clean_pct": 4.76
+      },
+      "Erastin": {
+        "raw_n": 1090,
+        "raw_flagged": 47,
+        "raw_pct": 4.31,
+        "clean_n": 1082,
+        "clean_flagged": 39,
+        "clean_pct": 3.6
+      }
+    }
+  }
+}

@@ -1,0 +1,815 @@
+{
+  "gate1_status": "PASS (strict pre-cutoff anchors, Recon3D>=2018, first-year edges)",
+  "cutoffs": {
+    "2018": {
+      "cutoff": 2018,
+      "pool": 19062,
+      "allowed_anchors": [
+        "iron",
+        "phospholipid",
+        "pufa",
+        "thiol"
+      ],
+      "forbidden_anchors": [
+        "bh4",
+        "coq",
+        "vite_sterol"
+      ],
+      "recon_asset": "Recon3D (Feb 2018)",
+      "tie_invariance_verified": true,
+      "endpoints": {
+        "ge5": {
+          "n_pos": 200,
+          "chem_enrichment": {
+            "in_chem_pos": 41,
+            "n_pos": 200,
+            "in_chem_all": 1542,
+            "n_all": 19062,
+            "pos_pct": 20.5,
+            "base_pct": 8.1,
+            "fold_enrichment": 2.53,
+            "fisher_p": 2.4084975682087355e-08
+          },
+          "methods": {
+            "popularity": {
+              "auc": 0.8574,
+              "auc_ci": [
+                0.8332,
+                0.8803
+              ],
+              "wpop_auc": 0.5821,
+              "wpop_ci": [
+                0.543,
+                0.6252
+              ],
+              "hits_200": 25,
+              "hits_1000": 77
+            },
+            "ppi_walk": {
+              "auc": 0.7473,
+              "auc_ci": [
+                0.7157,
+                0.7853
+              ],
+              "wpop_auc": 0.5874,
+              "wpop_ci": [
+                0.5508,
+                0.629
+              ],
+              "hits_200": 7,
+              "hits_1000": 48
+            },
+            "lit_net_fixed": {
+              "auc": 0.5,
+              "auc_ci": [
+                0.5,
+                0.5
+              ],
+              "wpop_auc": 0.5,
+              "wpop_ci": [
+                0.5,
+                0.5
+              ],
+              "hits_200": 4,
+              "hits_1000": 15
+            },
+            "metabolic_walk": {
+              "auc": 0.5732,
+              "auc_ci": [
+                0.5469,
+                0.6028
+              ],
+              "wpop_auc": 0.5648,
+              "wpop_ci": [
+                0.5365,
+                0.595
+              ],
+              "hits_200": 14,
+              "hits_1000": 36
+            },
+            "chemistry_strict": {
+              "auc": 0.5654,
+              "auc_ci": [
+                0.5386,
+                0.5937
+              ],
+              "wpop_auc": 0.5566,
+              "wpop_ci": [
+                0.5305,
+                0.5849
+              ],
+              "hits_200": 8,
+              "hits_1000": 34
+            },
+            "chem_plus_ppi": {
+              "auc": 0.752,
+              "auc_ci": [
+                0.7231,
+                0.7868
+              ],
+              "wpop_auc": 0.6172,
+              "wpop_ci": [
+                0.5787,
+                0.6585
+              ],
+              "hits_200": 15,
+              "hits_1000": 40
+            },
+            "all_plus_pop": {
+              "auc": 0.8144,
+              "auc_ci": [
+                0.787,
+                0.8432
+              ],
+              "wpop_auc": 0.6111,
+              "wpop_ci": [
+                0.576,
+                0.6517
+              ],
+              "hits_200": 24,
+              "hits_1000": 70
+            }
+          }
+        },
+        "ge20": {
+          "n_pos": 20,
+          "chem_enrichment": {
+            "in_chem_pos": 6,
+            "n_pos": 20,
+            "in_chem_all": 1542,
+            "n_all": 19062,
+            "pos_pct": 30.0,
+            "base_pct": 8.1,
+            "fold_enrichment": 3.71,
+            "fisher_p": 0.00399355719913107
+          },
+          "methods": {
+            "popularity": {
+              "auc": 0.8625,
+              "auc_ci": [
+                0.7997,
+                0.9258
+              ],
+              "wpop_auc": 0.5237,
+              "wpop_ci": [
+                0.4015,
+                0.6493
+              ],
+              "hits_200": 3,
+              "hits_1000": 9
+            },
+            "ppi_walk": {
+              "auc": 0.7012,
+              "auc_ci": [
+                0.575,
+                0.8237
+              ],
+              "wpop_auc": 0.5512,
+              "wpop_ci": [
+                0.4027,
+                0.719
+              ],
+              "hits_200": 2,
+              "hits_1000": 6
+            },
+            "lit_net_fixed": {
+              "auc": 0.5,
+              "auc_ci": [
+                0.5,
+                0.5
+              ],
+              "wpop_auc": 0.5,
+              "wpop_ci": [
+                0.5,
+                0.5
+              ],
+              "hits_200": 0,
+              "hits_1000": 3
+            },
+            "metabolic_walk": {
+              "auc": 0.6135,
+              "auc_ci": [
+                0.504,
+                0.7238
+              ],
+              "wpop_auc": 0.6037,
+              "wpop_ci": [
+                0.495,
+                0.713
+              ],
+              "hits_200": 2,
+              "hits_1000": 5
+            },
+            "chemistry_strict": {
+              "auc": 0.6161,
+              "auc_ci": [
+                0.5045,
+                0.7306
+              ],
+              "wpop_auc": 0.6063,
+              "wpop_ci": [
+                0.4954,
+                0.719
+              ],
+              "hits_200": 1,
+              "hits_1000": 6
+            },
+            "chem_plus_ppi": {
+              "auc": 0.742,
+              "auc_ci": [
+                0.6164,
+                0.8637
+              ],
+              "wpop_auc": 0.6443,
+              "wpop_ci": [
+                0.4902,
+                0.8034
+              ],
+              "hits_200": 2,
+              "hits_1000": 6
+            },
+            "all_plus_pop": {
+              "auc": 0.7889,
+              "auc_ci": [
+                0.7017,
+                0.874
+              ],
+              "wpop_auc": 0.584,
+              "wpop_ci": [
+                0.4378,
+                0.7329
+              ],
+              "hits_200": 3,
+              "hits_1000": 7
+            }
+          }
+        },
+        "grade_I": {
+          "n_pos": 89,
+          "chem_enrichment": {
+            "in_chem_pos": 25,
+            "n_pos": 89,
+            "in_chem_all": 1542,
+            "n_all": 19062,
+            "pos_pct": 28.1,
+            "base_pct": 8.1,
+            "fold_enrichment": 3.47,
+            "fisher_p": 2.1588636828839012e-08
+          },
+          "methods": {
+            "popularity": {
+              "auc": 0.8718,
+              "auc_ci": [
+                0.8379,
+                0.9012
+              ],
+              "wpop_auc": 0.5246,
+              "wpop_ci": [
+                0.4614,
+                0.5918
+              ],
+              "hits_200": 9,
+              "hits_1000": 34
+            },
+            "ppi_walk": {
+              "auc": 0.7508,
+              "auc_ci": [
+                0.7046,
+                0.7979
+              ],
+              "wpop_auc": 0.5728,
+              "wpop_ci": [
+                0.5184,
+                0.6343
+              ],
+              "hits_200": 3,
+              "hits_1000": 22
+            },
+            "lit_net_fixed": {
+              "auc": 0.5,
+              "auc_ci": [
+                0.5,
+                0.5
+              ],
+              "wpop_auc": 0.5,
+              "wpop_ci": [
+                0.5,
+                0.5
+              ],
+              "hits_200": 1,
+              "hits_1000": 9
+            },
+            "metabolic_walk": {
+              "auc": 0.611,
+              "auc_ci": [
+                0.5624,
+                0.6597
+              ],
+              "wpop_auc": 0.6029,
+              "wpop_ci": [
+                0.5551,
+                0.6495
+              ],
+              "hits_200": 9,
+              "hits_1000": 23
+            },
+            "chemistry_strict": {
+              "auc": 0.6033,
+              "auc_ci": [
+                0.5556,
+                0.6486
+              ],
+              "wpop_auc": 0.5944,
+              "wpop_ci": [
+                0.5454,
+                0.6384
+              ],
+              "hits_200": 4,
+              "hits_1000": 18
+            },
+            "chem_plus_ppi": {
+              "auc": 0.7623,
+              "auc_ci": [
+                0.7104,
+                0.8116
+              ],
+              "wpop_auc": 0.6269,
+              "wpop_ci": [
+                0.5619,
+                0.6901
+              ],
+              "hits_200": 11,
+              "hits_1000": 25
+            },
+            "all_plus_pop": {
+              "auc": 0.8208,
+              "auc_ci": [
+                0.7825,
+                0.8581
+              ],
+              "wpop_auc": 0.5987,
+              "wpop_ci": [
+                0.5464,
+                0.6573
+              ],
+              "hits_200": 12,
+              "hits_1000": 32
+            }
+          }
+        }
+      },
+      "named_ranks": {
+        "AIFM2": {
+          "discovery_year": 2019,
+          "chemistry_strict": 1543,
+          "chemistry_pct": 8.09,
+          "metabolic_walk": 1572,
+          "ppi_walk": 5384,
+          "popularity": 8367,
+          "in_recon3d": false
+        },
+        "GCH1": {
+          "discovery_year": 2020,
+          "chemistry_strict": 337,
+          "chemistry_pct": 1.77,
+          "metabolic_walk": 911,
+          "ppi_walk": 5999,
+          "popularity": 1804,
+          "in_recon3d": true
+        },
+        "DHODH": {
+          "discovery_year": 2021,
+          "chemistry_strict": 337,
+          "chemistry_pct": 1.77,
+          "metabolic_walk": 1385,
+          "ppi_walk": 10235,
+          "popularity": 8690,
+          "in_recon3d": true
+        },
+        "PDSS2": {
+          "discovery_year": 2022,
+          "chemistry_strict": 1543,
+          "chemistry_pct": 8.09,
+          "metabolic_walk": 1572,
+          "ppi_walk": 9063,
+          "popularity": 9338,
+          "in_recon3d": false
+        },
+        "MSMO1": {
+          "discovery_year": 2024,
+          "chemistry_strict": 607,
+          "chemistry_pct": 3.18,
+          "metabolic_walk": 1435,
+          "ppi_walk": 6721,
+          "popularity": 12533,
+          "in_recon3d": true
+        },
+        "EBP": {
+          "discovery_year": 2024,
+          "chemistry_strict": 607,
+          "chemistry_pct": 3.18,
+          "metabolic_walk": 1425,
+          "ppi_walk": 4342,
+          "popularity": 3788,
+          "in_recon3d": true
+        }
+      }
+    },
+    "2020": {
+      "cutoff": 2020,
+      "pool": 18614,
+      "allowed_anchors": [
+        "coq",
+        "iron",
+        "phospholipid",
+        "pufa",
+        "thiol"
+      ],
+      "forbidden_anchors": [
+        "bh4",
+        "vite_sterol"
+      ],
+      "recon_asset": "Recon3D (Feb 2018)",
+      "tie_invariance_verified": true,
+      "endpoints": {
+        "ge5": {
+          "n_pos": 119,
+          "chem_enrichment": {
+            "in_chem_pos": 20,
+            "n_pos": 119,
+            "in_chem_all": 1459,
+            "n_all": 18614,
+            "pos_pct": 16.8,
+            "base_pct": 7.8,
+            "fold_enrichment": 2.14,
+            "fisher_p": 0.0009128650029957229
+          },
+          "methods": {
+            "popularity": {
+              "auc": 0.8534,
+              "auc_ci": [
+                0.8268,
+                0.8825
+              ],
+              "wpop_auc": 0.6438,
+              "wpop_ci": [
+                0.5977,
+                0.6864
+              ],
+              "hits_200": 17,
+              "hits_1000": 46
+            },
+            "ppi_walk": {
+              "auc": 0.764,
+              "auc_ci": [
+                0.7191,
+                0.8057
+              ],
+              "wpop_auc": 0.6168,
+              "wpop_ci": [
+                0.5609,
+                0.6632
+              ],
+              "hits_200": 9,
+              "hits_1000": 24
+            },
+            "lit_net_fixed": {
+              "auc": 0.5,
+              "auc_ci": [
+                0.5,
+                0.5
+              ],
+              "wpop_auc": 0.5,
+              "wpop_ci": [
+                0.5,
+                0.5
+              ],
+              "hits_200": 1,
+              "hits_1000": 7
+            },
+            "metabolic_walk": {
+              "auc": 0.556,
+              "auc_ci": [
+                0.5229,
+                0.5931
+              ],
+              "wpop_auc": 0.547,
+              "wpop_ci": [
+                0.5131,
+                0.5835
+              ],
+              "hits_200": 7,
+              "hits_1000": 19
+            },
+            "chemistry_strict": {
+              "auc": 0.5473,
+              "auc_ci": [
+                0.5151,
+                0.5846
+              ],
+              "wpop_auc": 0.5385,
+              "wpop_ci": [
+                0.5065,
+                0.575
+              ],
+              "hits_200": 6,
+              "hits_1000": 17
+            },
+            "chem_plus_ppi": {
+              "auc": 0.7577,
+              "auc_ci": [
+                0.7113,
+                0.7971
+              ],
+              "wpop_auc": 0.6237,
+              "wpop_ci": [
+                0.5667,
+                0.6725
+              ],
+              "hits_200": 7,
+              "hits_1000": 20
+            },
+            "all_plus_pop": {
+              "auc": 0.8241,
+              "auc_ci": [
+                0.7905,
+                0.8544
+              ],
+              "wpop_auc": 0.6418,
+              "wpop_ci": [
+                0.5844,
+                0.6888
+              ],
+              "hits_200": 14,
+              "hits_1000": 37
+            }
+          }
+        },
+        "ge20": {
+          "n_pos": 7,
+          "chem_enrichment": {
+            "in_chem_pos": 2,
+            "n_pos": 7,
+            "in_chem_all": 1459,
+            "n_all": 18614,
+            "pos_pct": 28.6,
+            "base_pct": 7.8,
+            "fold_enrichment": 3.65,
+            "fisher_p": 0.09900071294765167
+          },
+          "methods": {
+            "popularity": {
+              "auc": 0.8616,
+              "auc_ci": [
+                0.7242,
+                0.9692
+              ],
+              "wpop_auc": 0.6177,
+              "wpop_ci": [
+                0.3839,
+                0.823
+              ],
+              "hits_200": 2,
+              "hits_1000": 3
+            },
+            "ppi_walk": {
+              "auc": 0.8483,
+              "auc_ci": [
+                0.7195,
+                0.9581
+              ],
+              "wpop_auc": 0.705,
+              "wpop_ci": [
+                0.4398,
+                0.9399
+              ],
+              "hits_200": 1,
+              "hits_1000": 2
+            },
+            "lit_net_fixed": {
+              "auc": 0.5,
+              "auc_ci": [
+                0.5,
+                0.5
+              ],
+              "wpop_auc": 0.5,
+              "wpop_ci": [
+                0.5,
+                0.5
+              ],
+              "hits_200": 0,
+              "hits_1000": 1
+            },
+            "metabolic_walk": {
+              "auc": 0.6025,
+              "auc_ci": [
+                0.4594,
+                0.8135
+              ],
+              "wpop_auc": 0.5926,
+              "wpop_ci": [
+                0.447,
+                0.8095
+              ],
+              "hits_200": 1,
+              "hits_1000": 1
+            },
+            "chemistry_strict": {
+              "auc": 0.6105,
+              "auc_ci": [
+                0.4597,
+                0.8179
+              ],
+              "wpop_auc": 0.602,
+              "wpop_ci": [
+                0.4479,
+                0.8147
+              ],
+              "hits_200": 1,
+              "hits_1000": 2
+            },
+            "chem_plus_ppi": {
+              "auc": 0.8706,
+              "auc_ci": [
+                0.7448,
+                0.9502
+              ],
+              "wpop_auc": 0.7613,
+              "wpop_ci": [
+                0.5394,
+                0.9236
+              ],
+              "hits_200": 0,
+              "hits_1000": 2
+            },
+            "all_plus_pop": {
+              "auc": 0.898,
+              "auc_ci": [
+                0.811,
+                0.9671
+              ],
+              "wpop_auc": 0.7329,
+              "wpop_ci": [
+                0.4971,
+                0.9486
+              ],
+              "hits_200": 1,
+              "hits_1000": 2
+            }
+          }
+        },
+        "grade_I": {
+          "n_pos": 44,
+          "chem_enrichment": {
+            "in_chem_pos": 10,
+            "n_pos": 44,
+            "in_chem_all": 1459,
+            "n_all": 18614,
+            "pos_pct": 22.7,
+            "base_pct": 7.8,
+            "fold_enrichment": 2.9,
+            "fisher_p": 0.001788289214530758
+          },
+          "methods": {
+            "popularity": {
+              "auc": 0.8797,
+              "auc_ci": [
+                0.8421,
+                0.911
+              ],
+              "wpop_auc": 0.5854,
+              "wpop_ci": [
+                0.5012,
+                0.6623
+              ],
+              "hits_200": 6,
+              "hits_1000": 17
+            },
+            "ppi_walk": {
+              "auc": 0.765,
+              "auc_ci": [
+                0.6829,
+                0.8258
+              ],
+              "wpop_auc": 0.5799,
+              "wpop_ci": [
+                0.4817,
+                0.657
+              ],
+              "hits_200": 2,
+              "hits_1000": 8
+            },
+            "lit_net_fixed": {
+              "auc": 0.5,
+              "auc_ci": [
+                0.5,
+                0.5
+              ],
+              "wpop_auc": 0.5,
+              "wpop_ci": [
+                0.5,
+                0.5
+              ],
+              "hits_200": 1,
+              "hits_1000": 3
+            },
+            "metabolic_walk": {
+              "auc": 0.5793,
+              "auc_ci": [
+                0.5188,
+                0.648
+              ],
+              "wpop_auc": 0.571,
+              "wpop_ci": [
+                0.5095,
+                0.6407
+              ],
+              "hits_200": 6,
+              "hits_1000": 9
+            },
+            "chemistry_strict": {
+              "auc": 0.5766,
+              "auc_ci": [
+                0.5178,
+                0.644
+              ],
+              "wpop_auc": 0.568,
+              "wpop_ci": [
+                0.5074,
+                0.6355
+              ],
+              "hits_200": 2,
+              "hits_1000": 7
+            },
+            "chem_plus_ppi": {
+              "auc": 0.7547,
+              "auc_ci": [
+                0.6709,
+                0.8228
+              ],
+              "wpop_auc": 0.598,
+              "wpop_ci": [
+                0.491,
+                0.6901
+              ],
+              "hits_200": 5,
+              "hits_1000": 10
+            },
+            "all_plus_pop": {
+              "auc": 0.827,
+              "auc_ci": [
+                0.7644,
+                0.8766
+              ],
+              "wpop_auc": 0.6012,
+              "wpop_ci": [
+                0.4993,
+                0.6832
+              ],
+              "hits_200": 5,
+              "hits_1000": 13
+            }
+          }
+        }
+      },
+      "named_ranks": {
+        "DHODH": {
+          "discovery_year": 2021,
+          "chemistry_strict": 25,
+          "chemistry_pct": 0.13,
+          "metabolic_walk": 1378,
+          "ppi_walk": 3658,
+          "popularity": 8173,
+          "in_recon3d": true
+        },
+        "PDSS2": {
+          "discovery_year": 2022,
+          "chemistry_strict": 1460,
+          "chemistry_pct": 7.84,
+          "metabolic_walk": 1482,
+          "ppi_walk": 11122,
+          "popularity": 9141,
+          "in_recon3d": false
+        },
+        "MSMO1": {
+          "discovery_year": 2024,
+          "chemistry_strict": 619,
+          "chemistry_pct": 3.33,
+          "metabolic_walk": 1355,
+          "ppi_walk": 1595,
+          "popularity": 11472,
+          "in_recon3d": true
+        },
+        "EBP": {
+          "discovery_year": 2024,
+          "chemistry_strict": 619,
+          "chemistry_pct": 3.33,
+          "metabolic_walk": 1346,
+          "ppi_walk": 1923,
+          "popularity": 3621,
+          "in_recon3d": true
+        }
+      }
+    }
+  }
+}

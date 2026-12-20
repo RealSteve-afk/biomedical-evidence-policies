@@ -1,0 +1,96 @@
+{
+  "audit_id": "ferroatlas_abstract_human_audit_370",
+  "scope": "Title+Abstract dual-annotator validation of the 38,753-paper ferroptosis evidence ledger (FerroAtlas base); does not inspect full-text Supplementary Materials and does not substitute for the multi-discipline full-text Pass A protocol.",
+  "design": {
+    "total_items": 370,
+    "packages": {
+      "pkg06_branch": {
+        "n": 120,
+        "annotators": "2 independent blinded annotators (anonymized)",
+        "adjudication": "consensus subset evaluation"
+      },
+      "pkg07_direction": {
+        "n": 150,
+        "annotators": "2 independent blinded annotators (anonymized) + third-reviewer adjudication on disagreements",
+        "adjudication": "all disagreements adjudicated by 3rd reviewer"
+      },
+      "pkg08_evidence": {
+        "n": 100,
+        "annotators": "2 independent blinded annotator sets (anonymized); third-reviewer adjudication on direction (Q2)",
+        "adjudication": "Q2 direction adjudicated by 3rd reviewer; Q1/Q3/Q4/Q5 scored on dual-annotator-agreed consensus subsets"
+      }
+    }
+  },
+  "metrics": {
+    "pkg06": {
+      "organ_11class": {
+        "n": 120,
+        "dual_agreed": 98,
+        "dual_agreement": 0.8167,
+        "cohens_kappa": 0.777,
+        "pipeline_on_agreed": [89, 98, 0.9082]
+      },
+      "mech_15class": {
+        "n": 120,
+        "dual_agreed": 70,
+        "dual_agreement": 0.5833,
+        "cohens_kappa": 0.535,
+        "pipeline_on_agreed": [56, 70, 0.8000]
+      }
+    },
+    "pkg07": {
+      "gene_direction_3class": {
+        "n": 150,
+        "dual_agreed": 135,
+        "dual_agreement": 0.9000,
+        "cohens_kappa": 0.844,
+        "agreed_decisive": 72,
+        "pipeline_on_agreed_decisive": [71, 72, 0.9861],
+        "adjudicated_decisive": 79,
+        "pipeline_on_adjudicated_decisive": [78, 79, 0.9873]
+      }
+    },
+    "pkg08": {
+      "this_study_Q1": {
+        "n": 100,
+        "dual_agreed": 97,
+        "dual_agreement": 0.9700,
+        "cohens_kappa": 0.0,
+        "kappa_note": "prevalence-ceiling artifact (97% positive)",
+        "pipeline_on_agreed": [97, 97, 1.0000]
+      },
+      "direction_Q2": {
+        "n": 100,
+        "dual_agreed": 83,
+        "dual_agreement": 0.8300,
+        "cohens_kappa": 0.672,
+        "b51_100_kappa": 0.924,
+        "agreed_scorable": 82,
+        "pipeline_on_agreed": [77, 82, 0.9390],
+        "adjudicated_valid": 97,
+        "pipeline_on_adjudicated": [92, 97, 0.9485]
+      },
+      "genetic_Q3": {
+        "n": 100,
+        "dual_agreed": 83,
+        "dual_agreement": 0.8300,
+        "cohens_kappa": 0.717,
+        "pipeline_on_agreed": [81, 83, 0.9759]
+      },
+      "in_vivo_Q4": {
+        "n": 100,
+        "dual_agreed": 77,
+        "dual_agreement": 0.7700,
+        "cohens_kappa": 0.545,
+        "pipeline_on_agreed": [62, 77, 0.8052]
+      },
+      "single_rescue_Q5": {
+        "n": 100,
+        "dual_agreed": 88,
+        "dual_agreement": 0.8800,
+        "cohens_kappa": 0.409,
+        "pipeline_on_agreed": [79, 88, 0.8977]
+      }
+    }
+  }
+}

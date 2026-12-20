@@ -1,0 +1,393 @@
+{
+  "domain": "disulfidptosis",
+  "census_date": "2026-12-11",
+  "elapsed_sec": 55.7,
+  "query_pmc_oa": "disulfidptosis[Title/Abstract] AND \"open access\"[filter] AND 2023:2026[dp]",
+  "pubmed_yearly_counts": {
+    "2023": 103,
+    "2024": 256,
+    "2025": 255,
+    "2026": 260
+  },
+  "pubmed_total": 874,
+  "pmc_oa_total_reported": 572,
+  "pmc_oa_ids_enumerated": 572,
+  "n_xml_parsed": 572,
+  "n_failed_ids": 0,
+  "xml_capture_rate_pct": 100.0,
+  "n_orig_research": 477,
+  "n_mechanistic_non_bioinfo": 338,
+  "n_bioinfo_only": 139,
+  "n_strict_bioinfo_only": 115,
+  "bioinfo_only_share_pct": 29.14,
+  "bioinfo_only_share_ci95": [
+    25.24,
+    33.37
+  ],
+  "strict_bioinfo_only_share_pct": 24.11,
+  "orig_counts": {
+    "any_orth_ctrl": 43,
+    "assay_disulfide_actin": 364,
+    "bioinfo_only": 407,
+    "ctrl_fer1": 33,
+    "ctrl_nec1": 25,
+    "ctrl_zvad": 32,
+    "exp_genetic": 228,
+    "exp_invivo": 121,
+    "ind_glucose_starv": 317,
+    "meth_density": 135,
+    "meth_domain_state": 28,
+    "meth_media": 227,
+    "meth_oxygen": 10,
+    "meth_stiffness": 26,
+    "res_reducing": 78,
+    "rescue_plus_orth": 37,
+    "var_density": 137,
+    "var_media": 229,
+    "var_oxygen": 97,
+    "var_stiffness": 29,
+    "var_trace_metal_or_medium_state": 32
+  },
+  "orig_pct": {
+    "any_orth_ctrl": 9.01,
+    "assay_disulfide_actin": 76.31,
+    "bioinfo_only": 85.32,
+    "ctrl_fer1": 6.92,
+    "ctrl_nec1": 5.24,
+    "ctrl_zvad": 6.71,
+    "exp_genetic": 47.8,
+    "exp_invivo": 25.37,
+    "ind_glucose_starv": 66.46,
+    "meth_density": 28.3,
+    "meth_domain_state": 5.87,
+    "meth_media": 47.59,
+    "meth_oxygen": 2.1,
+    "meth_stiffness": 5.45,
+    "res_reducing": 16.35,
+    "rescue_plus_orth": 7.76,
+    "var_density": 28.72,
+    "var_media": 48.01,
+    "var_oxygen": 20.34,
+    "var_stiffness": 6.08,
+    "var_trace_metal_or_medium_state": 6.71
+  },
+  "orig_ci95": {
+    "any_orth_ctrl": [
+      6.76,
+      11.92
+    ],
+    "assay_disulfide_actin": [
+      72.29,
+      79.91
+    ],
+    "bioinfo_only": [
+      81.87,
+      88.22
+    ],
+    "ctrl_fer1": [
+      4.97,
+      9.56
+    ],
+    "ctrl_nec1": [
+      3.57,
+      7.62
+    ],
+    "ctrl_zvad": [
+      4.79,
+      9.32
+    ],
+    "exp_genetic": [
+      43.35,
+      52.28
+    ],
+    "exp_invivo": [
+      21.67,
+      29.46
+    ],
+    "ind_glucose_starv": [
+      62.1,
+      70.55
+    ],
+    "meth_density": [
+      24.45,
+      32.51
+    ],
+    "meth_domain_state": [
+      4.09,
+      8.35
+    ],
+    "meth_media": [
+      43.14,
+      52.07
+    ],
+    "meth_oxygen": [
+      1.14,
+      3.82
+    ],
+    "meth_stiffness": [
+      3.75,
+      7.87
+    ],
+    "res_reducing": [
+      13.3,
+      19.94
+    ],
+    "rescue_plus_orth": [
+      5.68,
+      10.51
+    ],
+    "var_density": [
+      24.84,
+      32.94
+    ],
+    "var_media": [
+      43.56,
+      52.49
+    ],
+    "var_oxygen": [
+      16.97,
+      24.18
+    ],
+    "var_stiffness": [
+      4.27,
+      8.6
+    ],
+    "var_trace_metal_or_medium_state": [
+      4.79,
+      9.32
+    ]
+  },
+  "mechanistic_counts": {
+    "any_orth_ctrl": 42,
+    "assay_disulfide_actin": 271,
+    "bioinfo_only": 268,
+    "ctrl_fer1": 33,
+    "ctrl_nec1": 24,
+    "ctrl_zvad": 32,
+    "exp_genetic": 174,
+    "exp_invivo": 97,
+    "ind_glucose_starv": 317,
+    "meth_density": 106,
+    "meth_domain_state": 28,
+    "meth_media": 175,
+    "meth_oxygen": 8,
+    "meth_stiffness": 23,
+    "res_reducing": 78,
+    "rescue_plus_orth": 37,
+    "var_density": 108,
+    "var_media": 177,
+    "var_oxygen": 74,
+    "var_stiffness": 25,
+    "var_trace_metal_or_medium_state": 32
+  },
+  "mechanistic_pct": {
+    "any_orth_ctrl": 12.43,
+    "assay_disulfide_actin": 80.18,
+    "bioinfo_only": 79.29,
+    "ctrl_fer1": 9.76,
+    "ctrl_nec1": 7.1,
+    "ctrl_zvad": 9.47,
+    "exp_genetic": 51.48,
+    "exp_invivo": 28.7,
+    "ind_glucose_starv": 93.79,
+    "meth_density": 31.36,
+    "meth_domain_state": 8.28,
+    "meth_media": 51.78,
+    "meth_oxygen": 2.37,
+    "meth_stiffness": 6.8,
+    "res_reducing": 23.08,
+    "rescue_plus_orth": 10.95,
+    "var_density": 31.95,
+    "var_media": 52.37,
+    "var_oxygen": 21.89,
+    "var_stiffness": 7.4,
+    "var_trace_metal_or_medium_state": 9.47
+  },
+  "mechanistic_ci95": {
+    "any_orth_ctrl": [
+      9.33,
+      16.37
+    ],
+    "assay_disulfide_actin": [
+      75.6,
+      84.08
+    ],
+    "bioinfo_only": [
+      74.65,
+      83.27
+    ],
+    "ctrl_fer1": [
+      7.04,
+      13.39
+    ],
+    "ctrl_nec1": [
+      4.82,
+      10.35
+    ],
+    "ctrl_zvad": [
+      6.79,
+      13.06
+    ],
+    "exp_genetic": [
+      46.16,
+      56.76
+    ],
+    "exp_invivo": [
+      24.14,
+      33.74
+    ],
+    "ind_glucose_starv": [
+      90.69,
+      95.9
+    ],
+    "meth_density": [
+      26.65,
+      36.49
+    ],
+    "meth_domain_state": [
+      5.79,
+      11.71
+    ],
+    "meth_media": [
+      46.46,
+      57.05
+    ],
+    "meth_oxygen": [
+      1.2,
+      4.6
+    ],
+    "meth_stiffness": [
+      4.58,
+      10.0
+    ],
+    "res_reducing": [
+      18.9,
+      27.86
+    ],
+    "rescue_plus_orth": [
+      8.05,
+      14.72
+    ],
+    "var_density": [
+      27.21,
+      37.1
+    ],
+    "var_media": [
+      47.05,
+      57.63
+    ],
+    "var_oxygen": [
+      17.81,
+      26.6
+    ],
+    "var_stiffness": [
+      5.06,
+      10.69
+    ],
+    "var_trace_metal_or_medium_state": [
+      6.79,
+      13.06
+    ]
+  },
+  "yearly_breakdown": {
+    "2023": {
+      "n_orig": 62,
+      "n_mech": 36,
+      "n_bioinfo": 26,
+      "bioinfo_share_pct": 41.94,
+      "orig_rescue_pct": 8.06,
+      "orig_dual_pct": 8.06,
+      "orig_dual_ci95": [
+        3.49,
+        17.53
+      ],
+      "mech_rescue_pct": 13.89,
+      "mech_dual_pct": 13.89,
+      "mech_dual_ci95": [
+        6.08,
+        28.66
+      ],
+      "meth_density_pct": 17.74,
+      "meth_oxygen_pct": 0.0
+    },
+    "2024": {
+      "n_orig": 182,
+      "n_mech": 126,
+      "n_bioinfo": 56,
+      "bioinfo_share_pct": 30.77,
+      "orig_rescue_pct": 10.44,
+      "orig_dual_pct": 3.85,
+      "orig_dual_ci95": [
+        1.88,
+        7.73
+      ],
+      "mech_rescue_pct": 15.08,
+      "mech_dual_pct": 5.56,
+      "mech_dual_ci95": [
+        2.72,
+        11.02
+      ],
+      "meth_density_pct": 23.08,
+      "meth_oxygen_pct": 1.1
+    },
+    "2025": {
+      "n_orig": 142,
+      "n_mech": 101,
+      "n_bioinfo": 41,
+      "bioinfo_share_pct": 28.87,
+      "orig_rescue_pct": 14.08,
+      "orig_dual_pct": 4.23,
+      "orig_dual_ci95": [
+        1.95,
+        8.91
+      ],
+      "mech_rescue_pct": 19.8,
+      "mech_dual_pct": 5.94,
+      "mech_dual_ci95": [
+        2.75,
+        12.36
+      ],
+      "meth_density_pct": 24.65,
+      "meth_oxygen_pct": 2.11
+    },
+    "2026": {
+      "n_orig": 91,
+      "n_mech": 75,
+      "n_bioinfo": 16,
+      "bioinfo_share_pct": 17.58,
+      "orig_rescue_pct": 37.36,
+      "orig_dual_pct": 20.88,
+      "orig_dual_ci95": [
+        13.79,
+        30.32
+      ],
+      "mech_rescue_pct": 45.33,
+      "mech_dual_pct": 25.33,
+      "mech_dual_ci95": [
+        16.86,
+        36.21
+      ],
+      "meth_density_pct": 51.65,
+      "meth_oxygen_pct": 5.49
+    }
+  },
+  "top_core_genes": {
+    "SLC7A11": 421,
+    "SLC3A2": 214,
+    "NCKAP1": 199,
+    "RPN1": 188,
+    "GYS1": 178,
+    "LRPPRC": 172,
+    "FLNA": 168,
+    "NDUFS1": 166,
+    "NDUFA11": 161,
+    "NUBPL": 151,
+    "OXSM": 150,
+    "MYH9": 147,
+    "ACTB": 136,
+    "INF2": 93,
+    "RAC1": 46
+  },
+  "jsonl_path": "paper3_resource/data/disulfidptosis_full_census_2026.jsonl",
+  "jsonl_sha256": "2b4c58ca2f1cc0c7ae6af76b598829ae2eb5ddaf015c4c70cead91a79a8179f4"
+}

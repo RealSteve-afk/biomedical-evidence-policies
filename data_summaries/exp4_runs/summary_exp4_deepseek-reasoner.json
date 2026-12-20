@@ -1,0 +1,79 @@
+{
+  "model": "deepseek-reasoner",
+  "total_calls": 500,
+  "total_tool_violations": 0,
+  "primary_W_minus_S_flip_pp": -2.5,
+  "primary_W_minus_S_card_pp": -1.0,
+  "arms": {
+    "U": {
+      "card_acc_n": 59,
+      "card_acc_pct": 59.0,
+      "flip_pair_both_ok_n": 7,
+      "flip_pair_both_ok_pct": 17.5,
+      "inv_pair_both_ok_n": 6,
+      "inv_pair_both_ok_pct": 60.0,
+      "false_promo_n": 3,
+      "false_reject_n": 33,
+      "w_to_r_from_P": 0,
+      "r_to_w_from_P": 0,
+      "parse_errors": 5,
+      "tool_violations": 0
+    },
+    "P": {
+      "card_acc_n": 97,
+      "card_acc_pct": 97.0,
+      "flip_pair_both_ok_n": 38,
+      "flip_pair_both_ok_pct": 95.0,
+      "inv_pair_both_ok_n": 9,
+      "inv_pair_both_ok_pct": 90.0,
+      "false_promo_n": 2,
+      "false_reject_n": 0,
+      "w_to_r_from_P": 0,
+      "r_to_w_from_P": 0,
+      "parse_errors": 1,
+      "tool_violations": 0
+    },
+    "G": {
+      "card_acc_n": 98,
+      "card_acc_pct": 98.0,
+      "flip_pair_both_ok_n": 39,
+      "flip_pair_both_ok_pct": 97.5,
+      "inv_pair_both_ok_n": 9,
+      "inv_pair_both_ok_pct": 90.0,
+      "false_promo_n": 2,
+      "false_reject_n": 0,
+      "w_to_r_from_P": 1,
+      "r_to_w_from_P": 0,
+      "parse_errors": 0,
+      "tool_violations": 0
+    },
+    "S": {
+      "card_acc_n": 98,
+      "card_acc_pct": 98.0,
+      "flip_pair_both_ok_n": 39,
+      "flip_pair_both_ok_pct": 97.5,
+      "inv_pair_both_ok_n": 9,
+      "inv_pair_both_ok_pct": 90.0,
+      "false_promo_n": 2,
+      "false_reject_n": 0,
+      "w_to_r_from_P": 1,
+      "r_to_w_from_P": 0,
+      "parse_errors": 0,
+      "tool_violations": 0
+    },
+    "W": {
+      "card_acc_n": 97,
+      "card_acc_pct": 97.0,
+      "flip_pair_both_ok_n": 38,
+      "flip_pair_both_ok_pct": 95.0,
+      "inv_pair_both_ok_n": 9,
+      "inv_pair_both_ok_pct": 90.0,
+      "false_promo_n": 1,
+      "false_reject_n": 0,
+      "w_to_r_from_P": 1,
+      "r_to_w_from_P": 1,
+      "parse_errors": 2,
+      "tool_violations": 0
+    }
+  }
+}

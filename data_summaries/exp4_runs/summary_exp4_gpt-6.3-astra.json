@@ -1,0 +1,79 @@
+{
+  "model": "gpt-6.3-astra",
+  "total_calls": 500,
+  "total_tool_violations": 0,
+  "primary_W_minus_S_flip_pp": 0.0,
+  "primary_W_minus_S_card_pp": 0.0,
+  "arms": {
+    "U": {
+      "card_acc_n": 76,
+      "card_acc_pct": 76.0,
+      "flip_pair_both_ok_n": 21,
+      "flip_pair_both_ok_pct": 52.5,
+      "inv_pair_both_ok_n": 7,
+      "inv_pair_both_ok_pct": 70.0,
+      "false_promo_n": 1,
+      "false_reject_n": 23,
+      "w_to_r_from_P": 0,
+      "r_to_w_from_P": 0,
+      "parse_errors": 0,
+      "tool_violations": 0
+    },
+    "P": {
+      "card_acc_n": 100,
+      "card_acc_pct": 100.0,
+      "flip_pair_both_ok_n": 40,
+      "flip_pair_both_ok_pct": 100.0,
+      "inv_pair_both_ok_n": 10,
+      "inv_pair_both_ok_pct": 100.0,
+      "false_promo_n": 0,
+      "false_reject_n": 0,
+      "w_to_r_from_P": 0,
+      "r_to_w_from_P": 0,
+      "parse_errors": 0,
+      "tool_violations": 0
+    },
+    "G": {
+      "card_acc_n": 100,
+      "card_acc_pct": 100.0,
+      "flip_pair_both_ok_n": 40,
+      "flip_pair_both_ok_pct": 100.0,
+      "inv_pair_both_ok_n": 10,
+      "inv_pair_both_ok_pct": 100.0,
+      "false_promo_n": 0,
+      "false_reject_n": 0,
+      "w_to_r_from_P": 0,
+      "r_to_w_from_P": 0,
+      "parse_errors": 0,
+      "tool_violations": 0
+    },
+    "S": {
+      "card_acc_n": 100,
+      "card_acc_pct": 100.0,
+      "flip_pair_both_ok_n": 40,
+      "flip_pair_both_ok_pct": 100.0,
+      "inv_pair_both_ok_n": 10,
+      "inv_pair_both_ok_pct": 100.0,
+      "false_promo_n": 0,
+      "false_reject_n": 0,
+      "w_to_r_from_P": 0,
+      "r_to_w_from_P": 0,
+      "parse_errors": 0,
+      "tool_violations": 0
+    },
+    "W": {
+      "card_acc_n": 100,
+      "card_acc_pct": 100.0,
+      "flip_pair_both_ok_n": 40,
+      "flip_pair_both_ok_pct": 100.0,
+      "inv_pair_both_ok_n": 10,
+      "inv_pair_both_ok_pct": 100.0,
+      "false_promo_n": 0,
+      "false_reject_n": 0,
+      "w_to_r_from_P": 0,
+      "r_to_w_from_P": 0,
+      "parse_errors": 0,
+      "tool_violations": 0
+    }
+  }
+}

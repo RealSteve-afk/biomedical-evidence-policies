@@ -1,0 +1,43 @@
+{
+  "n_total_untruncated": 3815,
+  "by_grade": {
+    "Q": 141,
+    "I": 1252,
+    "C": 721,
+    "II": 986,
+    "III": 715
+  },
+  "total_claims": 22743,
+  "total_deltas": 18524,
+  "total_caveats": 14816,
+  "total_structured_words": 1165934,
+  "total_structured_chars": 8404761,
+  "completeness_pct": {
+    "cell_lines": 88.9,
+    "exact_dose_claim": 97.2,
+    "ferroptosis_rescues": 82.6,
+    "genetic_claim": 70.5,
+    "in_vivo_models": 76.7,
+    "inducers": 96.0,
+    "lipid_perox_assays": 92.2,
+    "orthogonal_death_controls": 49.5,
+    "sv_media_and_serum": 79.2,
+    "sv_oxygen": 27.2,
+    "sv_seeding_density": 57.3,
+    "sv_selenium": 1.7
+  },
+  "completeness_counts": {
+    "cell_lines": 3390,
+    "inducers": 3663,
+    "ferroptosis_rescues": 3153,
+    "orthogonal_death_controls": 1888,
+    "lipid_perox_assays": 3517,
+    "in_vivo_models": 2926,
+    "sv_media_and_serum": 3021,
+    "sv_oxygen": 1039,
+    "genetic_claim": 2688,
+    "exact_dose_claim": 3710,
+    "sv_seeding_density": 2186,
+    "sv_selenium": 65
+  }
+}

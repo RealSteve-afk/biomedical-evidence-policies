@@ -1,0 +1,317 @@
+[
+{
+"text": "Nrf2",
+"alias": "GABPA",
+"pubtator": "NFE2L2",
+"n": 7326,
+"share": 0.9994539994539995
+},
+{
+"text": "NRF2",
+"alias": "GABPA",
+"pubtator": "NFE2L2",
+"n": 3523,
+"share": 0.996309963099631
+},
+{
+"text": "FSP1",
+"alias": "AIFM2",
+"pubtator": "ATL1",
+"n": 1102,
+"share": 0.9872958257713249
+},
+{
+"text": "YAP",
+"alias": "YY1AP1",
+"pubtator": "YAP1",
+"n": 648,
+"share": 0.9984567901234568
+},
+{
+"text": "p62",
+"alias": "GTF2H1",
+"pubtator": "NUP62",
+"n": 457,
+"share": 0.6411378555798687
+},
+{
+"text": "p38",
+"alias": "AHSA1",
+"pubtator": "MAPK14",
+"n": 170,
+"share": 0.9941176470588236
+},
+{
+"text": "COX-2",
+"alias": "PTGER2",
+"pubtator": "MT-CO2",
+"n": 165,
+"share": 0.6181818181818182
+},
+{
+"text": "AST",
+"alias": "GOT1",
+"pubtator": "SLC17A5",
+"n": 160,
+"share": 0.7375
+},
+{
+"text": "iNOS",
+"alias": "ISYNA1",
+"pubtator": "NOS2",
+"n": 142,
+"share": 0.8169014084507042
+},
+{
+"text": "ER",
+"alias": "ESR1",
+"pubtator": "EREG",
+"n": 134,
+"share": 0.7985074626865671
+},
+{
+"text": "ferroptosis suppressor protein 1",
+"alias": "AIFM2",
+"pubtator": "ATL1",
+"n": 126,
+"share": 0.9920634920634921
+},
+{
+"text": "P62",
+"alias": "GTF2H1",
+"pubtator": "NUP62",
+"n": 124,
+"share": 0.6532258064516129
+},
+{
+"text": "m6A",
+"alias": "METTL3",
+"pubtator": "GPM6A",
+"n": 123,
+"share": 0.6991869918699187
+},
+{
+"text": "HIF-1",
+"alias": "SETD2",
+"pubtator": "HIF1A",
+"n": 101,
+"share": 1.0
+},
+{
+"text": "p65",
+"alias": "GORASP1",
+"pubtator": "RELA",
+"n": 88,
+"share": 0.8068181818181818
+},
+{
+"text": "PGD",
+"alias": "PGD",
+"pubtator": "PHGDH",
+"n": 54,
+"share": 0.7407407407407407
+},
+{
+"text": "ASCL4",
+"alias": "ACSL4",
+"pubtator": "ASCL4",
+"n": 43,
+"share": 1.0
+},
+{
+"text": "m6 A",
+"alias": "METTL3",
+"pubtator": "GPM6A",
+"n": 42,
+"share": 1.0
+},
+{
+"text": "CSE",
+"alias": "SLC2A1",
+"pubtator": "CTH",
+"n": 40,
+"share": 1.0
+},
+{
+"text": "GLP-1",
+"alias": "GCG",
+"pubtator": "GLP1R",
+"n": 39,
+"share": 0.6153846153846154
+},
+{
+"text": "MCT1",
+"alias": "MCAT",
+"pubtator": "SLC16A1",
+"n": 37,
+"share": 0.8648648648648649
+},
+{
+"text": "ACBP",
+"alias": "CPN2",
+"pubtator": "DBI",
+"n": 35,
+"share": 1.0
+},
+{
+"text": "SDH",
+"alias": "SARDH",
+"pubtator": "SDHB",
+"n": 30,
+"share": 0.8
+},
+{
+"text": "AP-1",
+"alias": "FOS",
+"pubtator": "JUN",
+"n": 30,
+"share": 0.8
+},
+{
+"text": "p16",
+"alias": "H3P10",
+"pubtator": "CDKN2A",
+"n": 28,
+"share": 0.9642857142857143
+},
+{
+"text": "cPLA2",
+"alias": "KAT5",
+"pubtator": "PLA2G4A",
+"n": 24,
+"share": 1.0
+},
+{
+"text": "PARP-1",
+"alias": "TIPARP",
+"pubtator": "PARP1",
+"n": 24,
+"share": 1.0
+},
+{
+"text": "CRT",
+"alias": "SLC6A8",
+"pubtator": "CALR",
+"n": 24,
+"share": 0.7916666666666666
+},
+{
+"text": "Rab7",
+"alias": "RAB7A",
+"pubtator": "RAB7B",
+"n": 23,
+"share": 0.9565217391304348
+},
+{
+"text": "IL-27",
+"alias": "IL17D",
+"pubtator": "IL27",
+"n": 23,
+"share": 1.0
+},
+{
+"text": "P65",
+"alias": "GORASP1",
+"pubtator": "RELA",
+"n": 22,
+"share": 0.9545454545454546
+},
+{
+"text": "RBP",
+"alias": "RENBP",
+"pubtator": "RBP4",
+"n": 21,
+"share": 0.6190476190476191
+},
+{
+"text": "P38",
+"alias": "AHSA1",
+"pubtator": "MAPK14",
+"n": 20,
+"share": 1.0
+},
+{
+"text": "CBP",
+"alias": "OPN1LW",
+"pubtator": "CREBBP",
+"n": 20,
+"share": 1.0
+},
+{
+"text": "Ferroptosis suppressor protein 1",
+"alias": "AIFM2",
+"pubtator": "ATL1",
+"n": 19,
+"share": 1.0
+},
+{
+"text": "HSP90alpha",
+"alias": "HSP90AA2P",
+"pubtator": "HSP90AA1",
+"n": 18,
+"share": 1.0
+},
+{
+"text": "p23",
+"alias": "H3P17",
+"pubtator": "PTGES3",
+"n": 17,
+"share": 1.0
+},
+{
+"text": "MAFG-AS1",
+"alias": "MAFG-AS1",
+"pubtator": "MILIP",
+"n": 17,
+"share": 1.0
+},
+{
+"text": "NAF-1",
+"alias": "CISD2",
+"pubtator": "NAF1",
+"n": 16,
+"share": 1.0
+},
+{
+"text": "ASM",
+"alias": "H19",
+"pubtator": "SMPD1",
+"n": 16,
+"share": 1.0
+},
+{
+"text": "TSC",
+"alias": "SLC12A3",
+"pubtator": "TSC1",
+"n": 15,
+"share": 1.0
+},
+{
+"text": "RIP1",
+"alias": "RALBP1",
+"pubtator": "RIPK1",
+"n": 15,
+"share": 1.0
+},
+{
+"text": "PKD2",
+"alias": "PKD2",
+"pubtator": "PRKD2",
+"n": 15,
+"share": 0.9333333333333333
+},
+{
+"text": "LAT1",
+"alias": "LAT",
+"pubtator": "SLC7A5",
+"n": 15,
+"share": 1.0
+},
+{
+"text": "CGRP",
+"alias": "S100A12",
+"pubtator": "CALCA",
+"n": 15,
+"share": 1.0
+}
+]

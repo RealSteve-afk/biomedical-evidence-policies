@@ -1,0 +1,351 @@
+{
+  "joint_7fields": {
+    "D": {
+      "n": 476,
+      "both": 308,
+      "bio_only": 100,
+      "nop_only": 7,
+      "neither": 61
+    },
+    "C": {
+      "n": 1447,
+      "both": 757,
+      "bio_only": 200,
+      "nop_only": 26,
+      "neither": 464
+    },
+    "MICRO": {
+      "n": 120,
+      "both": 65,
+      "bio_only": 3,
+      "nop_only": 8,
+      "neither": 44
+    },
+    "ICB": {
+      "n": 120,
+      "both": 39,
+      "bio_only": 12,
+      "nop_only": 11,
+      "neither": 58
+    },
+    "SEN": {
+      "n": 120,
+      "both": 18,
+      "bio_only": 1,
+      "nop_only": 10,
+      "neither": 91
+    },
+    "AUTO": {
+      "n": 120,
+      "both": 14,
+      "bio_only": 2,
+      "nop_only": 3,
+      "neither": 101
+    },
+    "LLPS": {
+      "n": 120,
+      "both": 13,
+      "bio_only": 2,
+      "nop_only": 7,
+      "neither": 98
+    }
+  },
+  "distractor_bins_7fields": {
+    "D": {
+      "0": 50,
+      "1": 114,
+      "2": 113,
+      "3-4": 144,
+      ">=5": 55,
+      "total_distractors": 1129,
+      "n_records": 476
+    },
+    "C": {
+      "0": 271,
+      "1": 312,
+      "2": 212,
+      "3-4": 421,
+      ">=5": 231,
+      "total_distractors": 3449,
+      "n_records": 1447
+    },
+    "MICRO": {
+      "0": 54,
+      "1": 33,
+      "2": 21,
+      "3-4": 11,
+      ">=5": 1,
+      "total_distractors": 115,
+      "n_records": 120
+    },
+    "ICB": {
+      "0": 0,
+      "1": 3,
+      "2": 10,
+      "3-4": 78,
+      ">=5": 29,
+      "total_distractors": 462,
+      "n_records": 120
+    },
+    "SEN": {
+      "0": 8,
+      "1": 38,
+      "2": 61,
+      "3-4": 13,
+      ">=5": 0,
+      "total_distractors": 201,
+      "n_records": 120
+    },
+    "AUTO": {
+      "0": 22,
+      "1": 42,
+      "2": 41,
+      "3-4": 15,
+      ">=5": 0,
+      "total_distractors": 169,
+      "n_records": 120
+    },
+    "LLPS": {
+      "0": 42,
+      "1": 18,
+      "2": 41,
+      "3-4": 18,
+      ">=5": 1,
+      "total_distractors": 160,
+      "n_records": 120
+    }
+  },
+  "distractor_pooled": {
+    "n_records": 2523,
+    "n_ge1": 2076,
+    "pct_ge1": 82.28
+  },
+  "sds_page_split": {
+    "D": 212,
+    "C": 793
+  },
+  "scope_x_in_scope": {
+    "therapeutic_clinical__in_scope": 11,
+    "descriptive__out_of_scope": 56,
+    "associative__out_of_scope": 135,
+    "causal_mechanistic__in_scope": 362,
+    "causal_mechanistic__out_of_scope": 33,
+    "therapeutic_clinical__out_of_scope": 2,
+    "associative__in_scope": 1
+  },
+  "contradicted_13": [
+    {
+      "rkey": "MICRO:PMC9064584",
+      "domain": "MICRO",
+      "pmcid": "PMC9064584",
+      "year": 2019,
+      "atoms": [
+        "micro_abx_depletion",
+        "micro_association_16s",
+        "micro_cage_littermate_ctrl",
+        "micro_nonviable_phenocopy",
+        "micro_single_cage_confound",
+        "micro_transfer_fmt_gf",
+        "micro_viable_or_mutant_ctrl"
+      ]
+    },
+    {
+      "rkey": "MICRO:PMC5591335",
+      "domain": "MICRO",
+      "pmcid": "PMC5591335",
+      "year": 2017,
+      "atoms": [
+        "micro_abx_depletion",
+        "micro_association_16s",
+        "micro_nonviable_phenocopy",
+        "micro_single_cage_confound",
+        "micro_transfer_fmt_gf",
+        "micro_viable_or_mutant_ctrl"
+      ]
+    },
+    {
+      "rkey": "MICRO:PMC12123736",
+      "domain": "MICRO",
+      "pmcid": "PMC12123736",
+      "year": 2025,
+      "atoms": [
+        "micro_abx_depletion",
+        "micro_association_16s",
+        "micro_cage_littermate_ctrl",
+        "micro_nonviable_phenocopy",
+        "micro_single_cage_confound",
+        "micro_transfer_fmt_gf",
+        "micro_viable_or_mutant_ctrl"
+      ]
+    },
+    {
+      "rkey": "MICRO:PMC10052834",
+      "domain": "MICRO",
+      "pmcid": "PMC10052834",
+      "year": 2023,
+      "atoms": [
+        "micro_abx_depletion",
+        "micro_association_16s",
+        "micro_cage_littermate_ctrl",
+        "micro_single_cage_confound",
+        "micro_transfer_fmt_gf"
+      ]
+    },
+    {
+      "rkey": "MICRO:PMC11381779",
+      "domain": "MICRO",
+      "pmcid": "PMC11381779",
+      "year": 2024,
+      "atoms": [
+        "micro_association_16s",
+        "micro_single_cage_confound"
+      ]
+    },
+    {
+      "rkey": "MICRO:PMC13432869",
+      "domain": "MICRO",
+      "pmcid": "PMC13432869",
+      "year": 2026,
+      "atoms": [
+        "micro_association_16s",
+        "micro_nonviable_phenocopy",
+        "micro_viable_or_mutant_ctrl"
+      ]
+    },
+    {
+      "rkey": "MICRO:PMC11474053",
+      "domain": "MICRO",
+      "pmcid": "PMC11474053",
+      "year": 2024,
+      "atoms": [
+        "micro_abx_depletion",
+        "micro_association_16s",
+        "micro_nonviable_phenocopy",
+        "micro_transfer_fmt_gf",
+        "micro_viable_or_mutant_ctrl"
+      ]
+    },
+    {
+      "rkey": "MICRO:PMC10331483",
+      "domain": "MICRO",
+      "pmcid": "PMC10331483",
+      "year": 2023,
+      "atoms": [
+        "micro_abx_depletion",
+        "micro_association_16s",
+        "micro_single_cage_confound",
+        "micro_transfer_fmt_gf"
+      ]
+    },
+    {
+      "rkey": "ICB:PMC6010882",
+      "domain": "ICB",
+      "pmcid": "PMC6010882",
+      "year": 2018,
+      "atoms": [
+        "icb_checkpoint_tx",
+        "icb_effect_persists_no_eff",
+        "icb_effector_necessity",
+        "icb_isotype_ctrl",
+        "icb_target_genetic_ctrl"
+      ]
+    },
+    {
+      "rkey": "ICB:PMC11782643",
+      "domain": "ICB",
+      "pmcid": "PMC11782643",
+      "year": 2025,
+      "atoms": [
+        "icb_checkpoint_tx",
+        "icb_effect_persists_no_eff",
+        "icb_effector_necessity",
+        "icb_isotype_ctrl",
+        "icb_target_genetic_ctrl"
+      ]
+    },
+    {
+      "rkey": "SEN:PMC6156293",
+      "domain": "SEN",
+      "pmcid": "PMC6156293",
+      "year": 2018,
+      "atoms": [
+        "sen_nonselective_toxicity",
+        "sen_orthogonal_hallmarks",
+        "sen_persistent_arrest",
+        "sen_selective_killing",
+        "sen_tissue_lineage_converge",
+        "sen_viable_collapse_morphic",
+        "sen_viable_norm_sasp"
+      ]
+    },
+    {
+      "rkey": "SEN:PMC12422792",
+      "domain": "SEN",
+      "pmcid": "PMC12422792",
+      "year": 2025,
+      "atoms": [
+        "sen_nonselective_toxicity",
+        "sen_orthogonal_hallmarks",
+        "sen_persistent_arrest",
+        "sen_selective_killing",
+        "sen_tissue_lineage_converge",
+        "sen_viable_collapse_morphic",
+        "sen_viable_norm_sasp"
+      ]
+    },
+    {
+      "rkey": "LLPS:PMC10411564",
+      "domain": "LLPS",
+      "pmcid": "PMC10411564",
+      "year": 2023,
+      "atoms": [
+        "llps_25_equal_disruption",
+        "llps_biophysical_liquidity",
+        "llps_calibrated_endogenous",
+        "llps_hexanediol_16",
+        "llps_hexanediol_25_ctrl",
+        "llps_invitro_coexistence",
+        "llps_mutant_function_intact",
+        "llps_sof_mutant_rescue"
+      ]
+    }
+  ],
+  "repair_2x2_e1": {
+    "both_repaired": 9,
+    "witness_only": 9,
+    "generic_only": 0,
+    "both_failed": 3,
+    "distinct_item_ids_n": 15,
+    "by_model": {
+      "swe-2-1-high": {
+        "c1_w1": 6,
+        "c0_w1": 5
+      },
+      "gemini-4-neon-medium": {
+        "c1_w1": 3,
+        "c0_w1": 2
+      },
+      "claude-opus-5-5-medium": {
+        "c0_w0": 3
+      },
+      "gpt-6-3-astra-medium": {
+        "c0_w1": 2
+      }
+    },
+    "e1_ctrl_reg": {
+      "n": 40,
+      "ctrl_reg": 1
+    },
+    "pooled_ctrl_reg": {
+      "n": 80,
+      "ctrl_reg": 1
+    }
+  },
+  "exp4_decisive_net_rel_diff": {
+    "0": 6,
+    "1": 13,
+    "2": 11,
+    "3": 9,
+    "4": 1
+  }
+}

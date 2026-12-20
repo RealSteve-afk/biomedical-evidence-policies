@@ -1,0 +1,273 @@
+{
+  "generated_date": "2026-12-11",
+  "description": "Unified three-domain full-text methodological rigor census comparing Ferroptosis (16,674 full texts; 12,383 original), Cuproptosis (100% PMC OA census), and Disulfidptosis (100% PMC OA census).",
+  "domains": {
+    "ferroptosis": {
+      "span": "2012-2026 (stratified 2017-2026)",
+      "n_fulltext_parsed": 16674,
+      "n_orig_research": 12383,
+      "n_stratified_2017_2026": 12264,
+      "bioinfo_share_pct": 17.29,
+      "bioinfo_share_2024_2026_pct": 13.11,
+      "orig_primary_rescue_pct": 47.0,
+      "orig_dual_control_pct": 12.8,
+      "orig_dual_control_ci95": [
+        12.19,
+        13.37
+      ],
+      "mechanistic_dual_control_2024_2026_pct": 16.77,
+      "meth_density_pct": 51.7,
+      "meth_media_pct": 64.3,
+      "meth_oxygen_pct": 6.2,
+      "meth_stiffness_pct": 0.3,
+      "meth_selenium_pct": 4.0,
+      "kitagawa_joint_within_stratum_pct": 80.0
+    },
+    "cuproptosis": {
+      "span": "2022-2026 (100% PMC OA census)",
+      "pubmed_total": 3682,
+      "pmc_oa_total_reported": 1961,
+      "n_fulltext_parsed": 1960,
+      "xml_capture_rate_pct": 100.0,
+      "n_orig_research": 1448,
+      "n_mechanistic_non_bioinfo": 773,
+      "bioinfo_share_pct": 46.62,
+      "bioinfo_share_ci95": [
+        44.06,
+        49.19
+      ],
+      "orig_primary_rescue_pct": 22.03,
+      "orig_dual_control_pct": 5.52,
+      "orig_dual_control_ci95": [
+        4.46,
+        6.82
+      ],
+      "mechanistic_dual_control_pct": 10.35,
+      "mechanistic_dual_control_ci95": [
+        8.39,
+        12.7
+      ],
+      "meth_density_pct": 31.15,
+      "meth_media_pct": 46.41,
+      "meth_oxygen_pct": 3.66,
+      "meth_stiffness_pct": 9.53,
+      "yearly_breakdown": {
+        "2022": {
+          "n_orig": 217,
+          "n_mech": 78,
+          "n_bioinfo": 139,
+          "bioinfo_share_pct": 64.06,
+          "orig_rescue_pct": 8.76,
+          "orig_dual_pct": 0.0,
+          "orig_dual_ci95": [
+            0.0,
+            1.74
+          ],
+          "mech_rescue_pct": 24.36,
+          "mech_dual_pct": 0.0,
+          "mech_dual_ci95": [
+            0.0,
+            4.69
+          ],
+          "meth_density_pct": 6.45,
+          "meth_oxygen_pct": 2.3
+        },
+        "2023": {
+          "n_orig": 322,
+          "n_mech": 104,
+          "n_bioinfo": 218,
+          "bioinfo_share_pct": 67.7,
+          "orig_rescue_pct": 10.87,
+          "orig_dual_pct": 2.17,
+          "orig_dual_ci95": [
+            1.06,
+            4.42
+          ],
+          "mech_rescue_pct": 33.65,
+          "mech_dual_pct": 6.73,
+          "mech_dual_ci95": [
+            3.3,
+            13.25
+          ],
+          "meth_density_pct": 14.91,
+          "meth_oxygen_pct": 1.86
+        },
+        "2024": {
+          "n_orig": 291,
+          "n_mech": 124,
+          "n_bioinfo": 167,
+          "bioinfo_share_pct": 57.39,
+          "orig_rescue_pct": 11.68,
+          "orig_dual_pct": 3.09,
+          "orig_dual_ci95": [
+            1.64,
+            5.77
+          ],
+          "mech_rescue_pct": 27.42,
+          "mech_dual_pct": 7.26,
+          "mech_dual_ci95": [
+            3.87,
+            13.22
+          ],
+          "meth_density_pct": 32.3,
+          "meth_oxygen_pct": 3.09
+        },
+        "2025": {
+          "n_orig": 311,
+          "n_mech": 201,
+          "n_bioinfo": 110,
+          "bioinfo_share_pct": 35.37,
+          "orig_rescue_pct": 28.62,
+          "orig_dual_pct": 6.11,
+          "orig_dual_ci95": [
+            3.95,
+            9.34
+          ],
+          "mech_rescue_pct": 44.28,
+          "mech_dual_pct": 9.45,
+          "mech_dual_ci95": [
+            6.14,
+            14.29
+          ],
+          "meth_density_pct": 42.44,
+          "meth_oxygen_pct": 4.5
+        },
+        "2026": {
+          "n_orig": 307,
+          "n_mech": 266,
+          "n_bioinfo": 41,
+          "bioinfo_share_pct": 13.36,
+          "orig_rescue_pct": 46.25,
+          "orig_dual_pct": 14.66,
+          "orig_dual_ci95": [
+            11.14,
+            19.05
+          ],
+          "mech_rescue_pct": 53.38,
+          "mech_dual_pct": 16.92,
+          "mech_dual_ci95": [
+            12.89,
+            21.89
+          ],
+          "meth_density_pct": 53.09,
+          "meth_oxygen_pct": 6.19
+        }
+      }
+    },
+    "disulfidptosis": {
+      "span": "2023-2026 (100% PMC OA census)",
+      "pubmed_total": 874,
+      "pmc_oa_total_reported": 572,
+      "n_fulltext_parsed": 572,
+      "xml_capture_rate_pct": 100.0,
+      "n_orig_research": 477,
+      "n_mechanistic_non_bioinfo": 338,
+      "bioinfo_share_pct": 29.14,
+      "bioinfo_share_ci95": [
+        25.24,
+        33.37
+      ],
+      "orig_primary_rescue_pct": 16.35,
+      "orig_dual_control_pct": 7.76,
+      "orig_dual_control_ci95": [
+        5.68,
+        10.51
+      ],
+      "mechanistic_dual_control_pct": 10.95,
+      "mechanistic_dual_control_ci95": [
+        8.05,
+        14.72
+      ],
+      "meth_density_pct": 28.3,
+      "meth_media_pct": 47.59,
+      "meth_oxygen_pct": 2.1,
+      "meth_stiffness_pct": 5.45,
+      "yearly_breakdown": {
+        "2023": {
+          "n_orig": 62,
+          "n_mech": 36,
+          "n_bioinfo": 26,
+          "bioinfo_share_pct": 41.94,
+          "orig_rescue_pct": 8.06,
+          "orig_dual_pct": 8.06,
+          "orig_dual_ci95": [
+            3.49,
+            17.53
+          ],
+          "mech_rescue_pct": 13.89,
+          "mech_dual_pct": 13.89,
+          "mech_dual_ci95": [
+            6.08,
+            28.66
+          ],
+          "meth_density_pct": 17.74,
+          "meth_oxygen_pct": 0.0
+        },
+        "2024": {
+          "n_orig": 182,
+          "n_mech": 126,
+          "n_bioinfo": 56,
+          "bioinfo_share_pct": 30.77,
+          "orig_rescue_pct": 10.44,
+          "orig_dual_pct": 3.85,
+          "orig_dual_ci95": [
+            1.88,
+            7.73
+          ],
+          "mech_rescue_pct": 15.08,
+          "mech_dual_pct": 5.56,
+          "mech_dual_ci95": [
+            2.72,
+            11.02
+          ],
+          "meth_density_pct": 23.08,
+          "meth_oxygen_pct": 1.1
+        },
+        "2025": {
+          "n_orig": 142,
+          "n_mech": 101,
+          "n_bioinfo": 41,
+          "bioinfo_share_pct": 28.87,
+          "orig_rescue_pct": 14.08,
+          "orig_dual_pct": 4.23,
+          "orig_dual_ci95": [
+            1.95,
+            8.91
+          ],
+          "mech_rescue_pct": 19.8,
+          "mech_dual_pct": 5.94,
+          "mech_dual_ci95": [
+            2.75,
+            12.36
+          ],
+          "meth_density_pct": 24.65,
+          "meth_oxygen_pct": 2.11
+        },
+        "2026": {
+          "n_orig": 91,
+          "n_mech": 75,
+          "n_bioinfo": 16,
+          "bioinfo_share_pct": 17.58,
+          "orig_rescue_pct": 37.36,
+          "orig_dual_pct": 20.88,
+          "orig_dual_ci95": [
+            13.79,
+            30.32
+          ],
+          "mech_rescue_pct": 45.33,
+          "mech_dual_pct": 25.33,
+          "mech_dual_ci95": [
+            16.86,
+            36.21
+          ],
+          "meth_density_pct": 51.65,
+          "meth_oxygen_pct": 5.49
+        }
+      }
+    }
+  },
+  "combined_totals": {
+    "total_fulltexts_parsed_3domains": 19206,
+    "total_orig_research_3domains": 14308
+  }
+}

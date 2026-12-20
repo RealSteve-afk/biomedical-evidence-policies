@@ -1,0 +1,4811 @@
+{
+  "meta": {
+    "batch_elapsed_ms": 14.06,
+    "MALFORMED_ROWS": "0",
+    "METADATA_CONFLICTS": "0",
+    "DUPLICATE_FACTS": "0",
+    "N_RECORDS": "600"
+  },
+  "records": {
+    "AUTO:PMC7343850": {
+      "domain": "AUTO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 5,
+      "n_scopes": 1
+    },
+    "AUTO:PMC5490832": {
+      "domain": "AUTO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 4,
+      "n_scopes": 3
+    },
+    "AUTO:PMC5509423": {
+      "domain": "AUTO",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 6,
+      "n_scopes": 5
+    },
+    "AUTO:PMC5700440": {
+      "domain": "AUTO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 5,
+      "n_scopes": 2
+    },
+    "AUTO:PMC6636303": {
+      "domain": "AUTO",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 3
+    },
+    "AUTO:PMC6463755": {
+      "domain": "AUTO",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 5,
+      "n_scopes": 4
+    },
+    "AUTO:PMC5454997": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 5
+    },
+    "AUTO:PMC7494344": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 10,
+      "n_scopes": 7
+    },
+    "AUTO:PMC6141469": {
+      "domain": "AUTO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 9,
+      "n_scopes": 5
+    },
+    "AUTO:PMC5924499": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 4
+    },
+    "AUTO:PMC6560101": {
+      "domain": "AUTO",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 11,
+      "n_scopes": 7
+    },
+    "AUTO:PMC6920937": {
+      "domain": "AUTO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "AUTO:PMC6463658": {
+      "domain": "AUTO",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 5,
+      "n_scopes": 3
+    },
+    "AUTO:PMC6146119": {
+      "domain": "AUTO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 5,
+      "n_scopes": 1
+    },
+    "AUTO:PMC6089189": {
+      "domain": "AUTO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 1,
+      "n_scopes": 1
+    },
+    "AUTO:PMC6687201": {
+      "domain": "AUTO",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 6,
+      "n_scopes": 3
+    },
+    "AUTO:PMC6128040": {
+      "domain": "AUTO",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 10,
+      "n_scopes": 4
+    },
+    "AUTO:PMC6944704": {
+      "domain": "AUTO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 10,
+      "n_scopes": 6
+    },
+    "AUTO:PMC6251140": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 4
+    },
+    "AUTO:PMC5389476": {
+      "domain": "AUTO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "AUTO:PMC6037700": {
+      "domain": "AUTO",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 4,
+      "n_scopes": 1
+    },
+    "AUTO:PMC5854693": {
+      "domain": "AUTO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 4
+    },
+    "AUTO:PMC7199632": {
+      "domain": "AUTO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 3,
+      "n_scopes": 2
+    },
+    "AUTO:PMC7115187": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 2
+    },
+    "AUTO:PMC5343905": {
+      "domain": "AUTO",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 10,
+      "n_scopes": 4
+    },
+    "AUTO:PMC7085223": {
+      "domain": "AUTO",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 5
+    },
+    "AUTO:PMC6947505": {
+      "domain": "AUTO",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 10,
+      "n_scopes": 10
+    },
+    "AUTO:PMC7681073": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 4
+    },
+    "AUTO:PMC7318716": {
+      "domain": "AUTO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 1,
+      "n_scopes": 1
+    },
+    "AUTO:PMC6834403": {
+      "domain": "AUTO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 5,
+      "n_scopes": 1
+    },
+    "AUTO:PMC7242473": {
+      "domain": "AUTO",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 6
+    },
+    "AUTO:PMC7296029": {
+      "domain": "AUTO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 3
+    },
+    "AUTO:PMC6692318": {
+      "domain": "AUTO",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 15,
+      "n_scopes": 6
+    },
+    "AUTO:PMC5341401": {
+      "domain": "AUTO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 5,
+      "n_scopes": 1
+    },
+    "AUTO:PMC11915611": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 2
+    },
+    "AUTO:PMC13756666": {
+      "domain": "AUTO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 6,
+      "n_scopes": 2
+    },
+    "AUTO:PMC6286985": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 9,
+      "n_scopes": 1
+    },
+    "AUTO:PMC6246980": {
+      "domain": "AUTO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 10,
+      "n_scopes": 3
+    },
+    "AUTO:PMC13134384": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 5,
+      "n_scopes": 4
+    },
+    "AUTO:PMC6880355": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 12,
+      "n_scopes": 5
+    },
+    "AUTO:PMC12462971": {
+      "domain": "AUTO",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 4
+    },
+    "AUTO:PMC5473603": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 3
+    },
+    "AUTO:PMC7679376": {
+      "domain": "AUTO",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 10,
+      "n_scopes": 6
+    },
+    "AUTO:PMC10716536": {
+      "domain": "AUTO",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 6,
+      "n_scopes": 6
+    },
+    "AUTO:PMC12289893": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 4,
+      "n_scopes": 3
+    },
+    "AUTO:PMC13646217": {
+      "domain": "AUTO",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 10,
+      "n_scopes": 8
+    },
+    "AUTO:PMC10730176": {
+      "domain": "AUTO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 5,
+      "n_scopes": 1
+    },
+    "AUTO:PMC10503033": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 5,
+      "n_scopes": 3
+    },
+    "AUTO:PMC12274435": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 6
+    },
+    "AUTO:PMC12499373": {
+      "domain": "AUTO",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 5,
+      "n_scopes": 3
+    },
+    "AUTO:PMC9970702": {
+      "domain": "AUTO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 5,
+      "n_scopes": 1
+    },
+    "AUTO:PMC12493065": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 5,
+      "n_scopes": 1
+    },
+    "AUTO:PMC13782479": {
+      "domain": "AUTO",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 4,
+      "n_scopes": 3
+    },
+    "AUTO:PMC12758326": {
+      "domain": "AUTO",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "AUTO:PMC13527852": {
+      "domain": "AUTO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 5,
+      "n_scopes": 1
+    },
+    "AUTO:PMC12041605": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 6
+    },
+    "AUTO:PMC10072067": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 3,
+      "n_scopes": 2
+    },
+    "AUTO:PMC11374694": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 5,
+      "n_scopes": 1
+    },
+    "AUTO:PMC13574368": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 5
+    },
+    "AUTO:PMC11608623": {
+      "domain": "AUTO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "AUTO:PMC11046840": {
+      "domain": "AUTO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 1,
+      "n_scopes": 1
+    },
+    "AUTO:PMC11587853": {
+      "domain": "AUTO",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 9,
+      "n_scopes": 7
+    },
+    "AUTO:PMC12337447": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 5
+    },
+    "AUTO:PMC10352432": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 12,
+      "n_scopes": 3
+    },
+    "AUTO:PMC12188201": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "AUTO:PMC10201642": {
+      "domain": "AUTO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "AUTO:PMC13521171": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 1,
+      "n_scopes": 1
+    },
+    "AUTO:PMC9925763": {
+      "domain": "AUTO",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 15,
+      "n_scopes": 8
+    },
+    "AUTO:PMC10101640": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 9,
+      "n_scopes": 6
+    },
+    "AUTO:PMC12124425": {
+      "domain": "AUTO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 4,
+      "n_scopes": 3
+    },
+    "AUTO:PMC13780476": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 3,
+      "n_scopes": 3
+    },
+    "AUTO:PMC10765725": {
+      "domain": "AUTO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 6,
+      "n_scopes": 3
+    },
+    "AUTO:PMC11164475": {
+      "domain": "AUTO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 2,
+      "n_scopes": 1
+    },
+    "AUTO:PMC10692917": {
+      "domain": "AUTO",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 6,
+      "n_scopes": 3
+    },
+    "AUTO:PMC11659839": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 3
+    },
+    "AUTO:PMC11809426": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 3,
+      "n_scopes": 2
+    },
+    "AUTO:PMC11063754": {
+      "domain": "AUTO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 4,
+      "n_scopes": 1
+    },
+    "AUTO:PMC13531681": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "AUTO:PMC12967247": {
+      "domain": "AUTO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 4,
+      "n_scopes": 2
+    },
+    "AUTO:PMC12996711": {
+      "domain": "AUTO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 5,
+      "n_scopes": 1
+    },
+    "AUTO:PMC13098205": {
+      "domain": "AUTO",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 3
+    },
+    "AUTO:PMC13724725": {
+      "domain": "AUTO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 2
+    },
+    "AUTO:PMC13342135": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 4,
+      "n_scopes": 2
+    },
+    "AUTO:PMC10214631": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 5,
+      "n_scopes": 1
+    },
+    "AUTO:PMC12343947": {
+      "domain": "AUTO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 2
+    },
+    "AUTO:PMC13252633": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "AUTO:PMC12572281": {
+      "domain": "AUTO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 5,
+      "n_scopes": 1
+    },
+    "AUTO:PMC13748651": {
+      "domain": "AUTO",
+      "lean4_status": "unassessable",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 1,
+      "n_scopes": 1
+    },
+    "AUTO:PMC10916438": {
+      "domain": "AUTO",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 7
+    },
+    "AUTO:PMC10933299": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 5,
+      "n_scopes": 1
+    },
+    "AUTO:PMC11587871": {
+      "domain": "AUTO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 4,
+      "n_scopes": 3
+    },
+    "AUTO:PMC13390146": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 10,
+      "n_scopes": 7
+    },
+    "AUTO:PMC13049026": {
+      "domain": "AUTO",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 6
+    },
+    "AUTO:PMC12273963": {
+      "domain": "AUTO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 6,
+      "n_scopes": 3
+    },
+    "AUTO:PMC10444890": {
+      "domain": "AUTO",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 12,
+      "n_scopes": 10
+    },
+    "AUTO:PMC12866828": {
+      "domain": "AUTO",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "AUTO:PMC11018024": {
+      "domain": "AUTO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 10,
+      "n_scopes": 5
+    },
+    "AUTO:PMC10225586": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 5,
+      "n_scopes": 3
+    },
+    "AUTO:PMC10541014": {
+      "domain": "AUTO",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 6,
+      "n_scopes": 3
+    },
+    "AUTO:PMC11985560": {
+      "domain": "AUTO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 5,
+      "n_scopes": 4
+    },
+    "AUTO:PMC12918416": {
+      "domain": "AUTO",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 5,
+      "n_scopes": 2
+    },
+    "AUTO:PMC13258748": {
+      "domain": "AUTO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 4,
+      "n_scopes": 1
+    },
+    "AUTO:PMC10764487": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "AUTO:PMC12931161": {
+      "domain": "AUTO",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 10,
+      "n_scopes": 5
+    },
+    "AUTO:PMC12367872": {
+      "domain": "AUTO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 6,
+      "n_scopes": 3
+    },
+    "AUTO:PMC10907636": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 4,
+      "n_scopes": 4
+    },
+    "AUTO:PMC10432340": {
+      "domain": "AUTO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 5,
+      "n_scopes": 1
+    },
+    "AUTO:PMC10621258": {
+      "domain": "AUTO",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 11,
+      "n_scopes": 6
+    },
+    "AUTO:PMC9881371": {
+      "domain": "AUTO",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "AUTO:PMC10767044": {
+      "domain": "AUTO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 10,
+      "n_scopes": 7
+    },
+    "AUTO:PMC10541544": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "AUTO:PMC12758229": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 5,
+      "n_scopes": 4
+    },
+    "AUTO:PMC13819693": {
+      "domain": "AUTO",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 13,
+      "n_scopes": 7
+    },
+    "AUTO:PMC12325489": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 2,
+      "n_scopes": 1
+    },
+    "AUTO:PMC9922313": {
+      "domain": "AUTO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 4,
+      "n_scopes": 1
+    },
+    "AUTO:PMC11438708": {
+      "domain": "AUTO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 3
+    },
+    "AUTO:PMC13558766": {
+      "domain": "AUTO",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 4,
+      "n_scopes": 3
+    },
+    "ICB:PMC8798283": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "AUTO:PMC10523562": {
+      "domain": "AUTO",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 5,
+      "n_scopes": 3
+    },
+    "ICB:PMC6996408": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC6005821": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 2,
+      "n_scopes": 1
+    },
+    "ICB:PMC7089986": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 6
+    },
+    "ICB:PMC7841197": {
+      "domain": "ICB",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 6,
+      "n_scopes": 2
+    },
+    "ICB:PMC7132411": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC7422827": {
+      "domain": "ICB",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 4,
+      "n_scopes": 1
+    },
+    "ICB:PMC6536949": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 2,
+      "n_scopes": 1
+    },
+    "AUTO:PMC12412623": {
+      "domain": "AUTO",
+      "lean4_status": "unassessable",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 5,
+      "n_scopes": 1
+    },
+    "ICB:PMC7492272": {
+      "domain": "ICB",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 2
+    },
+    "ICB:PMC6156818": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC7057827": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "AUTO:PMC11532218": {
+      "domain": "AUTO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 9,
+      "n_scopes": 5
+    },
+    "ICB:PMC5815635": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC6461937": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 4,
+      "n_scopes": 1
+    },
+    "ICB:PMC5543902": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 10,
+      "n_scopes": 5
+    },
+    "ICB:PMC7477928": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC5353918": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 3,
+      "n_scopes": 1
+    },
+    "ICB:PMC5884646": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 5,
+      "n_scopes": 1
+    },
+    "ICB:PMC7857324": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 3,
+      "n_scopes": 2
+    },
+    "ICB:PMC7285802": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC5790526": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC6686483": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC6617297": {
+      "domain": "ICB",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC7181813": {
+      "domain": "ICB",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 4
+    },
+    "ICB:PMC6202879": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC6425991": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 1,
+      "n_scopes": 1
+    },
+    "ICB:PMC6113433": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC7066911": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC6838889": {
+      "domain": "ICB",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 5,
+      "n_scopes": 1
+    },
+    "ICB:PMC7889678": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC6618281": {
+      "domain": "ICB",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 3
+    },
+    "ICB:PMC5646285": {
+      "domain": "ICB",
+      "lean4_status": "unassessable",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC5733604": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC6156812": {
+      "domain": "ICB",
+      "lean4_status": "unassessable",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC7482823": {
+      "domain": "ICB",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 2
+    },
+    "ICB:PMC6804456": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC11600597": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC7518870": {
+      "domain": "ICB",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 9,
+      "n_scopes": 3
+    },
+    "ICB:PMC7526456": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC10623000": {
+      "domain": "ICB",
+      "lean4_status": "unassessable",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC13819919": {
+      "domain": "ICB",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC5584204": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC12784537": {
+      "domain": "ICB",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "ICB:PMC10804478": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC6442691": {
+      "domain": "ICB",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 2
+    },
+    "ICB:PMC6010882": {
+      "domain": "ICB",
+      "lean4_status": "contradicted",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 3
+    },
+    "ICB:PMC11653612": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC13170026": {
+      "domain": "ICB",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 5,
+      "n_scopes": 1
+    },
+    "ICB:PMC11450193": {
+      "domain": "ICB",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC11097130": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 3,
+      "n_scopes": 1
+    },
+    "ICB:PMC10157184": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 2,
+      "n_scopes": 1
+    },
+    "ICB:PMC12094907": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 2,
+      "n_scopes": 1
+    },
+    "ICB:PMC13198296": {
+      "domain": "ICB",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 4
+    },
+    "ICB:PMC12767116": {
+      "domain": "ICB",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC12181657": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC12089275": {
+      "domain": "ICB",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 2
+    },
+    "ICB:PMC11049764": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC12487417": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 2
+    },
+    "ICB:PMC10796600": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC12667665": {
+      "domain": "ICB",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 2
+    },
+    "ICB:PMC10131848": {
+      "domain": "ICB",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 5,
+      "n_scopes": 2
+    },
+    "ICB:PMC10667825": {
+      "domain": "ICB",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 6,
+      "n_scopes": 3
+    },
+    "ICB:PMC13213970": {
+      "domain": "ICB",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 10,
+      "n_scopes": 2
+    },
+    "ICB:PMC9972971": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC12391444": {
+      "domain": "ICB",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 5,
+      "n_scopes": 3
+    },
+    "ICB:PMC10503750": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 2
+    },
+    "ICB:PMC11464906": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC10656985": {
+      "domain": "ICB",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC11979705": {
+      "domain": "ICB",
+      "lean4_status": "unassessable",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC10652496": {
+      "domain": "ICB",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 5,
+      "n_scopes": 1
+    },
+    "ICB:PMC10854236": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC13040885": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC10024440": {
+      "domain": "ICB",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 5,
+      "n_scopes": 1
+    },
+    "ICB:PMC10492793": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 1,
+      "n_scopes": 1
+    },
+    "ICB:PMC10439764": {
+      "domain": "ICB",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 5,
+      "n_scopes": 2
+    },
+    "ICB:PMC11002573": {
+      "domain": "ICB",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 5,
+      "n_scopes": 1
+    },
+    "ICB:PMC10491542": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC10733113": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC11336898": {
+      "domain": "ICB",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 5,
+      "n_scopes": 1
+    },
+    "ICB:PMC10485779": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 2
+    },
+    "ICB:PMC12533147": {
+      "domain": "ICB",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 2
+    },
+    "ICB:PMC11192641": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC9922272": {
+      "domain": "ICB",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "ICB:PMC9892710": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC11526603": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC12005768": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC13693247": {
+      "domain": "ICB",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC11221038": {
+      "domain": "ICB",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "ICB:PMC11031933": {
+      "domain": "ICB",
+      "lean4_status": "unassessable",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC10894114": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 2
+    },
+    "ICB:PMC11456019": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "ICB:PMC13242296": {
+      "domain": "ICB",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC11209711": {
+      "domain": "ICB",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 6,
+      "n_scopes": 2
+    },
+    "ICB:PMC11782643": {
+      "domain": "ICB",
+      "lean4_status": "contradicted",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 4
+    },
+    "ICB:PMC11370014": {
+      "domain": "ICB",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 5,
+      "n_scopes": 1
+    },
+    "ICB:PMC11730157": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC11466487": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC10120894": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC10041708": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC12882460": {
+      "domain": "ICB",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 5,
+      "n_scopes": 1
+    },
+    "ICB:PMC12882814": {
+      "domain": "ICB",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 12,
+      "n_scopes": 6
+    },
+    "ICB:PMC13699823": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC10758049": {
+      "domain": "ICB",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 6,
+      "n_scopes": 2
+    },
+    "ICB:PMC12095507": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC10433610": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC11762008": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC12673796": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC10008925": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC11315407": {
+      "domain": "ICB",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC12176704": {
+      "domain": "ICB",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC12697085": {
+      "domain": "ICB",
+      "lean4_status": "unassessable",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC13284300": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC12697865": {
+      "domain": "ICB",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "ICB:PMC10633948": {
+      "domain": "ICB",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC12151200": {
+      "domain": "ICB",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 5,
+      "n_scopes": 1
+    },
+    "ICB:PMC9990354": {
+      "domain": "ICB",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 4
+    },
+    "ICB:PMC10028277": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC10552700": {
+      "domain": "ICB",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "ICB:PMC10819095": {
+      "domain": "ICB",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 9,
+      "n_scopes": 4
+    },
+    "SEN:PMC5539302": {
+      "domain": "SEN",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "ICB:PMC11853679": {
+      "domain": "ICB",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 2
+    },
+    "SEN:PMC5907463": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 3
+    },
+    "SEN:PMC6735661": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "ICB:PMC11841268": {
+      "domain": "ICB",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 12,
+      "n_scopes": 3
+    },
+    "SEN:PMC5397146": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 11,
+      "n_scopes": 4
+    },
+    "SEN:PMC6795878": {
+      "domain": "SEN",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 3
+    },
+    "SEN:PMC6974713": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "SEN:PMC7507081": {
+      "domain": "SEN",
+      "lean4_status": "unassessable",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "SEN:PMC7419600": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 2
+    },
+    "SEN:PMC5929934": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "SEN:PMC6863893": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 6
+    },
+    "SEN:PMC7768356": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 2
+    },
+    "SEN:PMC5751128": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 2
+    },
+    "SEN:PMC7205816": {
+      "domain": "SEN",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 10,
+      "n_scopes": 4
+    },
+    "SEN:PMC5449738": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "SEN:PMC6692473": {
+      "domain": "SEN",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 3
+    },
+    "SEN:PMC5206708": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 2
+    },
+    "SEN:PMC6156293": {
+      "domain": "SEN",
+      "lean4_status": "contradicted",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 12,
+      "n_scopes": 10
+    },
+    "SEN:PMC5673236": {
+      "domain": "SEN",
+      "lean4_status": "unassessable",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "SEN:PMC6833332": {
+      "domain": "SEN",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "SEN:PMC6590296": {
+      "domain": "SEN",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "SEN:PMC5853860": {
+      "domain": "SEN",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "SEN:PMC5935949": {
+      "domain": "SEN",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "SEN:PMC5853334": {
+      "domain": "SEN",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "SEN:PMC6711880": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 10,
+      "n_scopes": 5
+    },
+    "SEN:PMC7508177": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 12,
+      "n_scopes": 2
+    },
+    "SEN:PMC6558034": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "SEN:PMC6914408": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 4
+    },
+    "SEN:PMC6613149": {
+      "domain": "SEN",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "SEN:PMC5577395": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "SEN:PMC5796984": {
+      "domain": "SEN",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "SEN:PMC6824621": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 9,
+      "n_scopes": 1
+    },
+    "SEN:PMC7367169": {
+      "domain": "SEN",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 4
+    },
+    "SEN:PMC6516184": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 9,
+      "n_scopes": 7
+    },
+    "SEN:PMC5914730": {
+      "domain": "SEN",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "SEN:PMC7519147": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 10,
+      "n_scopes": 4
+    },
+    "SEN:PMC6403180": {
+      "domain": "SEN",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 4
+    },
+    "SEN:PMC6160115": {
+      "domain": "SEN",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "SEN:PMC7681055": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 9,
+      "n_scopes": 5
+    },
+    "SEN:PMC7413062": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 10,
+      "n_scopes": 3
+    },
+    "SEN:PMC12634992": {
+      "domain": "SEN",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "SEN:PMC10836802": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 2
+    },
+    "SEN:PMC13052342": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 4
+    },
+    "SEN:PMC11655860": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 6,
+      "n_scopes": 4
+    },
+    "SEN:PMC10485608": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 9,
+      "n_scopes": 5
+    },
+    "SEN:PMC9896023": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 10,
+      "n_scopes": 6
+    },
+    "SEN:PMC5721463": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 9,
+      "n_scopes": 4
+    },
+    "SEN:PMC11350138": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 12,
+      "n_scopes": 6
+    },
+    "SEN:PMC11046974": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 9,
+      "n_scopes": 3
+    },
+    "SEN:PMC12220052": {
+      "domain": "SEN",
+      "lean4_status": "unassessable",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "SEN:PMC10480159": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "SEN:PMC11881815": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 14,
+      "n_scopes": 3
+    },
+    "SEN:PMC11742115": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "SEN:PMC11928871": {
+      "domain": "SEN",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 2
+    },
+    "SEN:PMC11838013": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 3
+    },
+    "SEN:PMC13740717": {
+      "domain": "SEN",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 5,
+      "n_scopes": 1
+    },
+    "SEN:PMC10387070": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 10,
+      "n_scopes": 6
+    },
+    "SEN:PMC11093444": {
+      "domain": "SEN",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "SEN:PMC12802646": {
+      "domain": "SEN",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 3
+    },
+    "SEN:PMC13321975": {
+      "domain": "SEN",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "SEN:PMC12711662": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 3
+    },
+    "SEN:PMC10078807": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 2
+    },
+    "SEN:PMC12866087": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 5
+    },
+    "SEN:PMC12490250": {
+      "domain": "SEN",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 3
+    },
+    "SEN:PMC12679572": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 3
+    },
+    "SEN:PMC13039133": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 2
+    },
+    "SEN:PMC12327851": {
+      "domain": "SEN",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 10,
+      "n_scopes": 2
+    },
+    "SEN:PMC11267814": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 9,
+      "n_scopes": 2
+    },
+    "SEN:PMC12266767": {
+      "domain": "SEN",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 2
+    },
+    "SEN:PMC11904949": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 11,
+      "n_scopes": 4
+    },
+    "SEN:PMC13740644": {
+      "domain": "SEN",
+      "lean4_status": "unassessable",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "SEN:PMC12187636": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 5,
+      "n_scopes": 2
+    },
+    "SEN:PMC13632851": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 4
+    },
+    "SEN:PMC13794699": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "SEN:PMC11561654": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 15,
+      "n_scopes": 6
+    },
+    "SEN:PMC13269875": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 10,
+      "n_scopes": 5
+    },
+    "SEN:PMC13478519": {
+      "domain": "SEN",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 11,
+      "n_scopes": 4
+    },
+    "SEN:PMC12081997": {
+      "domain": "SEN",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "SEN:PMC13261951": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 3
+    },
+    "SEN:PMC13403236": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 5,
+      "n_scopes": 2
+    },
+    "SEN:PMC10722989": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 4
+    },
+    "SEN:PMC11289320": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 10,
+      "n_scopes": 4
+    },
+    "SEN:PMC13271043": {
+      "domain": "SEN",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "SEN:PMC11717922": {
+      "domain": "SEN",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "SEN:PMC11446700": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 9,
+      "n_scopes": 4
+    },
+    "SEN:PMC12973724": {
+      "domain": "SEN",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "SEN:PMC13053654": {
+      "domain": "SEN",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "SEN:PMC10373966": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "SEN:PMC10433698": {
+      "domain": "SEN",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "SEN:PMC11352946": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "SEN:PMC11101443": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 2
+    },
+    "SEN:PMC11709454": {
+      "domain": "SEN",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 3
+    },
+    "SEN:PMC13685261": {
+      "domain": "SEN",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "SEN:PMC12727052": {
+      "domain": "SEN",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "SEN:PMC11891780": {
+      "domain": "SEN",
+      "lean4_status": "unassessable",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "SEN:PMC11537266": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 5
+    },
+    "SEN:PMC12275237": {
+      "domain": "SEN",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "SEN:PMC11527923": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 13,
+      "n_scopes": 7
+    },
+    "SEN:PMC11737125": {
+      "domain": "SEN",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "SEN:PMC10167251": {
+      "domain": "SEN",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 4
+    },
+    "SEN:PMC13693669": {
+      "domain": "SEN",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 6,
+      "n_scopes": 3
+    },
+    "SEN:PMC12642796": {
+      "domain": "SEN",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "SEN:PMC10581906": {
+      "domain": "SEN",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "SEN:PMC11131988": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 9,
+      "n_scopes": 5
+    },
+    "SEN:PMC13826175": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 4
+    },
+    "SEN:PMC13400612": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 9,
+      "n_scopes": 3
+    },
+    "SEN:PMC12688647": {
+      "domain": "SEN",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "SEN:PMC13431158": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 4
+    },
+    "SEN:PMC11621334": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "SEN:PMC11361087": {
+      "domain": "SEN",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "SEN:PMC10497824": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 3
+    },
+    "SEN:PMC11794651": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "SEN:PMC12246434": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 15,
+      "n_scopes": 5
+    },
+    "SEN:PMC12422792": {
+      "domain": "SEN",
+      "lean4_status": "contradicted",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 12,
+      "n_scopes": 3
+    },
+    "SEN:PMC13352781": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 3
+    },
+    "SEN:PMC11805377": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 15,
+      "n_scopes": 12
+    },
+    "LLPS:PMC6407333": {
+      "domain": "LLPS",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 0,
+      "n_scopes": 0
+    },
+    "LLPS:PMC6487464": {
+      "domain": "LLPS",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 2,
+      "n_scopes": 1
+    },
+    "SEN:PMC13589058": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "SEN:PMC13475955": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 4
+    },
+    "SEN:PMC12409480": {
+      "domain": "SEN",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "SEN:PMC11336018": {
+      "domain": "SEN",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 9,
+      "n_scopes": 5
+    },
+    "LLPS:PMC5787837": {
+      "domain": "LLPS",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 0,
+      "n_scopes": 0
+    },
+    "SEN:PMC12613503": {
+      "domain": "SEN",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 16,
+      "n_scopes": 5
+    },
+    "LLPS:PMC7104237": {
+      "domain": "LLPS",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC7264149": {
+      "domain": "LLPS",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 9,
+      "n_scopes": 1
+    },
+    "LLPS:PMC5601290": {
+      "domain": "LLPS",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 0,
+      "n_scopes": 0
+    },
+    "LLPS:PMC7754443": {
+      "domain": "LLPS",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC7482068": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC6296506": {
+      "domain": "LLPS",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 2
+    },
+    "LLPS:PMC7673682": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 12,
+      "n_scopes": 3
+    },
+    "LLPS:PMC8798987": {
+      "domain": "LLPS",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 10,
+      "n_scopes": 2
+    },
+    "LLPS:PMC6590835": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 9,
+      "n_scopes": 6
+    },
+    "LLPS:PMC5811487": {
+      "domain": "LLPS",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 0,
+      "n_scopes": 0
+    },
+    "LLPS:PMC6418564": {
+      "domain": "LLPS",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 0,
+      "n_scopes": 0
+    },
+    "LLPS:PMC7544213": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 10,
+      "n_scopes": 2
+    },
+    "LLPS:PMC7592213": {
+      "domain": "LLPS",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC7543070": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 4
+    },
+    "LLPS:PMC6601514": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 13,
+      "n_scopes": 6
+    },
+    "LLPS:PMC6236912": {
+      "domain": "LLPS",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC6264036": {
+      "domain": "LLPS",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC6614813": {
+      "domain": "LLPS",
+      "lean4_status": "unassessable",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC5704491": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 13,
+      "n_scopes": 5
+    },
+    "LLPS:PMC6996132": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 14,
+      "n_scopes": 6
+    },
+    "LLPS:PMC7061703": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 9,
+      "n_scopes": 5
+    },
+    "LLPS:PMC7691212": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 9,
+      "n_scopes": 5
+    },
+    "LLPS:PMC6744269": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 11,
+      "n_scopes": 1
+    },
+    "LLPS:PMC7495113": {
+      "domain": "LLPS",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 10,
+      "n_scopes": 6
+    },
+    "LLPS:PMC6991661": {
+      "domain": "LLPS",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 5,
+      "n_scopes": 4
+    },
+    "LLPS:PMC7403781": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 9,
+      "n_scopes": 1
+    },
+    "LLPS:PMC6419055": {
+      "domain": "LLPS",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC6601547": {
+      "domain": "LLPS",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 9,
+      "n_scopes": 1
+    },
+    "LLPS:PMC5668858": {
+      "domain": "LLPS",
+      "lean4_status": "unassessable",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 9,
+      "n_scopes": 1
+    },
+    "LLPS:PMC7192615": {
+      "domain": "LLPS",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC6347237": {
+      "domain": "LLPS",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC6939312": {
+      "domain": "LLPS",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC6198035": {
+      "domain": "LLPS",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 0,
+      "n_scopes": 0
+    },
+    "LLPS:PMC6828937": {
+      "domain": "LLPS",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC6836749": {
+      "domain": "LLPS",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 9,
+      "n_scopes": 5
+    },
+    "LLPS:PMC6535772": {
+      "domain": "LLPS",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC11514005": {
+      "domain": "LLPS",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 2
+    },
+    "LLPS:PMC7515694": {
+      "domain": "LLPS",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 9,
+      "n_scopes": 5
+    },
+    "LLPS:PMC13293233": {
+      "domain": "LLPS",
+      "lean4_status": "unassessable",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC12629480": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC12697896": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC12442244": {
+      "domain": "LLPS",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC11331137": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 11,
+      "n_scopes": 3
+    },
+    "LLPS:PMC11022098": {
+      "domain": "LLPS",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 0,
+      "n_scopes": 0
+    },
+    "LLPS:PMC10079954": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 4
+    },
+    "LLPS:PMC13563917": {
+      "domain": "LLPS",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC12591143": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC13690689": {
+      "domain": "LLPS",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 2
+    },
+    "LLPS:PMC12798646": {
+      "domain": "LLPS",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC13316498": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 10,
+      "n_scopes": 3
+    },
+    "LLPS:PMC12005822": {
+      "domain": "LLPS",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 9,
+      "n_scopes": 1
+    },
+    "LLPS:PMC11617093": {
+      "domain": "LLPS",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 2
+    },
+    "LLPS:PMC11077028": {
+      "domain": "LLPS",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 9,
+      "n_scopes": 6
+    },
+    "LLPS:PMC10709347": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 9,
+      "n_scopes": 1
+    },
+    "LLPS:PMC11612400": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 11,
+      "n_scopes": 6
+    },
+    "LLPS:PMC13247272": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 9,
+      "n_scopes": 5
+    },
+    "LLPS:PMC12278513": {
+      "domain": "LLPS",
+      "lean4_status": "unassessable",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC10931518": {
+      "domain": "LLPS",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 4
+    },
+    "LLPS:PMC10359621": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 2
+    },
+    "LLPS:PMC10517346": {
+      "domain": "LLPS",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC12595443": {
+      "domain": "LLPS",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 5
+    },
+    "LLPS:PMC10576115": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 13,
+      "n_scopes": 4
+    },
+    "LLPS:PMC12205516": {
+      "domain": "LLPS",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 6,
+      "n_scopes": 4
+    },
+    "LLPS:PMC12957868": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC11783868": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 11,
+      "n_scopes": 5
+    },
+    "LLPS:PMC12926920": {
+      "domain": "LLPS",
+      "lean4_status": "unassessable",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC11701738": {
+      "domain": "LLPS",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC13580021": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 9,
+      "n_scopes": 1
+    },
+    "LLPS:PMC11488477": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 10,
+      "n_scopes": 4
+    },
+    "LLPS:PMC12915095": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC10978938": {
+      "domain": "LLPS",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 3
+    },
+    "LLPS:PMC13440432": {
+      "domain": "LLPS",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 10,
+      "n_scopes": 1
+    },
+    "LLPS:PMC11733949": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC10450430": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC13123825": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 4
+    },
+    "LLPS:PMC11404759": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 11,
+      "n_scopes": 7
+    },
+    "LLPS:PMC13614061": {
+      "domain": "LLPS",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC12118329": {
+      "domain": "LLPS",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 10,
+      "n_scopes": 5
+    },
+    "LLPS:PMC12902624": {
+      "domain": "LLPS",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC12582286": {
+      "domain": "LLPS",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC13805505": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 9,
+      "n_scopes": 5
+    },
+    "LLPS:PMC12757988": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC11004992": {
+      "domain": "LLPS",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 9,
+      "n_scopes": 2
+    },
+    "LLPS:PMC12291466": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 11,
+      "n_scopes": 1
+    },
+    "LLPS:PMC10580588": {
+      "domain": "LLPS",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 9,
+      "n_scopes": 3
+    },
+    "LLPS:PMC10104846": {
+      "domain": "LLPS",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 3
+    },
+    "LLPS:PMC11993731": {
+      "domain": "LLPS",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 5
+    },
+    "LLPS:PMC12180155": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 10,
+      "n_scopes": 5
+    },
+    "LLPS:PMC10411564": {
+      "domain": "LLPS",
+      "lean4_status": "contradicted",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 14,
+      "n_scopes": 6
+    },
+    "LLPS:PMC10131525": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC9910645": {
+      "domain": "LLPS",
+      "lean4_status": "unassessable",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC11648614": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 6,
+      "n_scopes": 2
+    },
+    "LLPS:PMC12679572": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC13185104": {
+      "domain": "LLPS",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC12199413": {
+      "domain": "LLPS",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 9,
+      "n_scopes": 1
+    },
+    "LLPS:PMC13714856": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC12723469": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 6,
+      "n_scopes": 4
+    },
+    "LLPS:PMC13478613": {
+      "domain": "LLPS",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC13502265": {
+      "domain": "LLPS",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 5
+    },
+    "LLPS:PMC10703982": {
+      "domain": "LLPS",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC13292008": {
+      "domain": "LLPS",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC11492799": {
+      "domain": "LLPS",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC12530052": {
+      "domain": "LLPS",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC13252624": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 13,
+      "n_scopes": 6
+    },
+    "LLPS:PMC10962985": {
+      "domain": "LLPS",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC13007586": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 10,
+      "n_scopes": 6
+    },
+    "LLPS:PMC12541017": {
+      "domain": "LLPS",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC13530018": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 6,
+      "n_scopes": 4
+    },
+    "LLPS:PMC11481691": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 6,
+      "n_scopes": 3
+    },
+    "LLPS:PMC11163273": {
+      "domain": "LLPS",
+      "lean4_status": "unassessable",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC12682051": {
+      "domain": "LLPS",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "LLPS:PMC10270681": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "MICRO:PMC7674417": {
+      "domain": "MICRO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 3,
+      "n_scopes": 2
+    },
+    "LLPS:PMC13580316": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 12,
+      "n_scopes": 7
+    },
+    "MICRO:PMC7138789": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 2,
+      "n_scopes": 1
+    },
+    "LLPS:PMC11234273": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 10,
+      "n_scopes": 6
+    },
+    "MICRO:PMC5952031": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 3,
+      "n_scopes": 1
+    },
+    "MICRO:PMC7283362": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 3,
+      "n_scopes": 1
+    },
+    "MICRO:PMC5987391": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 2,
+      "n_scopes": 1
+    },
+    "LLPS:PMC10558638": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 5
+    },
+    "MICRO:PMC7064765": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 2,
+      "n_scopes": 1
+    },
+    "MICRO:PMC7248275": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 3,
+      "n_scopes": 1
+    },
+    "MICRO:PMC7530946": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 2,
+      "n_scopes": 1
+    },
+    "LLPS:PMC11513912": {
+      "domain": "LLPS",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 9,
+      "n_scopes": 5
+    },
+    "MICRO:PMC6018556": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 3,
+      "n_scopes": 1
+    },
+    "LLPS:PMC13378239": {
+      "domain": "LLPS",
+      "lean4_status": "strict_pass",
+      "strict_pass": true,
+      "relaxed_pass": true,
+      "n_facts": 14,
+      "n_scopes": 2
+    },
+    "MICRO:PMC5646973": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 2,
+      "n_scopes": 1
+    },
+    "MICRO:PMC9064584": {
+      "domain": "MICRO",
+      "lean4_status": "contradicted",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "MICRO:PMC6426606": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 0,
+      "n_scopes": 0
+    },
+    "MICRO:PMC6206517": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 3,
+      "n_scopes": 1
+    },
+    "MICRO:PMC7986238": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 3,
+      "n_scopes": 2
+    },
+    "MICRO:PMC6431443": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 3,
+      "n_scopes": 1
+    },
+    "MICRO:PMC6217528": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 2,
+      "n_scopes": 1
+    },
+    "MICRO:PMC6797546": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 1,
+      "n_scopes": 1
+    },
+    "MICRO:PMC5920061": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 3,
+      "n_scopes": 1
+    },
+    "MICRO:PMC5707692": {
+      "domain": "MICRO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "MICRO:PMC5986141": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 2,
+      "n_scopes": 2
+    },
+    "MICRO:PMC7052252": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 2,
+      "n_scopes": 1
+    },
+    "MICRO:PMC6525979": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 3,
+      "n_scopes": 1
+    },
+    "MICRO:PMC7005253": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 2,
+      "n_scopes": 1
+    },
+    "MICRO:PMC6682671": {
+      "domain": "MICRO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 6,
+      "n_scopes": 3
+    },
+    "MICRO:PMC7244971": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 1,
+      "n_scopes": 1
+    },
+    "MICRO:PMC5884553": {
+      "domain": "MICRO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 2
+    },
+    "MICRO:PMC6191927": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 2,
+      "n_scopes": 1
+    },
+    "MICRO:PMC6638920": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 4,
+      "n_scopes": 1
+    },
+    "MICRO:PMC5899086": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 4,
+      "n_scopes": 1
+    },
+    "MICRO:PMC7694673": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 3,
+      "n_scopes": 1
+    },
+    "MICRO:PMC5524949": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 3,
+      "n_scopes": 1
+    },
+    "MICRO:PMC7229497": {
+      "domain": "MICRO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 6,
+      "n_scopes": 3
+    },
+    "MICRO:PMC7053418": {
+      "domain": "MICRO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 5,
+      "n_scopes": 1
+    },
+    "MICRO:PMC5560755": {
+      "domain": "MICRO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 2,
+      "n_scopes": 1
+    },
+    "MICRO:PMC7258933": {
+      "domain": "MICRO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "MICRO:PMC7553238": {
+      "domain": "MICRO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 4,
+      "n_scopes": 2
+    },
+    "MICRO:PMC5762925": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 2,
+      "n_scopes": 1
+    },
+    "MICRO:PMC6316288": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 4,
+      "n_scopes": 1
+    },
+    "MICRO:PMC13501167": {
+      "domain": "MICRO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 3,
+      "n_scopes": 1
+    },
+    "MICRO:PMC11895429": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 1,
+      "n_scopes": 1
+    },
+    "MICRO:PMC11102407": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 2,
+      "n_scopes": 1
+    },
+    "MICRO:PMC6794981": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "MICRO:PMC13716170": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 2,
+      "n_scopes": 1
+    },
+    "MICRO:PMC12487888": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 0,
+      "n_scopes": 0
+    },
+    "MICRO:PMC11737772": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 2,
+      "n_scopes": 1
+    },
+    "MICRO:PMC5591335": {
+      "domain": "MICRO",
+      "lean4_status": "contradicted",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 5
+    },
+    "MICRO:PMC13141892": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 4,
+      "n_scopes": 1
+    },
+    "MICRO:PMC7615641": {
+      "domain": "MICRO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 5
+    },
+    "MICRO:PMC11286294": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 2,
+      "n_scopes": 1
+    },
+    "MICRO:PMC12855155": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 4,
+      "n_scopes": 1
+    },
+    "MICRO:PMC10282556": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "MICRO:PMC10772945": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "MICRO:PMC10453983": {
+      "domain": "MICRO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 2
+    },
+    "MICRO:PMC13572182": {
+      "domain": "MICRO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 4,
+      "n_scopes": 1
+    },
+    "MICRO:PMC12674444": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 2,
+      "n_scopes": 1
+    },
+    "MICRO:PMC12973805": {
+      "domain": "MICRO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 4,
+      "n_scopes": 3
+    },
+    "MICRO:PMC11773703": {
+      "domain": "MICRO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 2
+    },
+    "MICRO:PMC10393441": {
+      "domain": "MICRO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "MICRO:PMC9825499": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 2,
+      "n_scopes": 1
+    },
+    "MICRO:PMC12359909": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 1,
+      "n_scopes": 1
+    },
+    "MICRO:PMC12866873": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 2,
+      "n_scopes": 1
+    },
+    "MICRO:PMC13088856": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 4,
+      "n_scopes": 1
+    },
+    "MICRO:PMC12137456": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 4,
+      "n_scopes": 2
+    },
+    "MICRO:PMC13615080": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 3,
+      "n_scopes": 1
+    },
+    "MICRO:PMC9880481": {
+      "domain": "MICRO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 4,
+      "n_scopes": 1
+    },
+    "MICRO:PMC12123736": {
+      "domain": "MICRO",
+      "lean4_status": "contradicted",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 10,
+      "n_scopes": 5
+    },
+    "MICRO:PMC10052834": {
+      "domain": "MICRO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 4
+    },
+    "MICRO:PMC10840258": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 2,
+      "n_scopes": 1
+    },
+    "MICRO:PMC12096513": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "MICRO:PMC13155103": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 3,
+      "n_scopes": 1
+    },
+    "MICRO:PMC10227431": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 4,
+      "n_scopes": 1
+    },
+    "MICRO:PMC12076846": {
+      "domain": "MICRO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 12,
+      "n_scopes": 5
+    },
+    "MICRO:PMC13740766": {
+      "domain": "MICRO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 4,
+      "n_scopes": 2
+    },
+    "MICRO:PMC11628465": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 2,
+      "n_scopes": 1
+    },
+    "MICRO:PMC10688608": {
+      "domain": "MICRO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 5
+    },
+    "MICRO:PMC12131792": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 5,
+      "n_scopes": 1
+    },
+    "MICRO:PMC11227176": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 3,
+      "n_scopes": 1
+    },
+    "MICRO:PMC11381779": {
+      "domain": "MICRO",
+      "lean4_status": "contradicted",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 3,
+      "n_scopes": 1
+    },
+    "MICRO:PMC10318059": {
+      "domain": "MICRO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "MICRO:PMC10600251": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 3,
+      "n_scopes": 1
+    },
+    "MICRO:PMC10804983": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 4,
+      "n_scopes": 1
+    },
+    "MICRO:PMC11003469": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 3,
+      "n_scopes": 1
+    },
+    "MICRO:PMC11814494": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 3,
+      "n_scopes": 1
+    },
+    "MICRO:PMC12852194": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 2,
+      "n_scopes": 1
+    },
+    "MICRO:PMC12150547": {
+      "domain": "MICRO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 3
+    },
+    "MICRO:PMC10829024": {
+      "domain": "MICRO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 3,
+      "n_scopes": 3
+    },
+    "MICRO:PMC12887085": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 5,
+      "n_scopes": 1
+    },
+    "MICRO:PMC12242274": {
+      "domain": "MICRO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 4,
+      "n_scopes": 1
+    },
+    "MICRO:PMC12041793": {
+      "domain": "MICRO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 14,
+      "n_scopes": 5
+    },
+    "MICRO:PMC13339425": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 3,
+      "n_scopes": 1
+    },
+    "MICRO:PMC11538275": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 2,
+      "n_scopes": 1
+    },
+    "MICRO:PMC10471580": {
+      "domain": "MICRO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 8,
+      "n_scopes": 2
+    },
+    "MICRO:PMC9909429": {
+      "domain": "MICRO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 4,
+      "n_scopes": 1
+    },
+    "MICRO:PMC13086222": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 3,
+      "n_scopes": 1
+    },
+    "MICRO:PMC12081618": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "MICRO:PMC13432869": {
+      "domain": "MICRO",
+      "lean4_status": "contradicted",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 3,
+      "n_scopes": 2
+    },
+    "MICRO:PMC12987628": {
+      "domain": "MICRO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 7,
+      "n_scopes": 5
+    },
+    "MICRO:PMC9987047": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 2,
+      "n_scopes": 1
+    },
+    "MICRO:PMC10553814": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 4,
+      "n_scopes": 1
+    },
+    "MICRO:PMC12213058": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 4,
+      "n_scopes": 2
+    },
+    "MICRO:PMC10049752": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 2,
+      "n_scopes": 1
+    },
+    "MICRO:PMC13567423": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 8,
+      "n_scopes": 1
+    },
+    "MICRO:PMC12409432": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 4,
+      "n_scopes": 1
+    },
+    "MICRO:PMC12502529": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 3
+    },
+    "MICRO:PMC12830021": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 3,
+      "n_scopes": 1
+    },
+    "MICRO:PMC12193304": {
+      "domain": "MICRO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 6,
+      "n_scopes": 2
+    },
+    "MICRO:PMC11294339": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 3,
+      "n_scopes": 1
+    },
+    "MICRO:PMC12291448": {
+      "domain": "MICRO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 2,
+      "n_scopes": 2
+    },
+    "MICRO:PMC11879329": {
+      "domain": "MICRO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 2
+    },
+    "MICRO:PMC11474053": {
+      "domain": "MICRO",
+      "lean4_status": "contradicted",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 12,
+      "n_scopes": 6
+    },
+    "MICRO:PMC11949207": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 5,
+      "n_scopes": 1
+    },
+    "MICRO:PMC13096496": {
+      "domain": "MICRO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 9,
+      "n_scopes": 3
+    },
+    "MICRO:PMC9986424": {
+      "domain": "MICRO",
+      "lean4_status": "incomplete",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 5,
+      "n_scopes": 1
+    },
+    "MICRO:PMC13185168": {
+      "domain": "MICRO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 7,
+      "n_scopes": 1
+    },
+    "MICRO:PMC10331483": {
+      "domain": "MICRO",
+      "lean4_status": "contradicted",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 4,
+      "n_scopes": 3
+    },
+    "MICRO:PMC13224016": {
+      "domain": "MICRO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 6,
+      "n_scopes": 1
+    },
+    "MICRO:PMC10189048": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 4,
+      "n_scopes": 1
+    },
+    "MICRO:PMC13825077": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 5
+    },
+    "MICRO:PMC12302596": {
+      "domain": "MICRO",
+      "lean4_status": "relaxed_only",
+      "strict_pass": false,
+      "relaxed_pass": true,
+      "n_facts": 9,
+      "n_scopes": 5
+    },
+    "MICRO:PMC10794377": {
+      "domain": "MICRO",
+      "lean4_status": "out_of_scope",
+      "strict_pass": false,
+      "relaxed_pass": false,
+      "n_facts": 6,
+      "n_scopes": 4
+    }
+  }
+}

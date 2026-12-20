@@ -1,0 +1,62 @@
+{
+  "generated_at": "2026-12-13T09:51:15.451497+00:00",
+  "elapsed_sec": 6.2,
+  "manifest_path": "paper3_resource/data/llm_audit_v2/three_domain_manifest_2026.jsonl",
+  "manifest_sha256": "f19275363611319090d3d98ea4271ce621e6011659ea1d7a59533e2e3a70a0da",
+  "domains": {
+    "ferroptosis": {
+      "domain": "ferroptosis",
+      "code": "F",
+      "n_orig_research": 12383,
+      "n_xml_resolved": 12142,
+      "n_bioc_xml_resolved": 19,
+      "n_local_pdf_resolved": 222,
+      "n_missing_source": 0,
+      "source_resolution_pct": 100.0,
+      "supp_100_flagged": 100,
+      "v1_deep_read_matched_total": 3815,
+      "v1_deep_read_matched_uid": 3791,
+      "v1_deep_read_matched_pmcid_alias": 24
+    },
+    "cuproptosis": {
+      "domain": "cuproptosis",
+      "code": "C",
+      "pmc_oa_reported": 1689,
+      "pmc_oa_enumerated": 1689,
+      "n_cached_xml": 1689,
+      "n_failed_fetch": 0,
+      "n_missing_files": 0,
+      "n_empty_pmcid": 0,
+      "n_orig_research": 1447,
+      "frozen_dec11_orig_n": 1448,
+      "matched_frozen_dec11_orig": 1445,
+      "frozen_reconciliation_pct": 99.79
+    },
+    "disulfidptosis": {
+      "domain": "disulfidptosis",
+      "code": "D",
+      "pmc_oa_reported": 518,
+      "pmc_oa_enumerated": 518,
+      "n_cached_xml": 518,
+      "n_failed_fetch": 0,
+      "n_missing_files": 0,
+      "n_empty_pmcid": 0,
+      "n_orig_research": 476,
+      "frozen_dec11_orig_n": 477,
+      "matched_frozen_dec11_orig": 476,
+      "frozen_reconciliation_pct": 99.79
+    }
+  },
+  "cross_domain_work_overlap": {
+    "unique_work_ids_F": 12371,
+    "unique_work_ids_C": 1447,
+    "unique_work_ids_D": 476,
+    "total_domain_records": 14306,
+    "total_unique_work_ids": 14051,
+    "F_and_C": 176,
+    "F_and_D": 53,
+    "C_and_D": 29,
+    "F_and_C_and_D": 15
+  },
+  "supp_100_locked_works": 100
+}

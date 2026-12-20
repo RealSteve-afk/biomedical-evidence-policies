@@ -1,0 +1,22 @@
+name = "biomedical_evidence_policies"
+version = "1.0.0"
+defaultTargets = ["ferro_audit"]
+
+[[lean_lib]]
+name = "FerroKernel"
+
+[[lean_lib]]
+name = "BioEpistemicKernel"
+
+[[lean_lib]]
+name = "BioMechanisticLogic"
+
+[[lean_lib]]
+name = "KernelSelfAudit"
+
+[[lean_lib]]
+name = "ConjectureTriageKernel"
+
+[[lean_exe]]
+name = "ferro_audit"
+root = "Main"

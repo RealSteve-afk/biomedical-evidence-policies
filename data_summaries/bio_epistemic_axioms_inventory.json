@@ -1,0 +1,177 @@
+{
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "module": "BioEpistemicKernel.lean",
+  "n_declarations": 19,
+  "n_sorry": 0,
+  "n_custom_axioms": 0,
+  "declarations": [
+    {
+      "name": "admissible_factors_through_stripRole",
+      "line": 189,
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "evalSupport_iff_spec",
+      "line": 256,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "noninterference_inadmissible",
+      "line": 296,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "role_blind_invariance",
+      "line": 329,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "route_scoped_invalidator_preserves_independent_route",
+      "line": 373,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "strict_implies_relaxed",
+      "line": 409,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "claim_defeater_blocks_all_routes",
+      "line": 440,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "autoPolicy_refines",
+      "line": 649,
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "icbPolicy_refines",
+      "line": 657,
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "senPolicy_refines",
+      "line": 671,
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "llpsPolicy_refines",
+      "line": 690,
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "microPolicy_refines",
+      "line": 705,
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "rcd_legacy_bridge_strict",
+      "line": 875,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "rcd_legacy_bridge_full_only",
+      "line": 887,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "witness_llps_route_isolation",
+      "line": 907,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "witness_auto_relaxed_only",
+      "line": 917,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "witness_icb_contradicted",
+      "line": 925,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "witness_micro_single_cage_blocked",
+      "line": 935,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "witness_sen_nonselective_defeated",
+      "line": 943,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "cli_fixture_verification": {
+    "positive_6state_fixtures": "6/6 PASS",
+    "fail_closed_fixtures": "3/3 PASS"
+  }
+}

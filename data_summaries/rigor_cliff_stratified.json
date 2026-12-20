@@ -1,0 +1,1628 @@
+{
+  "meta": {
+    "dataset": "fulltext_parsed_16k.jsonl (orig=True, 2017-2026) joined with corpus.jsonl & cls_full.jsonl",
+    "n_original_fulltexts_2017_2026": 12264,
+    "outcome": "rescue_plus_orth_ctrl ((res_fer1|res_lip1|res_dfo) AND (ctrl_zvad|ctrl_nec1))",
+    "reference_categories": {
+      "paper_type": "mechanistic_original (M1-M9)",
+      "journal_tier": "standard_specialist"
+    }
+  },
+  "yearly": {
+    "2017": {
+      "n": 50,
+      "dual_n": 18,
+      "dual_pct": 36.0,
+      "by_paper_type": {
+        "mechanistic_original": {
+          "n": 32,
+          "share_pct": 64.0,
+          "dual_pct": 43.8
+        },
+        "organ_disease": {
+          "n": 2,
+          "share_pct": 4.0,
+          "dual_pct": 50.0
+        },
+        "nanomaterials": {
+          "n": 0,
+          "share_pct": 0.0,
+          "dual_pct": null
+        },
+        "ncrna_peripheral": {
+          "n": 0,
+          "share_pct": 0.0,
+          "dual_pct": null
+        },
+        "bioinfo_prediction": {
+          "n": 0,
+          "share_pct": 0.0,
+          "dual_pct": null
+        },
+        "other_unclassified": {
+          "n": 16,
+          "share_pct": 32.0,
+          "dual_pct": 18.8
+        }
+      },
+      "by_journal_tier": {
+        "flagship_cns_metabolism": {
+          "n": 4,
+          "share_pct": 8.0,
+          "dual_pct": 75.0
+        },
+        "high_impact_oa_spec": {
+          "n": 7,
+          "share_pct": 14.0,
+          "dual_pct": 14.3
+        },
+        "standard_specialist": {
+          "n": 39,
+          "share_pct": 78.0,
+          "dual_pct": 35.9
+        },
+        "low_tier": {
+          "n": 0,
+          "share_pct": 0.0,
+          "dual_pct": null
+        }
+      }
+    },
+    "2018": {
+      "n": 57,
+      "dual_n": 14,
+      "dual_pct": 24.6,
+      "by_paper_type": {
+        "mechanistic_original": {
+          "n": 34,
+          "share_pct": 59.6,
+          "dual_pct": 38.2
+        },
+        "organ_disease": {
+          "n": 4,
+          "share_pct": 7.0,
+          "dual_pct": 0.0
+        },
+        "nanomaterials": {
+          "n": 0,
+          "share_pct": 0.0,
+          "dual_pct": null
+        },
+        "ncrna_peripheral": {
+          "n": 1,
+          "share_pct": 1.8,
+          "dual_pct": 100.0
+        },
+        "bioinfo_prediction": {
+          "n": 0,
+          "share_pct": 0.0,
+          "dual_pct": null
+        },
+        "other_unclassified": {
+          "n": 18,
+          "share_pct": 31.6,
+          "dual_pct": 0.0
+        }
+      },
+      "by_journal_tier": {
+        "flagship_cns_metabolism": {
+          "n": 3,
+          "share_pct": 5.3,
+          "dual_pct": 66.7
+        },
+        "high_impact_oa_spec": {
+          "n": 1,
+          "share_pct": 1.8,
+          "dual_pct": 100.0
+        },
+        "standard_specialist": {
+          "n": 53,
+          "share_pct": 93.0,
+          "dual_pct": 20.8
+        },
+        "low_tier": {
+          "n": 0,
+          "share_pct": 0.0,
+          "dual_pct": null
+        }
+      }
+    },
+    "2019": {
+      "n": 118,
+      "dual_n": 27,
+      "dual_pct": 22.9,
+      "by_paper_type": {
+        "mechanistic_original": {
+          "n": 78,
+          "share_pct": 66.1,
+          "dual_pct": 28.2
+        },
+        "organ_disease": {
+          "n": 9,
+          "share_pct": 7.6,
+          "dual_pct": 22.2
+        },
+        "nanomaterials": {
+          "n": 4,
+          "share_pct": 3.4,
+          "dual_pct": 0.0
+        },
+        "ncrna_peripheral": {
+          "n": 6,
+          "share_pct": 5.1,
+          "dual_pct": 33.3
+        },
+        "bioinfo_prediction": {
+          "n": 4,
+          "share_pct": 3.4,
+          "dual_pct": 0.0
+        },
+        "other_unclassified": {
+          "n": 17,
+          "share_pct": 14.4,
+          "dual_pct": 5.9
+        }
+      },
+      "by_journal_tier": {
+        "flagship_cns_metabolism": {
+          "n": 5,
+          "share_pct": 4.2,
+          "dual_pct": 40.0
+        },
+        "high_impact_oa_spec": {
+          "n": 13,
+          "share_pct": 11.0,
+          "dual_pct": 30.8
+        },
+        "standard_specialist": {
+          "n": 100,
+          "share_pct": 84.7,
+          "dual_pct": 21.0
+        },
+        "low_tier": {
+          "n": 0,
+          "share_pct": 0.0,
+          "dual_pct": null
+        }
+      }
+    },
+    "2020": {
+      "n": 276,
+      "dual_n": 70,
+      "dual_pct": 25.4,
+      "by_paper_type": {
+        "mechanistic_original": {
+          "n": 167,
+          "share_pct": 60.5,
+          "dual_pct": 29.9
+        },
+        "organ_disease": {
+          "n": 24,
+          "share_pct": 8.7,
+          "dual_pct": 37.5
+        },
+        "nanomaterials": {
+          "n": 17,
+          "share_pct": 6.2,
+          "dual_pct": 11.8
+        },
+        "ncrna_peripheral": {
+          "n": 12,
+          "share_pct": 4.3,
+          "dual_pct": 8.3
+        },
+        "bioinfo_prediction": {
+          "n": 17,
+          "share_pct": 6.2,
+          "dual_pct": 5.9
+        },
+        "other_unclassified": {
+          "n": 39,
+          "share_pct": 14.1,
+          "dual_pct": 17.9
+        }
+      },
+      "by_journal_tier": {
+        "flagship_cns_metabolism": {
+          "n": 8,
+          "share_pct": 2.9,
+          "dual_pct": 50.0
+        },
+        "high_impact_oa_spec": {
+          "n": 37,
+          "share_pct": 13.4,
+          "dual_pct": 35.1
+        },
+        "standard_specialist": {
+          "n": 231,
+          "share_pct": 83.7,
+          "dual_pct": 22.9
+        },
+        "low_tier": {
+          "n": 0,
+          "share_pct": 0.0,
+          "dual_pct": null
+        }
+      }
+    },
+    "2021": {
+      "n": 733,
+      "dual_n": 95,
+      "dual_pct": 13.0,
+      "by_paper_type": {
+        "mechanistic_original": {
+          "n": 314,
+          "share_pct": 42.8,
+          "dual_pct": 24.5
+        },
+        "organ_disease": {
+          "n": 41,
+          "share_pct": 5.6,
+          "dual_pct": 7.3
+        },
+        "nanomaterials": {
+          "n": 30,
+          "share_pct": 4.1,
+          "dual_pct": 20.0
+        },
+        "ncrna_peripheral": {
+          "n": 48,
+          "share_pct": 6.5,
+          "dual_pct": 14.6
+        },
+        "bioinfo_prediction": {
+          "n": 246,
+          "share_pct": 33.6,
+          "dual_pct": 0.4
+        },
+        "other_unclassified": {
+          "n": 54,
+          "share_pct": 7.4,
+          "dual_pct": 1.9
+        }
+      },
+      "by_journal_tier": {
+        "flagship_cns_metabolism": {
+          "n": 6,
+          "share_pct": 0.8,
+          "dual_pct": 50.0
+        },
+        "high_impact_oa_spec": {
+          "n": 47,
+          "share_pct": 6.4,
+          "dual_pct": 40.4
+        },
+        "standard_specialist": {
+          "n": 680,
+          "share_pct": 92.8,
+          "dual_pct": 10.7
+        },
+        "low_tier": {
+          "n": 0,
+          "share_pct": 0.0,
+          "dual_pct": null
+        }
+      }
+    },
+    "2022": {
+      "n": 1463,
+      "dual_n": 163,
+      "dual_pct": 11.1,
+      "by_paper_type": {
+        "mechanistic_original": {
+          "n": 627,
+          "share_pct": 42.9,
+          "dual_pct": 21.1
+        },
+        "organ_disease": {
+          "n": 118,
+          "share_pct": 8.1,
+          "dual_pct": 7.6
+        },
+        "nanomaterials": {
+          "n": 66,
+          "share_pct": 4.5,
+          "dual_pct": 10.6
+        },
+        "ncrna_peripheral": {
+          "n": 79,
+          "share_pct": 5.4,
+          "dual_pct": 11.4
+        },
+        "bioinfo_prediction": {
+          "n": 473,
+          "share_pct": 32.3,
+          "dual_pct": 0.8
+        },
+        "other_unclassified": {
+          "n": 100,
+          "share_pct": 6.8,
+          "dual_pct": 2.0
+        }
+      },
+      "by_journal_tier": {
+        "flagship_cns_metabolism": {
+          "n": 6,
+          "share_pct": 0.4,
+          "dual_pct": 66.7
+        },
+        "high_impact_oa_spec": {
+          "n": 64,
+          "share_pct": 4.4,
+          "dual_pct": 42.2
+        },
+        "standard_specialist": {
+          "n": 1392,
+          "share_pct": 95.1,
+          "dual_pct": 9.5
+        },
+        "low_tier": {
+          "n": 1,
+          "share_pct": 0.1,
+          "dual_pct": 0.0
+        }
+      }
+    },
+    "2023": {
+      "n": 1572,
+      "dual_n": 205,
+      "dual_pct": 13.0,
+      "by_paper_type": {
+        "mechanistic_original": {
+          "n": 783,
+          "share_pct": 49.8,
+          "dual_pct": 20.7
+        },
+        "organ_disease": {
+          "n": 118,
+          "share_pct": 7.5,
+          "dual_pct": 6.8
+        },
+        "nanomaterials": {
+          "n": 94,
+          "share_pct": 6.0,
+          "dual_pct": 12.8
+        },
+        "ncrna_peripheral": {
+          "n": 95,
+          "share_pct": 6.0,
+          "dual_pct": 15.8
+        },
+        "bioinfo_prediction": {
+          "n": 332,
+          "share_pct": 21.1,
+          "dual_pct": 0.6
+        },
+        "other_unclassified": {
+          "n": 150,
+          "share_pct": 9.5,
+          "dual_pct": 4.0
+        }
+      },
+      "by_journal_tier": {
+        "flagship_cns_metabolism": {
+          "n": 8,
+          "share_pct": 0.5,
+          "dual_pct": 50.0
+        },
+        "high_impact_oa_spec": {
+          "n": 93,
+          "share_pct": 5.9,
+          "dual_pct": 33.3
+        },
+        "standard_specialist": {
+          "n": 1471,
+          "share_pct": 93.6,
+          "dual_pct": 11.6
+        },
+        "low_tier": {
+          "n": 0,
+          "share_pct": 0.0,
+          "dual_pct": null
+        }
+      }
+    },
+    "2024": {
+      "n": 2171,
+      "dual_n": 286,
+      "dual_pct": 13.2,
+      "by_paper_type": {
+        "mechanistic_original": {
+          "n": 1209,
+          "share_pct": 55.7,
+          "dual_pct": 19.0
+        },
+        "organ_disease": {
+          "n": 156,
+          "share_pct": 7.2,
+          "dual_pct": 7.7
+        },
+        "nanomaterials": {
+          "n": 191,
+          "share_pct": 8.8,
+          "dual_pct": 9.4
+        },
+        "ncrna_peripheral": {
+          "n": 152,
+          "share_pct": 7.0,
+          "dual_pct": 11.8
+        },
+        "bioinfo_prediction": {
+          "n": 323,
+          "share_pct": 14.9,
+          "dual_pct": 0.3
+        },
+        "other_unclassified": {
+          "n": 140,
+          "share_pct": 6.4,
+          "dual_pct": 5.0
+        }
+      },
+      "by_journal_tier": {
+        "flagship_cns_metabolism": {
+          "n": 14,
+          "share_pct": 0.6,
+          "dual_pct": 28.6
+        },
+        "high_impact_oa_spec": {
+          "n": 133,
+          "share_pct": 6.1,
+          "dual_pct": 27.8
+        },
+        "standard_specialist": {
+          "n": 2024,
+          "share_pct": 93.2,
+          "dual_pct": 12.1
+        },
+        "low_tier": {
+          "n": 0,
+          "share_pct": 0.0,
+          "dual_pct": null
+        }
+      }
+    },
+    "2025": {
+      "n": 3082,
+      "dual_n": 369,
+      "dual_pct": 12.0,
+      "by_paper_type": {
+        "mechanistic_original": {
+          "n": 1723,
+          "share_pct": 55.9,
+          "dual_pct": 16.9
+        },
+        "organ_disease": {
+          "n": 229,
+          "share_pct": 7.4,
+          "dual_pct": 4.4
+        },
+        "nanomaterials": {
+          "n": 286,
+          "share_pct": 9.3,
+          "dual_pct": 10.5
+        },
+        "ncrna_peripheral": {
+          "n": 212,
+          "share_pct": 6.9,
+          "dual_pct": 12.3
+        },
+        "bioinfo_prediction": {
+          "n": 423,
+          "share_pct": 13.7,
+          "dual_pct": 0.7
+        },
+        "other_unclassified": {
+          "n": 209,
+          "share_pct": 6.8,
+          "dual_pct": 3.8
+        }
+      },
+      "by_journal_tier": {
+        "flagship_cns_metabolism": {
+          "n": 20,
+          "share_pct": 0.6,
+          "dual_pct": 30.0
+        },
+        "high_impact_oa_spec": {
+          "n": 160,
+          "share_pct": 5.2,
+          "dual_pct": 31.2
+        },
+        "standard_specialist": {
+          "n": 2902,
+          "share_pct": 94.2,
+          "dual_pct": 10.8
+        },
+        "low_tier": {
+          "n": 0,
+          "share_pct": 0.0,
+          "dual_pct": null
+        }
+      }
+    },
+    "2026": {
+      "n": 2742,
+      "dual_n": 318,
+      "dual_pct": 11.6,
+      "by_paper_type": {
+        "mechanistic_original": {
+          "n": 1557,
+          "share_pct": 56.8,
+          "dual_pct": 14.8
+        },
+        "organ_disease": {
+          "n": 200,
+          "share_pct": 7.3,
+          "dual_pct": 7.0
+        },
+        "nanomaterials": {
+          "n": 327,
+          "share_pct": 11.9,
+          "dual_pct": 13.5
+        },
+        "ncrna_peripheral": {
+          "n": 150,
+          "share_pct": 5.5,
+          "dual_pct": 12.7
+        },
+        "bioinfo_prediction": {
+          "n": 302,
+          "share_pct": 11.0,
+          "dual_pct": 1.3
+        },
+        "other_unclassified": {
+          "n": 206,
+          "share_pct": 7.5,
+          "dual_pct": 2.9
+        }
+      },
+      "by_journal_tier": {
+        "flagship_cns_metabolism": {
+          "n": 32,
+          "share_pct": 1.2,
+          "dual_pct": 40.6
+        },
+        "high_impact_oa_spec": {
+          "n": 148,
+          "share_pct": 5.4,
+          "dual_pct": 20.9
+        },
+        "standard_specialist": {
+          "n": 2562,
+          "share_pct": 93.4,
+          "dual_pct": 10.7
+        },
+        "low_tier": {
+          "n": 0,
+          "share_pct": 0.0,
+          "dual_pct": null
+        }
+      }
+    }
+  },
+  "kitagawa_decompositions": {
+    "2017_vs_2026_by_paper_type": {
+      "early_n": 50,
+      "late_n": 2742,
+      "early_dual_pct": 36.0,
+      "late_dual_pct": 11.6,
+      "total_change_pp": -24.4,
+      "composition_effect_pp": -1.38,
+      "within_stratum_effect_pp": -23.02,
+      "pct_explained_by_composition": 5.7,
+      "pct_explained_by_within_stratum": 94.3,
+      "per_stratum": {
+        "bioinfo_prediction": {
+          "early_n": 0,
+          "early_share_pct": 0.0,
+          "early_dual_pct": null,
+          "late_n": 302,
+          "late_share_pct": 11.01,
+          "late_dual_pct": 1.32,
+          "composition_pp": 0.15,
+          "within_stratum_pp": 0.0
+        },
+        "mechanistic_original": {
+          "early_n": 32,
+          "early_share_pct": 64.0,
+          "early_dual_pct": 43.75,
+          "late_n": 1557,
+          "late_share_pct": 56.78,
+          "late_dual_pct": 14.84,
+          "composition_pp": -2.11,
+          "within_stratum_pp": -17.46
+        },
+        "nanomaterials": {
+          "early_n": 0,
+          "early_share_pct": 0.0,
+          "early_dual_pct": null,
+          "late_n": 327,
+          "late_share_pct": 11.93,
+          "late_dual_pct": 13.46,
+          "composition_pp": 1.6,
+          "within_stratum_pp": 0.0
+        },
+        "ncrna_peripheral": {
+          "early_n": 0,
+          "early_share_pct": 0.0,
+          "early_dual_pct": null,
+          "late_n": 150,
+          "late_share_pct": 5.47,
+          "late_dual_pct": 12.67,
+          "composition_pp": 0.69,
+          "within_stratum_pp": 0.0
+        },
+        "organ_disease": {
+          "early_n": 2,
+          "early_share_pct": 4.0,
+          "early_dual_pct": 50.0,
+          "late_n": 200,
+          "late_share_pct": 7.29,
+          "late_dual_pct": 7.0,
+          "composition_pp": 0.94,
+          "within_stratum_pp": -2.43
+        },
+        "other_unclassified": {
+          "early_n": 16,
+          "early_share_pct": 32.0,
+          "early_dual_pct": 18.75,
+          "late_n": 206,
+          "late_share_pct": 7.51,
+          "late_dual_pct": 2.91,
+          "composition_pp": -2.65,
+          "within_stratum_pp": -3.13
+        }
+      }
+    },
+    "2017_vs_2026_by_journal_tier": {
+      "early_n": 50,
+      "late_n": 2742,
+      "early_dual_pct": 36.0,
+      "late_dual_pct": 11.6,
+      "total_change_pp": -24.4,
+      "composition_effect_pp": -1.87,
+      "within_stratum_effect_pp": -22.53,
+      "pct_explained_by_composition": 7.7,
+      "pct_explained_by_within_stratum": 92.3,
+      "per_stratum": {
+        "flagship_cns_metabolism": {
+          "early_n": 4,
+          "early_share_pct": 8.0,
+          "early_dual_pct": 75.0,
+          "late_n": 32,
+          "late_share_pct": 1.17,
+          "late_dual_pct": 40.62,
+          "composition_pp": -3.95,
+          "within_stratum_pp": -1.58
+        },
+        "high_impact_oa_spec": {
+          "early_n": 7,
+          "early_share_pct": 14.0,
+          "early_dual_pct": 14.29,
+          "late_n": 148,
+          "late_share_pct": 5.4,
+          "late_dual_pct": 20.95,
+          "composition_pp": -1.52,
+          "within_stratum_pp": 0.65
+        },
+        "standard_specialist": {
+          "early_n": 39,
+          "early_share_pct": 78.0,
+          "early_dual_pct": 35.9,
+          "late_n": 2562,
+          "late_share_pct": 93.44,
+          "late_dual_pct": 10.69,
+          "composition_pp": 3.6,
+          "within_stratum_pp": -21.6
+        }
+      }
+    },
+    "2017_2020_vs_2024_2026_by_paper_type": {
+      "early_n": 501,
+      "late_n": 7995,
+      "early_dual_pct": 25.75,
+      "late_dual_pct": 12.17,
+      "total_change_pp": -13.58,
+      "composition_effect_pp": -1.11,
+      "within_stratum_effect_pp": -12.47,
+      "pct_explained_by_composition": 8.2,
+      "pct_explained_by_within_stratum": 91.8,
+      "per_stratum": {
+        "bioinfo_prediction": {
+          "early_n": 21,
+          "early_share_pct": 4.19,
+          "early_dual_pct": 4.76,
+          "late_n": 1048,
+          "late_share_pct": 13.11,
+          "late_dual_pct": 0.76,
+          "composition_pp": 0.25,
+          "within_stratum_pp": -0.35
+        },
+        "mechanistic_original": {
+          "early_n": 311,
+          "early_share_pct": 62.08,
+          "early_dual_pct": 31.83,
+          "late_n": 4489,
+          "late_share_pct": 56.15,
+          "late_dual_pct": 16.77,
+          "composition_pp": -1.44,
+          "within_stratum_pp": -8.9
+        },
+        "nanomaterials": {
+          "early_n": 21,
+          "early_share_pct": 4.19,
+          "early_dual_pct": 9.52,
+          "late_n": 804,
+          "late_share_pct": 10.06,
+          "late_dual_pct": 11.44,
+          "composition_pp": 0.61,
+          "within_stratum_pp": 0.14
+        },
+        "ncrna_peripheral": {
+          "early_n": 19,
+          "early_share_pct": 3.79,
+          "early_dual_pct": 21.05,
+          "late_n": 514,
+          "late_share_pct": 6.43,
+          "late_dual_pct": 12.26,
+          "composition_pp": 0.44,
+          "within_stratum_pp": -0.45
+        },
+        "organ_disease": {
+          "early_n": 39,
+          "early_share_pct": 7.78,
+          "early_dual_pct": 30.77,
+          "late_n": 585,
+          "late_share_pct": 7.32,
+          "late_dual_pct": 6.15,
+          "composition_pp": -0.09,
+          "within_stratum_pp": -1.86
+        },
+        "other_unclassified": {
+          "early_n": 90,
+          "early_share_pct": 17.96,
+          "early_dual_pct": 12.22,
+          "late_n": 555,
+          "late_share_pct": 6.94,
+          "late_dual_pct": 3.78,
+          "composition_pp": -0.88,
+          "within_stratum_pp": -1.05
+        }
+      }
+    },
+    "2017_2020_vs_2024_2026_by_journal_tier": {
+      "early_n": 501,
+      "late_n": 7995,
+      "early_dual_pct": 25.75,
+      "late_dual_pct": 12.17,
+      "total_change_pp": -13.58,
+      "composition_effect_pp": -1.63,
+      "within_stratum_effect_pp": -11.94,
+      "pct_explained_by_composition": 12.0,
+      "pct_explained_by_within_stratum": 88.0,
+      "per_stratum": {
+        "flagship_cns_metabolism": {
+          "early_n": 20,
+          "early_share_pct": 3.99,
+          "early_dual_pct": 55.0,
+          "late_n": 66,
+          "late_share_pct": 0.83,
+          "late_dual_pct": 34.85,
+          "composition_pp": -1.42,
+          "within_stratum_pp": -0.49
+        },
+        "high_impact_oa_spec": {
+          "early_n": 58,
+          "early_share_pct": 11.58,
+          "early_dual_pct": 32.76,
+          "late_n": 441,
+          "late_share_pct": 5.52,
+          "late_dual_pct": 26.76,
+          "composition_pp": -1.8,
+          "within_stratum_pp": -0.51
+        },
+        "standard_specialist": {
+          "early_n": 423,
+          "early_share_pct": 84.43,
+          "early_dual_pct": 23.4,
+          "late_n": 7488,
+          "late_share_pct": 93.66,
+          "late_dual_pct": 11.11,
+          "composition_pp": 1.59,
+          "within_stratum_pp": -10.95
+        }
+      }
+    },
+    "2017_2020_vs_2024_2026_joint_type_x_tier": {
+      "early_n": 501,
+      "late_n": 7995,
+      "early_dual_pct": 25.75,
+      "late_dual_pct": 12.17,
+      "total_change_pp": -13.58,
+      "composition_effect_pp": -2.72,
+      "within_stratum_effect_pp": -10.86,
+      "pct_explained_by_composition": 20.0,
+      "pct_explained_by_within_stratum": 80.0,
+      "per_stratum": {
+        "bioinfo_prediction|flagship_cns_metabolism": {
+          "early_n": 0,
+          "early_share_pct": 0.0,
+          "early_dual_pct": null,
+          "late_n": 1,
+          "late_share_pct": 0.01,
+          "late_dual_pct": 0.0,
+          "composition_pp": 0.0,
+          "within_stratum_pp": 0.0
+        },
+        "bioinfo_prediction|high_impact_oa_spec": {
+          "early_n": 1,
+          "early_share_pct": 0.2,
+          "early_dual_pct": 100.0,
+          "late_n": 5,
+          "late_share_pct": 0.06,
+          "late_dual_pct": 0.0,
+          "composition_pp": -0.07,
+          "within_stratum_pp": -0.13
+        },
+        "bioinfo_prediction|standard_specialist": {
+          "early_n": 20,
+          "early_share_pct": 3.99,
+          "early_dual_pct": 0.0,
+          "late_n": 1042,
+          "late_share_pct": 13.03,
+          "late_dual_pct": 0.77,
+          "composition_pp": 0.03,
+          "within_stratum_pp": 0.07
+        },
+        "mechanistic_original|flagship_cns_metabolism": {
+          "early_n": 20,
+          "early_share_pct": 3.99,
+          "early_dual_pct": 55.0,
+          "late_n": 47,
+          "late_share_pct": 0.59,
+          "late_dual_pct": 42.55,
+          "composition_pp": -1.66,
+          "within_stratum_pp": -0.29
+        },
+        "mechanistic_original|high_impact_oa_spec": {
+          "early_n": 45,
+          "early_share_pct": 8.98,
+          "early_dual_pct": 26.67,
+          "late_n": 331,
+          "late_share_pct": 4.14,
+          "late_dual_pct": 30.21,
+          "composition_pp": -1.38,
+          "within_stratum_pp": 0.23
+        },
+        "mechanistic_original|standard_specialist": {
+          "early_n": 246,
+          "early_share_pct": 49.1,
+          "early_dual_pct": 30.89,
+          "late_n": 4111,
+          "late_share_pct": 51.42,
+          "late_dual_pct": 15.4,
+          "composition_pp": 0.54,
+          "within_stratum_pp": -7.79
+        },
+        "nanomaterials|flagship_cns_metabolism": {
+          "early_n": 0,
+          "early_share_pct": 0.0,
+          "early_dual_pct": null,
+          "late_n": 7,
+          "late_share_pct": 0.09,
+          "late_dual_pct": 28.57,
+          "composition_pp": 0.03,
+          "within_stratum_pp": 0.0
+        },
+        "nanomaterials|high_impact_oa_spec": {
+          "early_n": 4,
+          "early_share_pct": 0.8,
+          "early_dual_pct": 25.0,
+          "late_n": 47,
+          "late_share_pct": 0.59,
+          "late_dual_pct": 14.89,
+          "composition_pp": -0.04,
+          "within_stratum_pp": -0.07
+        },
+        "nanomaterials|standard_specialist": {
+          "early_n": 17,
+          "early_share_pct": 3.39,
+          "early_dual_pct": 5.88,
+          "late_n": 750,
+          "late_share_pct": 9.38,
+          "late_dual_pct": 11.07,
+          "composition_pp": 0.51,
+          "within_stratum_pp": 0.33
+        },
+        "ncrna_peripheral|high_impact_oa_spec": {
+          "early_n": 1,
+          "early_share_pct": 0.2,
+          "early_dual_pct": 100.0,
+          "late_n": 24,
+          "late_share_pct": 0.3,
+          "late_dual_pct": 25.0,
+          "composition_pp": 0.06,
+          "within_stratum_pp": -0.19
+        },
+        "ncrna_peripheral|standard_specialist": {
+          "early_n": 18,
+          "early_share_pct": 3.59,
+          "early_dual_pct": 16.67,
+          "late_n": 490,
+          "late_share_pct": 6.13,
+          "late_dual_pct": 11.63,
+          "composition_pp": 0.36,
+          "within_stratum_pp": -0.24
+        },
+        "organ_disease|flagship_cns_metabolism": {
+          "early_n": 0,
+          "early_share_pct": 0.0,
+          "early_dual_pct": null,
+          "late_n": 6,
+          "late_share_pct": 0.08,
+          "late_dual_pct": 16.67,
+          "composition_pp": 0.01,
+          "within_stratum_pp": 0.0
+        },
+        "organ_disease|high_impact_oa_spec": {
+          "early_n": 4,
+          "early_share_pct": 0.8,
+          "early_dual_pct": 50.0,
+          "late_n": 20,
+          "late_share_pct": 0.25,
+          "late_dual_pct": 25.0,
+          "composition_pp": -0.21,
+          "within_stratum_pp": -0.13
+        },
+        "organ_disease|standard_specialist": {
+          "early_n": 35,
+          "early_share_pct": 6.99,
+          "early_dual_pct": 28.57,
+          "late_n": 559,
+          "late_share_pct": 6.99,
+          "late_dual_pct": 5.37,
+          "composition_pp": 0.0,
+          "within_stratum_pp": -1.62
+        },
+        "other_unclassified|flagship_cns_metabolism": {
+          "early_n": 0,
+          "early_share_pct": 0.0,
+          "early_dual_pct": null,
+          "late_n": 5,
+          "late_share_pct": 0.06,
+          "late_dual_pct": 0.0,
+          "composition_pp": 0.0,
+          "within_stratum_pp": 0.0
+        },
+        "other_unclassified|high_impact_oa_spec": {
+          "early_n": 3,
+          "early_share_pct": 0.6,
+          "early_dual_pct": 66.67,
+          "late_n": 14,
+          "late_share_pct": 0.18,
+          "late_dual_pct": 0.0,
+          "composition_pp": -0.14,
+          "within_stratum_pp": -0.26
+        },
+        "other_unclassified|standard_specialist": {
+          "early_n": 87,
+          "early_share_pct": 17.37,
+          "early_dual_pct": 10.34,
+          "late_n": 536,
+          "late_share_pct": 6.7,
+          "late_dual_pct": 3.92,
+          "composition_pp": -0.76,
+          "within_stratum_pp": -0.77
+        }
+      }
+    }
+  },
+  "multivariable_logistic": {
+    "model1_unadjusted_year": {
+      "n": 12264,
+      "events": 1565,
+      "converged": false,
+      "coefs": {
+        "intercept": {
+          "beta": -1.3761,
+          "se": 0.1009,
+          "or": 0.2526,
+          "ci95": [
+            0.2072,
+            0.3078
+          ],
+          "z": -13.64,
+          "p": 2.317e-42
+        },
+        "year_per_yr": {
+          "beta": -0.0796,
+          "se": 0.0144,
+          "or": 0.9235,
+          "ci95": [
+            0.8978,
+            0.9499
+          ],
+          "z": -5.538,
+          "p": 3.057e-08
+        }
+      }
+    },
+    "model2_adjusted_paper_type": {
+      "n": 12264,
+      "events": 1565,
+      "converged": true,
+      "coefs": {
+        "intercept": {
+          "beta": -0.6138,
+          "se": 0.1044,
+          "or": 0.5413,
+          "ci95": [
+            0.4411,
+            0.6642
+          ],
+          "z": -5.879,
+          "p": 4.13e-09
+        },
+        "year_per_yr": {
+          "beta": -0.1231,
+          "se": 0.0146,
+          "or": 0.8842,
+          "ci95": [
+            0.8593,
+            0.9099
+          ],
+          "z": -8.424,
+          "p": 3.654e-17
+        },
+        "pt_organ_disease": {
+          "beta": -1.0551,
+          "se": 0.1303,
+          "or": 0.3482,
+          "ci95": [
+            0.2697,
+            0.4495
+          ],
+          "z": -8.095,
+          "p": 5.75e-16
+        },
+        "pt_nanomaterials": {
+          "beta": -0.4923,
+          "se": 0.1031,
+          "or": 0.6112,
+          "ci95": [
+            0.4994,
+            0.7481
+          ],
+          "z": -4.775,
+          "p": 1.793e-06
+        },
+        "pt_ncrna_peripheral": {
+          "beta": -0.4379,
+          "se": 0.1131,
+          "or": 0.6454,
+          "ci95": [
+            0.517,
+            0.8056
+          ],
+          "z": -3.87,
+          "p": 0.0001088
+        },
+        "pt_bioinfo_prediction": {
+          "beta": -3.4871,
+          "se": 0.2532,
+          "or": 0.0306,
+          "ci95": [
+            0.0186,
+            0.0502
+          ],
+          "z": -13.773,
+          "p": 3.699e-43
+        },
+        "pt_other_unclassified": {
+          "beta": -1.7027,
+          "se": 0.1635,
+          "or": 0.1822,
+          "ci95": [
+            0.1322,
+            0.251
+          ],
+          "z": -10.415,
+          "p": 2.108e-25
+        }
+      }
+    },
+    "model3_adjusted_paper_type_and_journal_tier": {
+      "n": 12264,
+      "events": 1565,
+      "converged": false,
+      "coefs": {
+        "intercept": {
+          "beta": -0.8106,
+          "se": 0.107,
+          "or": 0.4446,
+          "ci95": [
+            0.3605,
+            0.5483
+          ],
+          "z": -7.574,
+          "p": 3.613e-14
+        },
+        "year_per_yr": {
+          "beta": -0.1115,
+          "se": 0.0148,
+          "or": 0.8945,
+          "ci95": [
+            0.869,
+            0.9208
+          ],
+          "z": -7.549,
+          "p": 4.395e-14
+        },
+        "pt_organ_disease": {
+          "beta": -0.9983,
+          "se": 0.1309,
+          "or": 0.3685,
+          "ci95": [
+            0.2851,
+            0.4763
+          ],
+          "z": -7.628,
+          "p": 2.391e-14
+        },
+        "pt_nanomaterials": {
+          "beta": -0.4678,
+          "se": 0.1037,
+          "or": 0.6264,
+          "ci95": [
+            0.5112,
+            0.7676
+          ],
+          "z": -4.511,
+          "p": 6.455e-06
+        },
+        "pt_ncrna_peripheral": {
+          "beta": -0.3761,
+          "se": 0.1137,
+          "or": 0.6866,
+          "ci95": [
+            0.5494,
+            0.858
+          ],
+          "z": -3.307,
+          "p": 0.0009437
+        },
+        "pt_bioinfo_prediction": {
+          "beta": -3.3678,
+          "se": 0.2535,
+          "or": 0.0345,
+          "ci95": [
+            0.021,
+            0.0566
+          ],
+          "z": -13.286,
+          "p": 2.796e-40
+        },
+        "pt_other_unclassified": {
+          "beta": -1.6261,
+          "se": 0.1638,
+          "or": 0.1967,
+          "ci95": [
+            0.1427,
+            0.2712
+          ],
+          "z": -9.928,
+          "p": 3.152e-23
+        },
+        "jt_flagship_cns_metabolism": {
+          "beta": 1.3897,
+          "se": 0.206,
+          "or": 4.0135,
+          "ci95": [
+            2.68,
+            6.0105
+          ],
+          "z": 6.745,
+          "p": 1.534e-11
+        },
+        "jt_high_impact_oa_spec": {
+          "beta": 0.8828,
+          "se": 0.089,
+          "or": 2.4178,
+          "ci95": [
+            2.0306,
+            2.8788
+          ],
+          "z": 9.915,
+          "p": 3.567e-23
+        },
+        "jt_low_tier": {
+          "beta": -6.5128,
+          "se": 257.9802,
+          "or": 0.0015,
+          "ci95": [
+            0.0,
+            5.870592818451985e+216
+          ],
+          "z": -0.025,
+          "p": 0.9799
+        }
+      }
+    }
+  },
+  "within_stratum_trends": {
+    "by_paper_type": {
+      "mechanistic_original": {
+        "n_total": 6524,
+        "early_2017_2020_n": 311,
+        "early_2017_2020_dual_pct": 31.83,
+        "late_2024_2026_n": 4489,
+        "late_2024_2026_dual_pct": 16.77,
+        "logistic_year_trend": {
+          "n": 6524,
+          "events": 1223,
+          "converged": true,
+          "coefs": {
+            "intercept": {
+              "beta": -0.5587,
+              "se": 0.1164,
+              "or": 0.572,
+              "ci95": [
+                0.4553,
+                0.7185
+              ],
+              "z": -4.8,
+              "p": 1.591e-06
+            },
+            "year_per_yr": {
+              "beta": -0.1312,
+              "se": 0.0165,
+              "or": 0.8771,
+              "ci95": [
+                0.8492,
+                0.9059
+              ],
+              "z": -7.955,
+              "p": 1.796e-15
+            }
+          }
+        }
+      },
+      "organ_disease": {
+        "n_total": 901,
+        "early_2017_2020_n": 39,
+        "early_2017_2020_dual_pct": 30.77,
+        "late_2024_2026_n": 585,
+        "late_2024_2026_dual_pct": 6.15,
+        "logistic_year_trend": {
+          "n": 901,
+          "events": 68,
+          "converged": true,
+          "coefs": {
+            "intercept": {
+              "beta": -1.0698,
+              "se": 0.427,
+              "or": 0.3431,
+              "ci95": [
+                0.1486,
+                0.7922
+              ],
+              "z": -2.505,
+              "p": 0.01223
+            },
+            "year_per_yr": {
+              "beta": -0.2154,
+              "se": 0.0642,
+              "or": 0.8062,
+              "ci95": [
+                0.7108,
+                0.9144
+              ],
+              "z": -3.354,
+              "p": 0.000796
+            }
+          }
+        }
+      },
+      "nanomaterials": {
+        "n_total": 1015,
+        "early_2017_2020_n": 21,
+        "early_2017_2020_dual_pct": 9.52,
+        "late_2024_2026_n": 804,
+        "late_2024_2026_dual_pct": 11.44,
+        "logistic_year_trend": {
+          "n": 1015,
+          "events": 119,
+          "converged": true,
+          "coefs": {
+            "intercept": {
+              "beta": -2.1193,
+              "se": 0.5021,
+              "or": 0.1201,
+              "ci95": [
+                0.0449,
+                0.3214
+              ],
+              "z": -4.22,
+              "p": 2.438e-05
+            },
+            "year_per_yr": {
+              "beta": 0.0133,
+              "se": 0.0652,
+              "or": 1.0134,
+              "ci95": [
+                0.8918,
+                1.1516
+              ],
+              "z": 0.204,
+              "p": 0.8382
+            }
+          }
+        }
+      },
+      "ncrna_peripheral": {
+        "n_total": 755,
+        "early_2017_2020_n": 19,
+        "early_2017_2020_dual_pct": 21.05,
+        "late_2024_2026_n": 514,
+        "late_2024_2026_dual_pct": 12.26,
+        "logistic_year_trend": {
+          "n": 755,
+          "events": 98,
+          "converged": true,
+          "coefs": {
+            "intercept": {
+              "beta": -1.4873,
+              "se": 0.4583,
+              "or": 0.226,
+              "ci95": [
+                0.092,
+                0.5549
+              ],
+              "z": -3.245,
+              "p": 0.001174
+            },
+            "year_per_yr": {
+              "beta": -0.0595,
+              "se": 0.0643,
+              "or": 0.9422,
+              "ci95": [
+                0.8306,
+                1.0689
+              ],
+              "z": -0.925,
+              "p": 0.3551
+            }
+          }
+        }
+      },
+      "bioinfo_prediction": {
+        "n_total": 2120,
+        "early_2017_2020_n": 21,
+        "early_2017_2020_dual_pct": 4.76,
+        "late_2024_2026_n": 1048,
+        "late_2024_2026_dual_pct": 0.76,
+        "logistic_year_trend": {
+          "n": 2120,
+          "events": 16,
+          "converged": true,
+          "coefs": {
+            "intercept": {
+              "beta": -5.1959,
+              "se": 1.0308,
+              "or": 0.0055,
+              "ci95": [
+                0.0007,
+                0.0418
+              ],
+              "z": -5.04,
+              "p": 4.643e-07
+            },
+            "year_per_yr": {
+              "beta": 0.0483,
+              "se": 0.1509,
+              "or": 1.0495,
+              "ci95": [
+                0.7807,
+                1.4108
+              ],
+              "z": 0.32,
+              "p": 0.7489
+            }
+          }
+        }
+      },
+      "other_unclassified": {
+        "n_total": 949,
+        "early_2017_2020_n": 90,
+        "early_2017_2020_dual_pct": 12.22,
+        "late_2024_2026_n": 555,
+        "late_2024_2026_dual_pct": 3.78,
+        "logistic_year_trend": {
+          "n": 949,
+          "events": 41,
+          "converged": true,
+          "coefs": {
+            "intercept": {
+              "beta": -2.1459,
+              "se": 0.4169,
+              "or": 0.117,
+              "ci95": [
+                0.0517,
+                0.2648
+              ],
+              "z": -5.147,
+              "p": 2.647e-07
+            },
+            "year_per_yr": {
+              "beta": -0.1516,
+              "se": 0.0652,
+              "or": 0.8593,
+              "ci95": [
+                0.7563,
+                0.9765
+              ],
+              "z": -2.325,
+              "p": 0.02008
+            }
+          }
+        }
+      }
+    },
+    "by_journal_tier": {
+      "flagship_cns_metabolism": {
+        "n_total": 106,
+        "early_2017_2020_n": 20,
+        "early_2017_2020_dual_pct": 55.0,
+        "late_2024_2026_n": 66,
+        "late_2024_2026_dual_pct": 34.85,
+        "logistic_year_trend": {
+          "n": 106,
+          "events": 45,
+          "converged": true,
+          "coefs": {
+            "intercept": {
+              "beta": 0.5198,
+              "se": 0.5163,
+              "or": 1.6817,
+              "ci95": [
+                0.6114,
+                4.6257
+              ],
+              "z": 1.007,
+              "p": 0.314
+            },
+            "year_per_yr": {
+              "beta": -0.1284,
+              "se": 0.0745,
+              "or": 0.8795,
+              "ci95": [
+                0.76,
+                1.0177
+              ],
+              "z": -1.724,
+              "p": 0.08468
+            }
+          }
+        }
+      },
+      "high_impact_oa_spec": {
+        "n_total": 703,
+        "early_2017_2020_n": 58,
+        "early_2017_2020_dual_pct": 32.76,
+        "late_2024_2026_n": 441,
+        "late_2024_2026_dual_pct": 26.76,
+        "logistic_year_trend": {
+          "n": 703,
+          "events": 214,
+          "converged": false,
+          "coefs": {
+            "intercept": {
+              "beta": -0.1398,
+              "se": 0.2795,
+              "or": 0.8695,
+              "ci95": [
+                0.5027,
+                1.5038
+              ],
+              "z": -0.5,
+              "p": 0.6169
+            },
+            "year_per_yr": {
+              "beta": -0.1028,
+              "se": 0.0404,
+              "or": 0.9023,
+              "ci95": [
+                0.8336,
+                0.9767
+              ],
+              "z": -2.543,
+              "p": 0.01098
+            }
+          }
+        }
+      },
+      "standard_specialist": {
+        "n_total": 11454,
+        "early_2017_2020_n": 423,
+        "early_2017_2020_dual_pct": 23.4,
+        "late_2024_2026_n": 7488,
+        "late_2024_2026_dual_pct": 11.11,
+        "logistic_year_trend": {
+          "n": 11454,
+          "events": 1306,
+          "converged": true,
+          "coefs": {
+            "intercept": {
+              "beta": -1.6142,
+              "se": 0.1126,
+              "or": 0.1991,
+              "ci95": [
+                0.1596,
+                0.2482
+              ],
+              "z": -14.34,
+              "p": 1.235e-46
+            },
+            "year_per_yr": {
+              "beta": -0.0632,
+              "se": 0.0159,
+              "or": 0.9387,
+              "ci95": [
+                0.9098,
+                0.9685
+              ],
+              "z": -3.967,
+              "p": 7.266e-05
+            }
+          }
+        }
+      },
+      "low_tier": {
+        "n_total": 1,
+        "early_2017_2020_n": 0,
+        "early_2017_2020_dual_pct": null,
+        "late_2024_2026_n": 0,
+        "late_2024_2026_dual_pct": null,
+        "logistic_year_trend": {
+          "n": 1,
+          "events": 0,
+          "converged": false
+        }
+      }
+    }
+  },
+  "core_ledger_sensitivity": {
+    "n_core_orig_2017_2026": 3796,
+    "early_2017_2020_dual_pct": 42.77,
+    "late_2024_2026_dual_pct": 14.97,
+    "logistic_year_trend": {
+      "n": 3796,
+      "events": 679,
+      "converged": false,
+      "coefs": {
+        "intercept": {
+          "beta": -0.258,
+          "se": 0.1519,
+          "or": 0.7726,
+          "ci95": [
+            0.5737,
+            1.0405
+          ],
+          "z": -1.699,
+          "p": 0.08941
+        },
+        "year_per_yr": {
+          "beta": -0.1849,
+          "se": 0.0219,
+          "or": 0.8312,
+          "ci95": [
+            0.7963,
+            0.8676
+          ],
+          "z": -8.449,
+          "p": 2.946e-17
+        }
+      }
+    }
+  }
+}
